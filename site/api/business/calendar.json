@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": "business-1",
-    "generated_at": "2026-11-29T05:28:54+00:00",
+    "generated_at": "2026-11-29T16:42:10+00:00",
     "default_days": 90,
     "horizon_days": 365,
     "last_observed_at": "2026-11-27T03:16:20.004653+00:00",
@@ -16,37 +16,6 @@
     ]
   },
   "data": [
-    {
-      "event_id": "off_4e8264020730",
-      "review_status": "pending",
-      "first_seen_at": "2026-11-26T07:11:03Z",
-      "event_name": "2027年度国考公共科目笔试",
-      "event_type": "exam",
-      "scope_level": "national",
-      "start_at": "2026-11-29",
-      "end_at": "2026-11-29",
-      "sessions": [
-        {
-          "start_at": "2026-11-29",
-          "end_at": "2026-11-29"
-        }
-      ],
-      "last_observed_at": "2026-11-27T03:01:53Z",
-      "source_url": "https://www.beijing.gov.cn/cs/gncs/csbmts/202611/t20261116_4948266.html",
-      "short_evidence": [
-        "中央机关及其直属机构2027年度考试录用公务员",
-        "公共科目笔试将于11月29日"
-      ],
-      "observation_type": "observed",
-      "date_review_required": false,
-      "operating_relevance_candidate": {
-        "review_priority": "scope_review",
-        "audience_scale": null,
-        "lodging_increment_grade": "unknown",
-        "revenue_impact": null
-      },
-      "source_presence": "retained_until_explicit_change"
-    },
     {
       "event_id": "p4_xuliang_jinan",
       "review_status": "pending",
