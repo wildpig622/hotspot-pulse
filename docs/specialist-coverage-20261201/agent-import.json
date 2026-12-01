@@ -1,0 +1,684 @@
+{
+  "schema_version": "agent-import-1",
+  "data": [
+    {
+      "event_id": "spec_2e17b805d9bf5925",
+      "event_name": "2027义乌国际家电与个护电器出海展览会",
+      "event_type": "exhibition",
+      "city_name": "金华市",
+      "scope_level": "city",
+      "start_at": "2027-03-25",
+      "end_at": "2027-03-27",
+      "source_url": "https://m.expoci.com/zhanhui",
+      "short_evidence": [
+        "2027-03-25 ~ 03-27",
+        "金华"
+      ],
+      "observed_at": "2026-12-01T02:18:25Z",
+      "observation_type": "observed",
+      "discovery_lane": "automatic"
+    },
+    {
+      "event_id": "spec_a798df47cf6a4f42",
+      "event_name": "2027深圳国际覆铜板与电子铜箔展览会",
+      "event_type": "exhibition",
+      "city_name": "深圳市",
+      "scope_level": "city",
+      "start_at": "2027-06-16",
+      "end_at": "2027-06-18",
+      "source_url": "https://m.expoci.com/zhanhui",
+      "short_evidence": [
+        "2027-06-16 ~ 06-18",
+        "深圳"
+      ],
+      "observed_at": "2026-12-01T02:18:25Z",
+      "observation_type": "observed",
+      "discovery_lane": "automatic"
+    },
+    {
+      "event_id": "spec_40f5f48c0d5c65d8",
+      "event_name": "良之隆·2027第十五届中国食材电商节暨餐饮食材加工与包装设备展览会",
+      "event_type": "exhibition",
+      "city_name": "武汉市",
+      "scope_level": "city",
+      "start_at": "2027-03-28",
+      "end_at": "2027-03-31",
+      "source_url": "https://m.expoci.com/zhanhui",
+      "short_evidence": [
+        "2027-03-28 ~ 03-31",
+        "武汉"
+      ],
+      "observed_at": "2026-12-01T02:18:25Z",
+      "observation_type": "observed",
+      "discovery_lane": "automatic"
+    },
+    {
+      "event_id": "spec_0bee5780e6e15fe3",
+      "event_name": "2027广西医疗器械展览会",
+      "event_type": "exhibition",
+      "city_name": "南宁市",
+      "scope_level": "city",
+      "start_at": "2027-04-23",
+      "end_at": "2027-04-25",
+      "source_url": "https://m.expoci.com/zhanhui",
+      "short_evidence": [
+        "2027-04-23 ~ 04-25",
+        "南宁"
+      ],
+      "observed_at": "2026-12-01T02:18:25Z",
+      "observation_type": "observed",
+      "discovery_lane": "automatic"
+    },
+    {
+      "event_id": "spec_08e2ee0d60c66f4d",
+      "event_name": "2027西部AI算力产业与数据中心液冷技术展览会",
+      "event_type": "exhibition",
+      "city_name": "成都市",
+      "scope_level": "city",
+      "start_at": "2027-04-27",
+      "end_at": "2027-04-29",
+      "source_url": "https://m.expoci.com/zhanhui",
+      "short_evidence": [
+        "2027-04-27 ~ 04-29",
+        "成都"
+      ],
+      "observed_at": "2026-12-01T02:18:25Z",
+      "observation_type": "observed",
+      "discovery_lane": "automatic"
+    },
+    {
+      "event_id": "spec_6f85930c4efbef3b",
+      "event_name": "2027第10届亚洲电力展暨储能充电展（EPES）",
+      "event_type": "exhibition",
+      "city_name": "广州市",
+      "scope_level": "city",
+      "start_at": "2027-06-23",
+      "end_at": "2027-06-25",
+      "source_url": "https://m.expoci.com/zhanhui",
+      "short_evidence": [
+        "2027-06-23 ~ 06-25",
+        "广州"
+      ],
+      "observed_at": "2026-12-01T02:18:25Z",
+      "observation_type": "observed",
+      "discovery_lane": "automatic"
+    },
+    {
+      "event_id": "spec_cbd2b3a70a62af88",
+      "event_name": "2027第40届广州健博会暨菌群大健康及代谢缓解（糖脂健康）产业大会",
+      "event_type": "exhibition",
+      "city_name": "广州市",
+      "scope_level": "city",
+      "start_at": "2027-05-29",
+      "end_at": "2027-05-31",
+      "source_url": "https://m.expoci.com/zhanhui",
+      "short_evidence": [
+        "2027-05-29 ~ 05-31",
+        "广州"
+      ],
+      "observed_at": "2026-12-01T02:18:25Z",
+      "observation_type": "observed",
+      "discovery_lane": "automatic"
+    },
+    {
+      "event_id": "spec_57abcb3ecb36220c",
+      "event_name": "2027第十三届杭州国际网红品牌博览会暨土老七第八届视频号大会",
+      "event_type": "exhibition",
+      "city_name": "杭州市",
+      "scope_level": "city",
+      "start_at": "2027-03-16",
+      "end_at": "2027-03-18",
+      "source_url": "https://m.expoci.com/zhanhui",
+      "short_evidence": [
+        "2027-03-16 ~ 03-18",
+        "杭州"
+      ],
+      "observed_at": "2026-12-01T02:18:25Z",
+      "observation_type": "observed",
+      "discovery_lane": "automatic"
+    },
+    {
+      "event_id": "spec_a0ff20784a47c250",
+      "event_name": "2027第89届中国教育装备展示会（CEEE）",
+      "event_type": "exhibition",
+      "city_name": "郑州市",
+      "scope_level": "city",
+      "start_at": "2027-04-23",
+      "end_at": "2027-04-25",
+      "source_url": "https://m.expoci.com/zhanhui",
+      "short_evidence": [
+        "2027-04-23 ~ 04-25",
+        "郑州"
+      ],
+      "observed_at": "2026-12-01T02:18:25Z",
+      "observation_type": "observed",
+      "discovery_lane": "automatic"
+    },
+    {
+      "event_id": "spec_ac705bf337eb6f97",
+      "event_name": "周杰伦嘉年华时光机广州站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34368865?commTag=true",
+      "short_evidence": [
+        "2026.12.04-12.06"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "广州市",
+      "start_at": "2026-12-04",
+      "end_at": "2026-12-06",
+      "venue_name": "广州天河体育中心体育场"
+    },
+    {
+      "event_id": "spec_f57d45cd3b68893a",
+      "event_name": "王嘉尔MAGICMAN 2成都站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34368865?commTag=true",
+      "short_evidence": [
+        "2026.12.11-12.12"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "成都市",
+      "start_at": "2026-12-11",
+      "end_at": "2026-12-12",
+      "venue_name": "五粮液文化体育中心综合体育馆"
+    },
+    {
+      "event_id": "spec_8b6939a39aba66ea",
+      "event_name": "谢霆锋Evolution Nic Live广州站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34368865?commTag=true",
+      "short_evidence": [
+        "2026.12.19-12.20"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "广州市",
+      "start_at": "2026-12-19",
+      "end_at": "2026-12-20",
+      "venue_name": "广东省奥林匹克体育中心体育场"
+    },
+    {
+      "event_id": "spec_7dcfb14451ec69fc",
+      "event_name": "谢霆锋Evolution Nic Live南宁站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34368865?commTag=true",
+      "short_evidence": [
+        "2027.01.16"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "南宁市",
+      "start_at": "2027-01-16",
+      "end_at": "2027-01-16",
+      "venue_name": "广西体育中心主体育场"
+    },
+    {
+      "event_id": "spec_881e6ff146b4add6",
+      "event_name": "周深深深的南宁站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34368865?commTag=true",
+      "short_evidence": [
+        "2026.12.31-2027.01.01"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "南宁市",
+      "start_at": "2026-12-31",
+      "end_at": "2027-01-01",
+      "venue_name": "广西体育中心主体育场"
+    },
+    {
+      "event_id": "spec_59ac318ad1f5b48e",
+      "event_name": "林忆莲回响终章广州站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34368865?commTag=true",
+      "short_evidence": [
+        "2026.12.19"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "广州市",
+      "start_at": "2026-12-19",
+      "end_at": "2026-12-19",
+      "venue_name": "广州大学城体育中心体育场"
+    },
+    {
+      "event_id": "spec_f636944b7bf5c9eb",
+      "event_name": "林志炫ONEtake 3.0长沙站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34368865?commTag=true",
+      "short_evidence": [
+        "2026.12.12"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "长沙市",
+      "start_at": "2026-12-12",
+      "end_at": "2026-12-12",
+      "venue_name": "湖南国际会展中心芒果馆"
+    },
+    {
+      "event_id": "spec_dc8bb0c23faebcbc",
+      "event_name": "谭咏麟刻骨铭心成都站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34368865?commTag=true",
+      "short_evidence": [
+        "2026.12.04-12.05"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "成都市",
+      "start_at": "2026-12-04",
+      "end_at": "2026-12-05",
+      "venue_name": "五粮液文化体育中心综合体育馆"
+    },
+    {
+      "event_id": "spec_88c071ef21683114",
+      "event_name": "谭咏麟刻骨铭心厦门站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34368865?commTag=true",
+      "short_evidence": [
+        "2026.12.19-12.20"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "厦门市",
+      "start_at": "2026-12-19",
+      "end_at": "2026-12-20",
+      "venue_name": "厦门奥林匹克体育中心凤凰体育馆"
+    },
+    {
+      "event_id": "spec_702573c1875b0975",
+      "event_name": "谭咏麟刻骨铭心武汉站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34368865?commTag=true",
+      "short_evidence": [
+        "2026.12.31-2027.01.02"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "武汉市",
+      "start_at": "2026-12-31",
+      "end_at": "2027-01-02",
+      "venue_name": "光谷国际网球中心中央球场"
+    },
+    {
+      "event_id": "spec_596adbfd25f59a40",
+      "event_name": "谭咏麟刻骨铭心南京站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34368865?commTag=true",
+      "short_evidence": [
+        "2027.01.23-01.24"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "南京市",
+      "start_at": "2027-01-23",
+      "end_at": "2027-01-24",
+      "venue_name": "青奥体育公园体育馆"
+    },
+    {
+      "event_id": "spec_562cdb07455b6a31",
+      "event_name": "周华健少年的奇幻之旅3.0深圳站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34368865?commTag=true",
+      "short_evidence": [
+        "2026.12.11-12.12"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "深圳市",
+      "start_at": "2026-12-11",
+      "end_at": "2026-12-12",
+      "venue_name": "深圳大运中心体育馆"
+    },
+    {
+      "event_id": "spec_80c1dd4e409ddea5",
+      "event_name": "周传雄深圳跨年及元旦双场",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://www.sina.cn/news/detail/5369459272581623.html",
+      "short_evidence": [
+        "2026年12月31日、2027年1月1日"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "深圳市",
+      "start_at": "2026-12-31",
+      "end_at": "2027-01-01",
+      "venue_name": "深圳湾体育中心春茧体育场"
+    },
+    {
+      "event_id": "spec_48d929dd435d13ff",
+      "event_name": "成都非遗灯会2026至2027",
+      "event_type": "festival",
+      "scope_level": "city",
+      "source_url": "https://news.chengdu.cn/2026/0922/6ab287d544deea573f279fb2.shtml",
+      "short_evidence": [
+        "灯会将持续至2027年2月25日"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "成都市",
+      "start_at": "2026-09-25",
+      "end_at": "2027-02-25",
+      "venue_name": "成都国际非遗博览园"
+    },
+    {
+      "event_id": "spec_b2cc72abe7457ce2",
+      "event_name": "江苏省2027年度公务员考试笔试",
+      "event_type": "exam",
+      "scope_level": "province",
+      "source_url": "https://jshrss.jiangsu.gov.cn/art/2026/11/23/art_57266_11863579.html",
+      "short_evidence": [
+        "江苏省2027年度考试录用公务员笔试将于12月5日、6日举行"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "start_at": "2026-12-05",
+      "end_at": "2026-12-06"
+    },
+    {
+      "event_id": "spec_929d9185e2b7e12b",
+      "event_name": "成都义务教育2027寒假开始日",
+      "event_type": "holiday",
+      "scope_level": "origin_market",
+      "source_url": "https://news.chengdu.cn/2026/0625/6a3c855927964c1b4e1e472f.shtml",
+      "short_evidence": [
+        "1月23日起放寒假"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "成都市",
+      "start_at": "2027-01-23",
+      "end_at": "2027-01-23"
+    },
+    {
+      "event_id": "spec_ed181ac49dcbfbdf",
+      "event_name": "成都义务教育2027暑假开始日",
+      "event_type": "holiday",
+      "scope_level": "origin_market",
+      "source_url": "https://news.chengdu.cn/2026/0625/6a3c855927964c1b4e1e472f.shtml",
+      "short_evidence": [
+        "7月3日起放暑假"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "成都市",
+      "start_at": "2027-07-03",
+      "end_at": "2027-07-03"
+    },
+    {
+      "event_id": "spec_d34795ecff314b77",
+      "event_name": "成都高中2027暑假开始日",
+      "event_type": "holiday",
+      "scope_level": "origin_market",
+      "source_url": "https://news.chengdu.cn/2026/0625/6a3c855927964c1b4e1e472f.shtml",
+      "short_evidence": [
+        "7月10日起放暑假"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "成都市",
+      "start_at": "2027-07-10",
+      "end_at": "2027-07-10"
+    },
+    {
+      "event_id": "spec_682aadcfcabbb108",
+      "event_name": "武汉2027义务教育寒假开始日",
+      "event_type": "holiday",
+      "scope_level": "origin_market",
+      "source_url": "https://www.wuhan.gov.cn/hdjl/rdhy/202611/t20261118_2881739.shtml",
+      "short_evidence": [
+        "义务教育学校、幼儿园于2027年1月23日正式放寒假"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "武汉市",
+      "start_at": "2027-01-23",
+      "end_at": "2027-01-23"
+    },
+    {
+      "event_id": "spec_64e4d9a20f06b797",
+      "event_name": "武汉2027高中寒假开始日",
+      "event_type": "holiday",
+      "scope_level": "origin_market",
+      "source_url": "https://www.wuhan.gov.cn/hdjl/rdhy/202611/t20261118_2881739.shtml",
+      "short_evidence": [
+        "普通高中于2027年1月30日正式放寒假"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "武汉市",
+      "start_at": "2027-01-30",
+      "end_at": "2027-01-30"
+    },
+    {
+      "event_id": "spec_bb243dcd349b9b47",
+      "event_name": "武汉2027义务教育暑假开始日",
+      "event_type": "holiday",
+      "scope_level": "origin_market",
+      "source_url": "https://www.wuhan.gov.cn/hdjl/rdhy/202611/t20261118_2881739.shtml",
+      "short_evidence": [
+        "中小学及幼儿园学生自2027年7月3日起放假"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "武汉市",
+      "start_at": "2027-07-03",
+      "end_at": "2027-07-03"
+    },
+    {
+      "event_id": "spec_ac7fc7182c214006",
+      "event_name": "武汉2027高中暑假开始日",
+      "event_type": "holiday",
+      "scope_level": "origin_market",
+      "source_url": "https://www.wuhan.gov.cn/hdjl/rdhy/202611/t20261118_2881739.shtml",
+      "short_evidence": [
+        "普通高中学生自2027年7月5日起放假"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "武汉市",
+      "start_at": "2027-07-05",
+      "end_at": "2027-07-05"
+    },
+    {
+      "event_id": "spec_6e3a505d69a50572",
+      "event_name": "沈阳义务教育2027寒假",
+      "event_type": "holiday",
+      "scope_level": "origin_market",
+      "source_url": "https://jyj.shenyang.gov.cn/tzgg/202608/t20260828_5079694.html",
+      "short_evidence": [
+        "寒假从2027年1月15日开始，2月28日结束"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "沈阳市",
+      "start_at": "2027-01-15",
+      "end_at": "2027-02-28"
+    },
+    {
+      "event_id": "spec_34458ff4f83288d2",
+      "event_name": "沈阳高中2027寒假",
+      "event_type": "holiday",
+      "scope_level": "origin_market",
+      "source_url": "https://jyj.shenyang.gov.cn/tzgg/202608/t20260828_5079694.html",
+      "short_evidence": [
+        "寒假从2027年1月22日开始，2月28日结束"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "沈阳市",
+      "start_at": "2027-01-22",
+      "end_at": "2027-02-28"
+    },
+    {
+      "event_id": "spec_2689fd716c6ecb94",
+      "event_name": "福州义务教育2027寒假",
+      "event_type": "holiday",
+      "scope_level": "origin_market",
+      "source_url": "https://jyj.fuzhou.gov.cn/zwgk/gzdt/202606/t20260626_5338548.htm",
+      "short_evidence": [
+        "2027年1月28日"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "福州市",
+      "start_at": "2027-01-28",
+      "end_at": "2027-02-21"
+    },
+    {
+      "event_id": "spec_96686541e8134483",
+      "event_name": "福州高中2027寒假",
+      "event_type": "holiday",
+      "scope_level": "origin_market",
+      "source_url": "https://jyj.fuzhou.gov.cn/zwgk/gzdt/202606/t20260626_5338548.htm",
+      "short_evidence": [
+        "2027年1月30日"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "福州市",
+      "start_at": "2027-01-30",
+      "end_at": "2027-02-21"
+    },
+    {
+      "event_id": "spec_75fc5bac7eaa6866",
+      "event_name": "福州义务教育2027暑假",
+      "event_type": "holiday",
+      "scope_level": "origin_market",
+      "source_url": "https://jyj.fuzhou.gov.cn/zwgk/gzdt/202606/t20260626_5338548.htm",
+      "short_evidence": [
+        "2027年7月3日"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "福州市",
+      "start_at": "2027-07-03",
+      "end_at": "2027-08-31"
+    },
+    {
+      "event_id": "spec_3dcda7307c212ae4",
+      "event_name": "杭州部分城区2027寒假开始日",
+      "event_type": "holiday",
+      "scope_level": "origin_market",
+      "source_url": "https://ori.hangzhou.com.cn/ornews/content/2026-09/03/content_9297510.htm",
+      "short_evidence": [
+        "2027年1月30日起放寒假"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "杭州市",
+      "start_at": "2027-01-30",
+      "end_at": "2027-01-30"
+    },
+    {
+      "event_id": "spec_4096a45b5cfc82b4",
+      "event_name": "昆明2027第19届新春购物博览会",
+      "event_type": "exhibition",
+      "scope_level": "city",
+      "source_url": "https://www.qhyyw.com/News/show.asp?id=77009",
+      "short_evidence": [
+        "展会时间：2027年1月20日—2月2日"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "targeted_supplement",
+      "city_name": "昆明市",
+      "start_at": "2027-01-20",
+      "end_at": "2027-02-02",
+      "venue_name": "昆明滇池国际会展中心",
+      "date_review_required": true
+    },
+    {
+      "event_id": "spec_683d6ea5197d1efe",
+      "event_name": "2027 CMTF医疗旅游展成都站",
+      "event_type": "exhibition",
+      "scope_level": "city",
+      "source_url": "https://www.cnmeditours.com/new-blog/2026beijing-cmtf-ivf-longevity-expo",
+      "short_evidence": [
+        "2027年3月4-5日在成都"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "成都市",
+      "start_at": "2027-03-04",
+      "end_at": "2027-03-05"
+    },
+    {
+      "event_id": "spec_910c0ee3d2e350ce",
+      "event_name": "2027 CMTF医疗旅游展深圳站",
+      "event_type": "exhibition",
+      "scope_level": "city",
+      "source_url": "https://www.cnmeditours.com/new-blog/2026beijing-cmtf-ivf-longevity-expo",
+      "short_evidence": [
+        "7月15-17日在深圳"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "深圳市",
+      "start_at": "2027-07-15",
+      "end_at": "2027-07-17"
+    },
+    {
+      "event_id": "spec_b2975dbdf9b18c95",
+      "event_name": "2027 CMTF杭州站日期冲突待核验",
+      "event_type": "exhibition",
+      "scope_level": "city",
+      "source_url": "https://www.cnmeditours.com/new-blog/2026beijing-cmtf-ivf-longevity-expo",
+      "short_evidence": [
+        "9月9-10日杭州"
+      ],
+      "observed_at": "2026-12-01T02:21:13.211670+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "human_assisted",
+      "city_name": "杭州市",
+      "date_review_required": true
+    }
+  ]
+}
