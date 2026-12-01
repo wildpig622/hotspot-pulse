@@ -91,7 +91,7 @@ def relevance(row):
         priority = 'origin_market_review'
     elif not row.get('city_name'):
         priority = 'scope_review'
-    elif row.get('event_type') in {'exam', 'conference', 'exhibition', 'sports'} or re.search('体育馆|体育场|大剧院', row.get('venue_name', '')):
+    elif row.get('event_type') in {'exam', 'conference', 'exhibition', 'sports'} or re.search('体育馆|体育场|大剧院|会展中心|博览中心|奥体|竞技中心|亚冬馆', row.get('venue_name', '')):
         priority = 'priority_review'
     else:
         priority = 'unknown'
