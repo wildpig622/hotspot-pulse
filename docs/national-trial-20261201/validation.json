@@ -1,0 +1,46 @@
+{
+  "checked_at": "2026-12-01T03:01:50.179123+00:00",
+  "python_unittest": {
+    "passed": 197,
+    "failed": 0,
+    "command": "python -m unittest discover -s tests -q"
+  },
+  "node_tests": {
+    "passed": 36,
+    "failed": 0,
+    "files": [
+      "test_site.js",
+      "test_share_image.js",
+      "test_client.mjs"
+    ]
+  },
+  "business_js_syntax": "pass",
+  "asset_stamp_check": "pass",
+  "release_enable_patch_apply_check": "pass_not_applied",
+  "v1_contract_errors": [],
+  "v2_contract_errors": [],
+  "minimal_import_rows_validated": 60,
+  "personal_contact_matches_in_candidate_fields": [],
+  "credential_pattern_matches": [],
+  "limits": "Pattern scans are not a legal review; no new raw third-party bodies archived.",
+  "api_hashes": {
+    "business/calendar.json": "9415b0376b5f7a2615fe1fdcb2fda0e5b3fcf34e7d00c1eeee9f01cb3fa904e1",
+    "business/changes.json": "ea04cd69555a035d77d5c26097f6d9f43c80d099ee1ecaed45abd41dce10a438",
+    "business/focus.json": "81c3071afef76364eb08958f5aa275826837bd310041978277a701f3fd58e994",
+    "business/intelligence.json": "9d553039f3f100831f846764f5bc3727f978e8049a7b8fd83ed92176d736cfd1",
+    "business/national-status.json": "37171a58a1ef45bb02d2fe9d1e876a5e4e16a7a6c633ce052dd78bc4180fc9d4",
+    "business/state.json": "5ebec8afe10d5591d25e0aa733c558b05c85452059aa29cdba097706060a2db4",
+    "business/status.json": "fba851a42c1df7d44692bd942828a0bb1d9a6f1048a78fa65a5bd732f01fec97",
+    "v1/activities.json": "2e25490f9e3abf8ef0e5c7f7eeb8b41d73b5a79b2e99bf8edac3205a760ada17",
+    "v1/cities.json": "962a34ac0ffa1f55e535961df68932f5aa5db6b95e90981cea5269fd06889cab",
+    "v1/coverage.json": "4c1863ca4d310c635ef8c3535b42a66acb1ac7ef4bdd4d33a4d6ea3542532a81",
+    "v1/health.json": "7a1394809054dbb5a9a9c5a11e07a7e15865130118e631dda5690c29df2f4cf9",
+    "v1/hotspots.json": "e640dcccebdfe86b864636b5025223f29065e3b10297ea7246e3dd41e47f8a32",
+    "v2/changes.json": "75e0c55f14acb867e097cff0c98df4799ecbe761b32ffacb519fd04ec9e6e42b",
+    "v2/events.json": "3d86ca39acfb206b05729658aa3a04ebae57a701c9e97af607abdebe925c163c",
+    "v2/state.json": "d1f123745b82eb9cb63c06f4b1dca9f9d927d97c9573dd2057d908fe77ebb291"
+  },
+  "production_config_enabled": false,
+  "merged": false,
+  "deployed": false
+}

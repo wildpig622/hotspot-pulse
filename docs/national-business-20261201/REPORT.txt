@@ -1,0 +1,79 @@
+全国经营城市扩展验收报告（2026-12-01，北京时间）
+
+结论：NO-GO，不建议以“全国29城已充分覆盖”发布。已完成全部29城的分类型真实采集及增量开发，但有本地定档候选的经营城市仅9个；其余城市仍是来源或识别缺口，不能声称没有活动。全国性公告未计入城市本地活动数。本轮不合并、不部署、不写经营数据库、不提升verified。
+
+基线：main aae407cb73712b3fdaa78e78695bd913e431eb17；PR #10已Squash合并为5e8fdb125807e9d5b4080b72b8b3dd32804b7abc。最新既有生产任务46509783592成功；先前46363284401的采集和发布任务均成功，但失败报告任务返回失败，因此不能把整轮工作流失败等同于全部采集丢失。未修改这些任务。线上v2最近有效采集2026-11-30T20:47:36Z（北京时间12月1日04:47:36），轻量业务最后观察仍为11月27日。轻量业务陈旧不被页面重新生成时间掩盖。
+
+历史归档：重新匿名HEAD检查8项旧历史，仍全部HTTP200。没有下载旧归档正文；未重写main、未改变可见性。既有残余风险接受记录保留；本地未发现Support工单回执，不能声称已经提交或平台已清除。本轮未发送Support消息，亦不新增归档处置范围。
+
+实际投入与漏斗：203条城市×类型RSS查询，5,282条原始线索；官方栏目读取144篇正文，初始规则产出7条提议。复核排除2条引用研考日期的安全工作视频会议，2条归并已有研考/学术会议身份，3条省级考试新增候选。29次免费搜索（另1次可用性探测）产生初始20条提议；这些初始提议没有直接导入，泛标题、历史活动、排期汇总均拒绝自动成活动。读取自主发现的网址后人工拆分4条苏州/福州定档活动及1条昆明场次冲突情报；这5条是“网址自主发现、结构化人工辅助”，自动结构化验收成功数为0。不存在可信独立盲测分母，发现率继续未验收。
+
+另对29城公开票务首屏真实读取，394条卡片日期记录中仅筛出5条赛事/会展/场馆相关候选，389条未纳入重点事件，不能把这394条全部宣称为新增住宿需求。仅首屏，有翻页截断缺口；秀动卡片明确的开始日不代表完整展期、赛季或连续多日演出。记录标题注明结束日期待复核。票务身份沿用既有src_身份及v2 membership。
+
+统一数据：24条审阅后导入观察，22个新增稳定身份（3条省级考试、7条全国假期、2条定向回归、5条自主网址人工结构化、5条票务候选），另2条旧身份复查。保留原25个身份及其核验状态；隔离合并后47个累计身份、42条未来365天日历、4条待复核情报、76条观察。已过期的国考记录仍留在历史，退出未来日历不是删除。全国假期每个假期只有一条；全国研考继续使用既有off_4e9ff1b2d939。省级考试不推定所有经营城市均为考点；当地考试、实际考点、学校校历和客源地迁移仍需分源补证。
+
+ONER/Capper定向回归：均有2026-12-12西安演出证据；ONER票务页列西安奥体中心体育馆，Capper本地宝转载许可列曲江竞技中心。陕西文旅原始许可栏目本轮读取超时；不声称已读取两份原始许可证正文。票务/转载证据不足以升级verified，也没有推断售罄、观众人数或住宿收益。两条均明确targeted_regression，不计开放自主发现贡献。昆明薛之谦页面同时出现官宣4场和审批7场，完整日期未确认，保留待复核，不把12月19日至26日制造成连续场次。
+
+工程范围：沿用现有网站，只扩展经营城市筛选到config/cities.json所有29城，90天默认/365天可选；轻量业务API和v1/v2合同保持。新增两个显式运行的隔离采集脚本；生产Actions没有调用它们。免费搜索不是无人值守服务，也未新增定时调用。标准agent-import-1数据包可通过现有business_service入口导入隔离副本；生产导入及发布另待授权，不修改生产快照。此处event-catalog.json是审阅数据，不是已发布API。
+
+性能与回归：RSS/官方并发上限4，源站读取间隔1秒，正文1.5MB上限；免费搜索最多29次、遇429停止、不重试付费方案。前两条链路实测耗时约211秒，隔离业务组装约0.454秒；这不是长期稳定性或生产负载测试。Python全量181项通过，最后门禁重构后5项全国专项通过；Node消费者/页面共36项通过，业务JS语法、静态资源版本及diff检查通过。隔离合并确认v1/v2字节不变、旧25身份和核验状态保留。未执行线上页面变更及生产压测。
+
+来源失败与缺口：所有HTTP错误、robots拒绝、超时、栏目翻页及正文读取预算见source-checks.json，票务首屏限制见ticketing-pass.json。失败统计如下：
+{
+  "None:<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.scs.gov.cn'. (_ssl.c:1010)>": 1,
+  "None:robots_or_host_denial": 30,
+  "404:HTTP Error 404: Not Found": 43,
+  "None:<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>": 1,
+  "None:<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>": 3,
+  "None:Remote end closed connection without response": 2,
+  "302:HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily": 1,
+  "200:access_challenge": 2,
+  "412:HTTP Error 412: Precondition Failed": 3,
+  "None:<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1010)>": 1,
+  "403:HTTP Error 403: Forbidden": 6,
+  "521:HTTP Error 521: ": 1,
+  "404:HTTP Error 404: ": 2,
+  "None:<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>": 1,
+  "406:HTTP Error 406: Not Acceptable": 3,
+  "None:<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>": 1
+}
+
+29城当前本地未来365天定档候选数（不含全国、省级公告；0表示本次合格候选缺口）：
+成都市：0
+南京市：0
+重庆市：1
+杭州市：0
+武汉市：0
+西安市：6
+深圳市：0
+南昌市：0
+广州市：1
+长沙市：1
+贵阳市：0
+沈阳市：0
+哈尔滨市：0
+洛阳市：0
+珠海市：0
+昆明市：0
+郑州市：2
+南宁市：0
+徐州市：0
+合肥市：0
+苏州市：3
+福州市：1
+德阳市：0
+遂宁市：0
+济南市：10
+厦门市：0
+金华市：0
+天津市：6
+兰州市：0
+
+下一步（按发布阻塞排序）：
+1. 为仍为0的城市逐一落到教育局/学校、考试院/考点、会展中心和演出主办方的具体栏目，不能用政府门户可访问代表具体类别覆盖。
+2. 分拆已发现排期页的具名活动，取得当前主办方/票务证据；对会展结束日期、赛季场次、延期取消做复核，维持真实性门禁。
+3. 为29城建立不作为输入的独立人工基准；当前不能给出通过验收的自动发现率。
+4. 搜索免费通道长期稳定性独立观察，不作为生产依赖；当前29次预算耗尽后未继续扩张检索。
+5. 若决定试用部分增量，先刷新当时main及有效生产快照，再使用本次agent-import包隔离合并复验；本次隔离包不直接部署、不过期重用。
+
+文件：summary.json为总计；coverage-matrix.json为29城×7类矩阵；agent-import.json为24条审阅后增量；event-catalog.json为47条累计候选；review-decisions.json记录否决与身份归并；source-checks.json和ticketing-pass.json记录实际请求。原始正文仅保存在忽略的review目录，公开版本不包含完整网页归档、凭据或个人联系方式。

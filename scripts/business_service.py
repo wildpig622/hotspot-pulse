@@ -91,7 +91,7 @@ def relevance(row):
         priority = 'origin_market_review'
     elif not row.get('city_name'):
         priority = 'scope_review'
-    elif row.get('event_type') in {'exam', 'conference', 'exhibition', 'sports'} or re.search('体育馆|体育场|大剧院', row.get('venue_name', '')):
+    elif row.get('event_type') in {'exam', 'conference', 'exhibition', 'sports'} or re.search('体育馆|体育场|大剧院|会展中心|博览中心|奥体|竞技中心|亚冬馆', row.get('venue_name', '')):
         priority = 'priority_review'
     else:
         priority = 'unknown'
@@ -233,7 +233,7 @@ def build(api, now=None, imports=None, collection_ok=True, bootstrap=False, seed
             'collection_ok': collection_ok, 'search_mode': 'manual_agent_import',
             'official_rows_not_adapted': skipped,
             'bootstrap_applied_this_build': seeded,
-            'gaps': ['搜索尚非无人值守服务；需人工触发检索并导入', '三城和类别覆盖不完整；全国考试不代表当地考点', '日期冲突不进入日历；候选未经人工核验']}
+            'gaps': ['搜索尚非无人值守服务；需人工触发检索并导入', '经营城市和类别覆盖不完整；全国考试不代表当地考点', '日期冲突不进入日历；候选未经人工核验']}
     changes = sorted((o for o in state['observations'] if o.get('change_kind') != 'evidence_recheck'), key=lambda o: stamp(o['observed_at']), reverse=True)[:200]
     payloads = {'state': state, 'focus': {'meta': meta, 'data': [r for r in dated if r['operating_relevance_candidate']['review_priority'] in {'priority_review', 'origin_market_review'}]},
                 'calendar': {'meta': meta, 'data': dated}, 'intelligence': {'meta': meta, 'data': undated},
