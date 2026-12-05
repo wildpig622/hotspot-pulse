@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": "business-1",
-    "generated_at": "2026-12-05T05:54:13+00:00",
+    "generated_at": "2026-12-05T16:47:39+00:00",
     "default_days": 90,
     "horizon_days": 365,
     "last_observed_at": "2026-11-27T03:16:20.004653+00:00",
@@ -40,38 +40,6 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "date_review_required": false,
-      "operating_relevance_candidate": {
-        "review_priority": "priority_review",
-        "audience_scale": null,
-        "lodging_increment_grade": "unknown",
-        "revenue_impact": null
-      },
-      "source_presence": "retained_until_explicit_change"
-    },
-    {
-      "event_id": "off_7a191ac7f8bf",
-      "review_status": "pending",
-      "first_seen_at": "2026-11-26T07:11:04Z",
-      "event_name": "天津市2027年度公务员专业科目笔试",
-      "event_type": "exam",
-      "city_name": "天津市",
-      "scope_level": "city",
-      "start_at": "2026-12-05",
-      "end_at": "2026-12-05",
-      "sessions": [
-        {
-          "start_at": "2026-12-05",
-          "end_at": "2026-12-05"
-        }
-      ],
-      "last_observed_at": "2026-11-27T03:01:55Z",
-      "source_url": "https://www.tj.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zkly/zk/202611/t20261103_7649185.html",
-      "short_evidence": [
-        "天津市2027年度考试录用公务员公告",
-        "12月5日下午：14:30—16:30"
-      ],
-      "observation_type": "observed",
       "date_review_required": false,
       "operating_relevance_candidate": {
         "review_priority": "priority_review",
