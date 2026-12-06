@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": "business-1",
-    "generated_at": "2026-12-06T05:41:44+00:00",
+    "generated_at": "2026-12-06T16:47:59+00:00",
     "default_days": 90,
     "horizon_days": 365,
     "last_observed_at": "2026-11-27T03:16:20.004653+00:00",
@@ -16,100 +16,6 @@
     ]
   },
   "data": [
-    {
-      "event_id": "p4_xuliang_jinan",
-      "review_status": "pending",
-      "first_seen_at": "2026-11-27T02:04:24Z",
-      "event_name": "徐良时间折叠济南站",
-      "event_type": "concert",
-      "city_name": "济南市",
-      "scope_level": "city",
-      "venue_name": "济南奥林匹克体育中心体育馆",
-      "start_at": "2026-12-04",
-      "end_at": "2026-12-06",
-      "last_observed_at": "2026-11-27T03:01:45Z",
-      "source_url": "https://www.thepaper.cn/newsDetail_forward_34452838",
-      "short_evidence": [
-        "徐良2026“时间折叠”巡回演唱会",
-        "12月4日、5日、6日连续三晚",
-        "济南奥林匹克体育中心体育馆"
-      ],
-      "observation_type": "observed",
-      "sessions": [
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-06"
-      ],
-      "date_review_required": false,
-      "operating_relevance_candidate": {
-        "review_priority": "priority_review",
-        "audience_scale": null,
-        "lodging_increment_grade": "unknown",
-        "revenue_impact": null
-      },
-      "source_presence": "retained_until_explicit_change"
-    },
-    {
-      "event_id": "off_04f5d5bcf753",
-      "review_status": "pending",
-      "first_seen_at": "2026-11-26T07:11:04Z",
-      "event_name": "天津市2027年度公务员公共科目笔试",
-      "event_type": "exam",
-      "city_name": "天津市",
-      "scope_level": "city",
-      "start_at": "2026-12-06",
-      "end_at": "2026-12-06",
-      "sessions": [
-        {
-          "start_at": "2026-12-06",
-          "end_at": "2026-12-06"
-        }
-      ],
-      "last_observed_at": "2026-11-27T03:01:55Z",
-      "source_url": "https://www.tj.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zkly/zk/202611/t20261103_7649185.html",
-      "short_evidence": [
-        "天津市2027年度考试录用公务员公告",
-        "12月6日上午：09:00—11:00",
-        "12月6日下午：14:00—16:30"
-      ],
-      "observation_type": "observed",
-      "date_review_required": false,
-      "operating_relevance_candidate": {
-        "review_priority": "priority_review",
-        "audience_scale": null,
-        "lodging_increment_grade": "unknown",
-        "revenue_impact": null
-      },
-      "source_presence": "retained_until_explicit_change"
-    },
-    {
-      "event_id": "p4_jinan_civil_public",
-      "review_status": "pending",
-      "first_seen_at": "2026-11-27T02:04:30Z",
-      "event_name": "济南2027年度公务员公共科目笔试",
-      "event_type": "exam",
-      "city_name": "济南市",
-      "scope_level": "city",
-      "venue_name": "济南考区，具体考场见准考证",
-      "start_at": "2026-12-06",
-      "end_at": "2026-12-06",
-      "last_observed_at": "2026-11-27T03:01:49Z",
-      "source_url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_c9023da22f034149aa512e23fd1fc7ec.html",
-      "short_evidence": [
-        "2027年度济南市各级机关考试录用公务员公告发布",
-        "12月6日上午",
-        "12月6日下午"
-      ],
-      "observation_type": "observed",
-      "date_review_required": false,
-      "operating_relevance_candidate": {
-        "review_priority": "priority_review",
-        "audience_scale": null,
-        "lodging_increment_grade": "unknown",
-        "revenue_impact": null
-      },
-      "source_presence": "retained_until_explicit_change"
-    },
     {
       "event_id": "off_230eef02680c",
       "review_status": "pending",
