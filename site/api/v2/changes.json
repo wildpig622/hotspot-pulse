@@ -2,40 +2,10 @@
   "meta": {
     "api_version": "v2",
     "schema_version": "2.0",
-    "cursor": 13270,
-    "cursor_floor": 3270
+    "cursor": 13273,
+    "cursor_floor": 3273
   },
   "data": [
-    {
-      "cursor": 3271,
-      "event_id": "hp_066d8fa8d11e9070",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-08T04:16:36Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 3272,
-      "event_id": "hp_15ee80050c936a2c",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-08T04:16:36Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 3273,
-      "event_id": "hp_1f599b8cc8146b80",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-08T04:16:36Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
     {
       "cursor": 3274,
       "event_id": "hp_26f6be06236e1458",
@@ -100617,6 +100587,36 @@
       "change_type": "updated",
       "observed_at": "2026-12-06T16:47:59Z",
       "changed_fields": []
+    },
+    {
+      "cursor": 13271,
+      "event_id": "hp_5e9330da74ad6b8a",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-07T21:22:42Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 13272,
+      "event_id": "hp_81316503d1655ba8",
+      "revision": 5,
+      "change_type": "updated",
+      "observed_at": "2026-12-07T21:22:42Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 13273,
+      "event_id": "hp_f9f83bc30d394c09",
+      "revision": 4,
+      "change_type": "updated",
+      "observed_at": "2026-12-07T21:22:42Z",
+      "changed_fields": [
+        "availability"
+      ]
     }
   ]
 }

@@ -2,14 +2,14 @@
   "meta": {
     "api_version": "v2",
     "schema_version": "2.0",
-    "generated_at": "2026-12-07T06:02:27Z",
+    "generated_at": "2026-12-07T21:22:42Z",
     "last_collection_at": "2026-12-06T16:47:59Z",
     "collection_status": "failed",
     "using_cached_data": true,
     "event_count": 3868,
     "source_record_count": 3851,
     "linked_record_reduction": 10,
-    "cursor": 13270,
+    "cursor": 13273,
     "coverage_status": "partial",
     "schedule_local": [
       "08:00",
@@ -66,8 +66,8 @@
     "configured_query_count": 406,
     "last_successful_collection_at": "2026-12-06T16:47:59Z",
     "expires_at": "2026-12-07T10:47:59Z",
-    "is_stale": false,
-    "age_hours": 13.24
+    "is_stale": true,
+    "age_hours": 28.58
   },
   "data": [
     {
@@ -202198,8 +202198,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_81316503d1655ba8",
@@ -202311,8 +202311,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_24d350c22655a7d5",
@@ -203011,8 +203011,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_0943e6ac23d74968",
