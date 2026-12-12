@@ -1,0 +1,38 @@
+{
+  "plan_checks": [
+    {
+      "url": "https://m.expoci.com/zhanhui",
+      "records": 9,
+      "next_links": []
+    }
+  ],
+  "pages_budget": 5,
+  "pages_read": 1,
+  "raw_split_records": 9,
+  "checks": [
+    {
+      "url": "https://m.expoci.com/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:18:24Z",
+      "http_status": 200,
+      "final_url": "https://m.expoci.com/robots.txt",
+      "status": "ok",
+      "sha256": "ad8160befc59c6a73693976d23b8e2aadbbc90eb2bbdf02470bc2fdaf18a8a6f",
+      "encoding": "utf-8",
+      "bytes": 67,
+      "elapsed_seconds": 0.562
+    },
+    {
+      "url": "https://m.expoci.com/zhanhui",
+      "role": "national_exhibition_plan",
+      "checked_at": "2026-12-01T02:18:25Z",
+      "http_status": 200,
+      "final_url": "https://m.expoci.com/zhanhui/",
+      "status": "ok",
+      "sha256": "be20ccad275dcadd195b016029cbe50fb3cf944362154362f5519e2461681df4",
+      "encoding": "utf-8",
+      "bytes": 34654,
+      "elapsed_seconds": 0.891
+    }
+  ]
+}

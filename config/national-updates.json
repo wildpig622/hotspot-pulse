@@ -1,0 +1,11 @@
+{
+  "enabled": false,
+  "workers": 3,
+  "host_interval_seconds": 1,
+  "timeout_seconds": 10,
+  "max_response_bytes": 1500000,
+  "ticket_pages_per_city": 2,
+  "exhibition_url": "https://m.expoci.com/zhanhui",
+  "identity_links": {"national_exam_2027": "off_4e9ff1b2d939"},
+  "policy": "Release candidate only; enable after explicit release approval. Pending candidates; no search provider, no paid service, no deletion on missing results. Ticket source is nationwide schema, not complete market coverage."
+}
