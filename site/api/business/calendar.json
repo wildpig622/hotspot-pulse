@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": "business-1",
-    "generated_at": "2026-12-13T11:32:56+00:00",
+    "generated_at": "2026-12-14T12:19:19+00:00",
     "default_days": 90,
     "horizon_days": 365,
     "last_observed_at": "2026-11-27T03:16:20.004653+00:00",
@@ -16,38 +16,6 @@
     ]
   },
   "data": [
-    {
-      "event_id": "off_230eef02680c",
-      "review_status": "pending",
-      "first_seen_at": "2026-11-26T07:13:19Z",
-      "event_name": "区域国别研究与国家语言能力建设学术研讨会",
-      "event_type": "conference",
-      "city_name": "济南市",
-      "scope_level": "organizer",
-      "start_at": "2026-12-11",
-      "end_at": "2026-12-13",
-      "sessions": [
-        {
-          "start_at": "2026-12-11",
-          "end_at": "2026-12-13"
-        }
-      ],
-      "last_observed_at": "2026-11-27T03:01:53Z",
-      "source_url": "https://www.flc.sdu.edu.cn/info/1150/23835.htm",
-      "short_evidence": [
-        "会议时间：2026年12月11日至13日",
-        "会议地点：山东济南（具体会场另行通知）"
-      ],
-      "observation_type": "observed",
-      "date_review_required": false,
-      "operating_relevance_candidate": {
-        "review_priority": "priority_review",
-        "audience_scale": null,
-        "lodging_increment_grade": "unknown",
-        "revenue_impact": null
-      },
-      "source_presence": "retained_until_explicit_change"
-    },
     {
       "event_id": "p4_laolang_tianjin",
       "review_status": "pending",
