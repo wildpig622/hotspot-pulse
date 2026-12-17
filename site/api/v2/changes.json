@@ -2,1084 +2,10 @@
   "meta": {
     "api_version": "v2",
     "schema_version": "2.0",
-    "cursor": 15112,
-    "cursor_floor": 5112
+    "cursor": 15214,
+    "cursor_floor": 5214
   },
   "data": [
-    {
-      "cursor": 5113,
-      "event_id": "hp_3353f1847f872c39",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5114,
-      "event_id": "hp_433eea152ef12259",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5115,
-      "event_id": "hp_0f893c1fcc81d308",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5116,
-      "event_id": "hp_3164a30de66ce279",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5117,
-      "event_id": "hp_de8aedf0bf4a2552",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5118,
-      "event_id": "hp_64cad59583cc5a26",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5119,
-      "event_id": "hp_790c890fd8d14aa4",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5120,
-      "event_id": "hp_96fe3fad66ff3747",
-      "revision": 1,
-      "change_type": "created",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "event_name",
-        "city_name",
-        "sessions",
-        "event_status",
-        "availability",
-        "member_record_ids"
-      ]
-    },
-    {
-      "cursor": 5121,
-      "event_id": "hp_e72c2c43e1d14880",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5122,
-      "event_id": "hp_34555b8b0e04810d",
-      "revision": 1,
-      "change_type": "created",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "event_name",
-        "city_name",
-        "sessions",
-        "event_status",
-        "availability",
-        "member_record_ids"
-      ]
-    },
-    {
-      "cursor": 5123,
-      "event_id": "hp_73536f22c4d974ca",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5124,
-      "event_id": "hp_c9efaa25cae91980",
-      "revision": 1,
-      "change_type": "created",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "event_name",
-        "city_name",
-        "sessions",
-        "event_status",
-        "availability",
-        "member_record_ids"
-      ]
-    },
-    {
-      "cursor": 5125,
-      "event_id": "hp_7ba2f7d6d2c73226",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5126,
-      "event_id": "hp_89153cb0a80db81c",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5127,
-      "event_id": "hp_1baa1d4bc23f5b00",
-      "revision": 1,
-      "change_type": "created",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "event_name",
-        "city_name",
-        "sessions",
-        "event_status",
-        "availability",
-        "member_record_ids"
-      ]
-    },
-    {
-      "cursor": 5128,
-      "event_id": "hp_6d7a5d5658d4a1f3",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5129,
-      "event_id": "hp_85148abd2beff996",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5130,
-      "event_id": "hp_66cb54471ea2ac01",
-      "revision": 1,
-      "change_type": "created",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "event_name",
-        "city_name",
-        "venue_name",
-        "sessions",
-        "event_status",
-        "availability",
-        "member_record_ids"
-      ]
-    },
-    {
-      "cursor": 5131,
-      "event_id": "hp_ecb52bfd3e0a57ff",
-      "revision": 1,
-      "change_type": "created",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "event_name",
-        "city_name",
-        "sessions",
-        "event_status",
-        "availability",
-        "member_record_ids"
-      ]
-    },
-    {
-      "cursor": 5132,
-      "event_id": "hp_d5310b52ba3a1445",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5133,
-      "event_id": "hp_61725abfe990771a",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5134,
-      "event_id": "hp_9582c7af6a82110b",
-      "revision": 1,
-      "change_type": "created",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "event_name",
-        "city_name",
-        "sessions",
-        "event_status",
-        "availability",
-        "member_record_ids"
-      ]
-    },
-    {
-      "cursor": 5135,
-      "event_id": "hp_f0881c259396eeef",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5136,
-      "event_id": "hp_dca1fe57d98cd813",
-      "revision": 1,
-      "change_type": "created",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "event_name",
-        "city_name",
-        "venue_name",
-        "sessions",
-        "event_status",
-        "availability",
-        "member_record_ids"
-      ]
-    },
-    {
-      "cursor": 5137,
-      "event_id": "hp_c3e0aaee7ce2b262",
-      "revision": 1,
-      "change_type": "created",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "event_name",
-        "city_name",
-        "venue_name",
-        "sessions",
-        "event_status",
-        "availability",
-        "member_record_ids"
-      ]
-    },
-    {
-      "cursor": 5138,
-      "event_id": "hp_d64e1f816db10b47",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5139,
-      "event_id": "hp_ab71c04acbb896bd",
-      "revision": 1,
-      "change_type": "created",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "event_name",
-        "city_name",
-        "venue_name",
-        "sessions",
-        "event_status",
-        "availability",
-        "member_record_ids"
-      ]
-    },
-    {
-      "cursor": 5140,
-      "event_id": "hp_e2d6cd981b26b742",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5141,
-      "event_id": "hp_cf7e23d14ee58775",
-      "revision": 1,
-      "change_type": "created",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "event_name",
-        "city_name",
-        "venue_name",
-        "sessions",
-        "event_status",
-        "availability",
-        "member_record_ids"
-      ]
-    },
-    {
-      "cursor": 5142,
-      "event_id": "hp_6a1013d4dff79b42",
-      "revision": 1,
-      "change_type": "created",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "event_name",
-        "city_name",
-        "venue_name",
-        "sessions",
-        "event_status",
-        "availability",
-        "member_record_ids"
-      ]
-    },
-    {
-      "cursor": 5143,
-      "event_id": "hp_1bb7c7f99cb7f78c",
-      "revision": 1,
-      "change_type": "created",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "event_name",
-        "city_name",
-        "venue_name",
-        "sessions",
-        "event_status",
-        "availability",
-        "member_record_ids"
-      ]
-    },
-    {
-      "cursor": 5144,
-      "event_id": "hp_9cb5f89d5f134500",
-      "revision": 1,
-      "change_type": "created",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "event_name",
-        "city_name",
-        "venue_name",
-        "sessions",
-        "event_status",
-        "availability",
-        "member_record_ids"
-      ]
-    },
-    {
-      "cursor": 5145,
-      "event_id": "hp_ad25aecc900c968d",
-      "revision": 1,
-      "change_type": "created",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "event_name",
-        "city_name",
-        "venue_name",
-        "sessions",
-        "event_status",
-        "availability",
-        "member_record_ids"
-      ]
-    },
-    {
-      "cursor": 5146,
-      "event_id": "hp_3fb1b24946ab4fcd",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5147,
-      "event_id": "hp_3a2ccd0bdd0c93c8",
-      "revision": 1,
-      "change_type": "created",
-      "observed_at": "2026-11-14T04:49:33Z",
-      "changed_fields": [
-        "event_name",
-        "city_name",
-        "sessions",
-        "event_status",
-        "availability",
-        "member_record_ids"
-      ]
-    },
-    {
-      "cursor": 5148,
-      "event_id": "hp_1c316a2cce777395",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5149,
-      "event_id": "hp_9542102e19b3a8ba",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5150,
-      "event_id": "hp_b1d1f6c461e308c5",
-      "revision": 1,
-      "change_type": "created",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "event_name",
-        "city_name",
-        "sessions",
-        "event_status",
-        "availability",
-        "member_record_ids"
-      ]
-    },
-    {
-      "cursor": 5151,
-      "event_id": "hp_10e3fe13f3afc262",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5152,
-      "event_id": "hp_107e6f033bbf72eb",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5153,
-      "event_id": "hp_190b8702c661cf61",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5154,
-      "event_id": "hp_24b3479b90683733",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5155,
-      "event_id": "hp_6444a499ebc72193",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5156,
-      "event_id": "hp_72fd9d14ed4983fd",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5157,
-      "event_id": "hp_a23fe9e4173954cc",
-      "revision": 5,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5158,
-      "event_id": "hp_f149565d42503871",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5159,
-      "event_id": "hp_265eae1fb2b8015b",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5160,
-      "event_id": "hp_0e301ea03e3d2850",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5161,
-      "event_id": "hp_63e87a234b37f2d1",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5162,
-      "event_id": "hp_b10e8cceed62267c",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5163,
-      "event_id": "hp_f3ec51233a143d8a",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5164,
-      "event_id": "hp_0ef42cda589ca645",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5165,
-      "event_id": "hp_5c762c58d172bf4f",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5166,
-      "event_id": "hp_cd9124ef4d7b5f55",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5167,
-      "event_id": "hp_4ba850302df12343",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5168,
-      "event_id": "hp_566fb165267e5c11",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5169,
-      "event_id": "hp_76f82917cb4bb94f",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5170,
-      "event_id": "hp_e6c25fd427933f9f",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5171,
-      "event_id": "hp_ff03429e239d966f",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5172,
-      "event_id": "hp_81eb3b8a2d43dae9",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5173,
-      "event_id": "hp_38b859558cfe8e37",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5174,
-      "event_id": "hp_a13fdf82b7b64d99",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5175,
-      "event_id": "hp_a9fde8d899b6c7c9",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5176,
-      "event_id": "hp_b6281deb864af5dc",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5177,
-      "event_id": "hp_dc17afd626209763",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5178,
-      "event_id": "hp_ea74872627b14938",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5179,
-      "event_id": "hp_ef4bf390ab17a46d",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5180,
-      "event_id": "hp_07472ad41865b1b9",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5181,
-      "event_id": "hp_08b969c45ca60c4e",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5182,
-      "event_id": "hp_12c08c379021154e",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5183,
-      "event_id": "hp_1bcd25e60ca5ec86",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5184,
-      "event_id": "hp_2edab30b52b79aaa",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5185,
-      "event_id": "hp_3861b3c825d038ea",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5186,
-      "event_id": "hp_47f3f6e48297337f",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5187,
-      "event_id": "hp_4d1e19d7026ae741",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 5188,
-      "event_id": "hp_894a28275b8c065b",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5189,
-      "event_id": "hp_a2e1d19ff0322106",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5190,
-      "event_id": "hp_af0d2b16ccb35f3b",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5191,
-      "event_id": "hp_b30a27dd990c5461",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5192,
-      "event_id": "hp_c4f01bae688c1f46",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5193,
-      "event_id": "hp_d61f69026789eb16",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5194,
-      "event_id": "hp_e7ef9a5d25691e6f",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5195,
-      "event_id": "hp_f6d647f93bc3641a",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5196,
-      "event_id": "hp_fb0607022c30936a",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5197,
-      "event_id": "hp_ff2d62fe07b64fdd",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5198,
-      "event_id": "hp_1ecbecfe75657c3a",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5199,
-      "event_id": "hp_2e543dbbaf345bb3",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5200,
-      "event_id": "hp_39279d2ce9fccd53",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5201,
-      "event_id": "hp_3d23cd4b7920f401",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5202,
-      "event_id": "hp_42789bd7842b0682",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5203,
-      "event_id": "hp_49e235ec6f44b34e",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5204,
-      "event_id": "hp_518ba38295b06f82",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5205,
-      "event_id": "hp_786e6a739e137d53",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5206,
-      "event_id": "hp_7e873008bf7f3027",
-      "revision": 5,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5207,
-      "event_id": "hp_8e698430888fd269",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5208,
-      "event_id": "hp_9aefe709a28a502a",
-      "revision": 3,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5209,
-      "event_id": "hp_beee66f269622178",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5210,
-      "event_id": "hp_cc0bfc7190ff1042",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5211,
-      "event_id": "hp_0afec28edd568bf7",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5212,
-      "event_id": "hp_9bedd6a1ba3b740a",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5213,
-      "event_id": "hp_c99a429a0db8627c",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
-    {
-      "cursor": 5214,
-      "event_id": "hp_0ae5ac061beb86b7",
-      "revision": 6,
-      "change_type": "updated",
-      "observed_at": "2026-11-14T14:44:25Z",
-      "changed_fields": [
-        "availability"
-      ]
-    },
     {
       "cursor": 5215,
       "event_id": "hp_252dd89bd2b47e45",
@@ -100232,6 +99158,1125 @@
       "revision": 1,
       "change_type": "created",
       "observed_at": "2026-12-16T10:57:19Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15113,
+      "event_id": "hp_5b0c5ac192d3af9a",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15114,
+      "event_id": "hp_54921becc40b47b6",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15115,
+      "event_id": "hp_9d2107075cc8bb48",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15116,
+      "event_id": "hp_c1b1e0203a720d71",
+      "revision": 5,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15117,
+      "event_id": "hp_712140be49741ad7",
+      "revision": 2,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15118,
+      "event_id": "hp_9c6c398421631612",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15119,
+      "event_id": "hp_6ebeba7fed774889",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15120,
+      "event_id": "hp_a1c596f8242d554d",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15121,
+      "event_id": "hp_fbaa1c677b49856e",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15122,
+      "event_id": "hp_9c4465e8eae0f216",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15123,
+      "event_id": "hp_82a3d26e06ef1477",
+      "revision": 7,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15124,
+      "event_id": "hp_f96971cf30f8b986",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15125,
+      "event_id": "hp_5808594a53e38c89",
+      "revision": 6,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15126,
+      "event_id": "hp_2e105e6a08df312c",
+      "revision": 8,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15127,
+      "event_id": "hp_73c84a7dec92092f",
+      "revision": 2,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15128,
+      "event_id": "hp_44f856fb1e0cfa0b",
+      "revision": 2,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15129,
+      "event_id": "hp_60fb25ea3da4e37f",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15130,
+      "event_id": "hp_627c9a77234a7dd9",
+      "revision": 2,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15131,
+      "event_id": "hp_62f6b735ef35d975",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15132,
+      "event_id": "hp_805acfa1530c6e17",
+      "revision": 4,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15133,
+      "event_id": "hp_eaeffafc4aae52eb",
+      "revision": 2,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15134,
+      "event_id": "hp_8c1fbcc257ca3f78",
+      "revision": 5,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15135,
+      "event_id": "hp_2f573f3ed535d4c3",
+      "revision": 6,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15136,
+      "event_id": "hp_815dba8e5ad4729f",
+      "revision": 5,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15137,
+      "event_id": "hp_4db66362a914b8a8",
+      "revision": 7,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15138,
+      "event_id": "hp_c51ce672320c957e",
+      "revision": 10,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15139,
+      "event_id": "hp_1439db140ac29c07",
+      "revision": 2,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15140,
+      "event_id": "hp_799c2459fa2e60d3",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15141,
+      "event_id": "hp_02dffeb24ab97a6b",
+      "revision": 6,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15142,
+      "event_id": "hp_afa9e039bba1f0e0",
+      "revision": 2,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15143,
+      "event_id": "hp_b1a205a1195d1cc7",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15144,
+      "event_id": "hp_c71c9196b2621a57",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15145,
+      "event_id": "hp_814c20e8db1169bf",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15146,
+      "event_id": "hp_27fd49261706e020",
+      "revision": 6,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15147,
+      "event_id": "hp_223ddc0ffa803c16",
+      "revision": 2,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15148,
+      "event_id": "hp_06e5905b21e5ae81",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15149,
+      "event_id": "hp_77d1d2abd0d36fc4",
+      "revision": 9,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15150,
+      "event_id": "hp_d78aca502a6542cc",
+      "revision": 6,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15151,
+      "event_id": "hp_9b7c7c083d433c1b",
+      "revision": 4,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15152,
+      "event_id": "hp_e16ab17f1bcccc1c",
+      "revision": 6,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15153,
+      "event_id": "hp_12a8060a80535ba5",
+      "revision": 5,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15154,
+      "event_id": "hp_3406557ee5e79a0c",
+      "revision": 4,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15155,
+      "event_id": "hp_b69fa453e60ac0bf",
+      "revision": 12,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15156,
+      "event_id": "hp_f078698e6e60ac37",
+      "revision": 4,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15157,
+      "event_id": "hp_6d9b8587af8487bd",
+      "revision": 6,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15158,
+      "event_id": "hp_28726028191fe57f",
+      "revision": 2,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15159,
+      "event_id": "hp_37b3076961e7a134",
+      "revision": 5,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15160,
+      "event_id": "hp_67de0fde101570bd",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15161,
+      "event_id": "hp_e80207883b19153a",
+      "revision": 5,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15162,
+      "event_id": "hp_2f807e911ea76bda",
+      "revision": 4,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15163,
+      "event_id": "hp_3a45d250f6e199f4",
+      "revision": 2,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15164,
+      "event_id": "hp_5486e5dbdafd15c5",
+      "revision": 5,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15165,
+      "event_id": "hp_3df7b5f727abdecf",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15166,
+      "event_id": "hp_ea5a2b5bbec5a8f9",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15167,
+      "event_id": "hp_bd0e101b310a752b",
+      "revision": 4,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15168,
+      "event_id": "hp_3d07e34c56b73deb",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name"
+      ]
+    },
+    {
+      "cursor": 15169,
+      "event_id": "hp_d076238ac2badde0",
+      "revision": 5,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15170,
+      "event_id": "hp_fd8637ebfe515bc9",
+      "revision": 4,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15171,
+      "event_id": "hp_42ca15b2f9cf9d9f",
+      "revision": 7,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15172,
+      "event_id": "hp_d7d6be52fd4c2342",
+      "revision": 4,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15173,
+      "event_id": "hp_e9abcf3ad2a6d200",
+      "revision": 4,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15174,
+      "event_id": "hp_7a0ec420be6536c6",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15175,
+      "event_id": "hp_a34bb6f03200d46a",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15176,
+      "event_id": "hp_addd52f06ad3d38d",
+      "revision": 6,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15177,
+      "event_id": "hp_feae97dfd471fbcb",
+      "revision": 9,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15178,
+      "event_id": "hp_3543df5bd5e9e82e",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15179,
+      "event_id": "hp_729a6b8e5919093d",
+      "revision": 2,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15180,
+      "event_id": "hp_833bef99a372c1b0",
+      "revision": 2,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15181,
+      "event_id": "hp_488bcaee2c304a13",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15182,
+      "event_id": "hp_1c7bb891b63b2b1e",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15183,
+      "event_id": "hp_42ecf4d8b1617182",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15184,
+      "event_id": "hp_0c614ced7cc88924",
+      "revision": 5,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15185,
+      "event_id": "hp_9cb5f89d5f134500",
+      "revision": 4,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15186,
+      "event_id": "hp_366421801d0a156e",
+      "revision": 2,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15187,
+      "event_id": "hp_b21a83f74900eee5",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15188,
+      "event_id": "hp_a927d4a2e4fc47ac",
+      "revision": 2,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15189,
+      "event_id": "hp_3cfb65fbd37e6377",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15190,
+      "event_id": "hp_48562362fd359eb1",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15191,
+      "event_id": "hp_212b304fabfb0e27",
+      "revision": 5,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15192,
+      "event_id": "hp_294497821d09c750",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15193,
+      "event_id": "hp_ae868344d9f75e22",
+      "revision": 6,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15194,
+      "event_id": "hp_4ac2eca96c67b3d2",
+      "revision": 4,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15195,
+      "event_id": "hp_83f99c81662fdc4a",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15196,
+      "event_id": "hp_c0aa786b99930d25",
+      "revision": 2,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15197,
+      "event_id": "hp_68e29b982365992f",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15198,
+      "event_id": "hp_6610f217e81e8857",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15199,
+      "event_id": "hp_5117dc2972f98aa0",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15200,
+      "event_id": "hp_a26309c5cc7f6e83",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": []
+    },
+    {
+      "cursor": 15201,
+      "event_id": "hp_d64de4a5a11f1d43",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15202,
+      "event_id": "hp_a34b031cf3cda988",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15203,
+      "event_id": "hp_9b007015c0a5e1a1",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15204,
+      "event_id": "hp_e4c61c89b1326448",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15205,
+      "event_id": "hp_b81d1f01d52d3bcf",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15206,
+      "event_id": "hp_5cdd00906d0b9fde",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15207,
+      "event_id": "hp_245254f4e8dbd03b",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15208,
+      "event_id": "hp_41a307968135d5dc",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15209,
+      "event_id": "hp_e5e4279d416c8ffc",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15210,
+      "event_id": "hp_b3cd3ecdd2bc2673",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15211,
+      "event_id": "hp_23b8395836084fdd",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15212,
+      "event_id": "hp_83cf5c4bf2a56f96",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "event_name",
+        "city_name",
+        "venue_name",
+        "sessions",
+        "event_status",
+        "availability",
+        "member_record_ids"
+      ]
+    },
+    {
+      "cursor": 15213,
+      "event_id": "hp_81ae6eca529d11af",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-17T04:34:12Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 15214,
+      "event_id": "hp_121667b240ad4ec9",
+      "revision": 1,
+      "change_type": "created",
+      "observed_at": "2026-12-17T04:34:12Z",
       "changed_fields": [
         "event_name",
         "city_name",
