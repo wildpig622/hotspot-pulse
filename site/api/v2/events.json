@@ -2,10 +2,10 @@
   "meta": {
     "api_version": "v2",
     "schema_version": "2.0",
-    "generated_at": "2026-12-19T03:46:50Z",
+    "generated_at": "2026-12-19T13:49:51Z",
     "last_collection_at": "2026-12-19T03:46:51Z",
-    "collection_status": "healthy",
-    "using_cached_data": false,
+    "collection_status": "failed",
+    "using_cached_data": true,
     "event_count": 4401,
     "source_record_count": 4346,
     "linked_record_reduction": 10,
@@ -67,7 +67,7 @@
     "last_successful_collection_at": "2026-12-19T03:46:51Z",
     "expires_at": "2026-12-19T21:46:51Z",
     "is_stale": false,
-    "age_hours": 0
+    "age_hours": 10.05
   },
   "data": [
     {
