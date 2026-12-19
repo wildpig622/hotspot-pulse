@@ -1,0 +1,43 @@
+{
+  "production_point": "aae407cb73712b3fdaa78e78695bd913e431eb17",
+  "backups": {
+    "production-aae407c.bundle": {
+      "sha256": "874cf763a4aae4cea03b50fcbaff775847f1ce20a483c1ecbc2e7bd884c37d1b",
+      "bytes": 35016534
+    },
+    "production-aae407c-site.zip": {
+      "sha256": "73200161059f4ad630cfdc49c64466247a74c1a1a958d13926c13768bcf92dcf",
+      "bytes": 9079180
+    }
+  },
+  "backup_files": {
+    "app.js": "471d4a427a519e9812e9db34ae937a3692ab83df7cc90d6ee62e31925cd7d9da",
+    "business.js": "e53258e8ac912adc0b2f3e7b00c40d4a8ec5e9630131878f64aad7c1139ff589",
+    "hotspot-client.mjs": "87d78d635b2c50de8e951d35360895d770662c661907d48cef88d43ac6c0f9db",
+    "index.html": "864aa36e4fc3241b42bfa45fd55c1da821718a57b2611829a8796ceac7bbe5cb",
+    "share-image.js": "962c1a6d8460c53598427e9f4e3599b1b95d937ae2b11523312c678a8dc43f21",
+    "styles.css": "0e05ae594b0255e35f22e5ea84c2c5dfc0830886f25e0b69562704f6499f1b30",
+    "api/business/calendar.json": "c8bb777f223c6d3bfb6d0ca4dde1ed974de4ebc7fb3d8c9b204adfaae71490a5",
+    "api/business/changes.json": "89abe2847cf85adef1f0838c75e316b51fa6930c1075cf34edbed9759441d13c",
+    "api/business/focus.json": "1c66c2a2b85c460aa77f27f9b12de330e077b574faff8418ac5df18c52a0264e",
+    "api/business/intelligence.json": "85c510b930053ce3564adea58da5d9a7eecdf4f39ab36f3ba6c246125f9dbfb2",
+    "api/business/state.json": "ae7af041a158090ba15772409ce378240b6699f241391e6420caa798e5bf8a79",
+    "api/business/status.json": "3eab323d31ebbc62c9e07068528432f7bb581eb202a05e0d506e8ee0e580faa8",
+    "api/v1/activities.json": "2e25490f9e3abf8ef0e5c7f7eeb8b41d73b5a79b2e99bf8edac3205a760ada17",
+    "api/v1/cities.json": "962a34ac0ffa1f55e535961df68932f5aa5db6b95e90981cea5269fd06889cab",
+    "api/v1/coverage.json": "4c1863ca4d310c635ef8c3535b42a66acb1ac7ef4bdd4d33a4d6ea3542532a81",
+    "api/v1/health.json": "7a1394809054dbb5a9a9c5a11e07a7e15865130118e631dda5690c29df2f4cf9",
+    "api/v1/hotspots.json": "e640dcccebdfe86b864636b5025223f29065e3b10297ea7246e3dd41e47f8a32",
+    "api/v2/changes.json": "75e0c55f14acb867e097cff0c98df4799ecbe761b32ffacb519fd04ec9e6e42b",
+    "api/v2/events.json": "3d86ca39acfb206b05729658aa3a04ebae57a701c9e97af607abdebe925c163c",
+    "api/v2/state.json": "d1f123745b82eb9cb63c06f4b1dca9f9d927d97c9573dd2057d908fe77ebb291"
+  },
+  "rehearsal": {
+    "prepared": true,
+    "deployed": false,
+    "mode": "previous_ui_with_current_last_good_api",
+    "preserved_api_files": 15
+  },
+  "data_rollback": "never_restore_stale_state_over_later_human_review_reconcile_first",
+  "adapter_disable": "set enabled false in config/national-updates.json; retain business state and all APIs"
+}

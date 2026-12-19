@@ -1,0 +1,30 @@
+{
+  "v1": {
+    "status": "PASS",
+    "errors": [],
+    "news_count": 23103,
+    "activity_count": 47,
+    "source_market_signal_count": 1,
+    "discovery_candidate_count": 458,
+    "source_candidate_count": 3022,
+    "source_calendar_city_count": 29,
+    "coverage_cells": 203,
+    "city_count": 29,
+    "topic_count": 7,
+    "query_route_count": 2,
+    "expected_query_count": 406,
+    "uncollected_configured_topics": [],
+    "full_scope_required": false,
+    "collection_at": "2026-11-30T20:47:36Z",
+    "verified_news": 0,
+    "verified_activities": 0,
+    "fact_completeness": "NOT_CLAIMED",
+    "automatic_verified_promotions": 0
+  },
+  "v2": {
+    "status": "PASS",
+    "errors": [],
+    "event_count": 3541,
+    "source_record_count": 3551
+  }
+}

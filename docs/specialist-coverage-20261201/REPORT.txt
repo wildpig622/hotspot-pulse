@@ -1,0 +1,69 @@
+全国覆盖专项补漏报告（2026-12-01，北京时间）
+
+结论：本轮有有效增量，但完整全国覆盖与来源目录业务验收仍为NO-GO。不得因矩阵补零而放宽真实性要求。本轮没有新增页面、没有重构生产架构，没有部署、合并、CatDesk或经营数据库写入，也没有提升verified。历史归档不在本轮推进，未重写历史、未再次上传原始归档。
+
+基线及保留：基于Draft PR #11 / b88fd77ce2a7d7ccaf6c242021cc847f5eead049。采用上一轮实际隔离快照作为输入，完整保留47个累计事件身份及全部核验状态，旧76条观察全部保留；不是从线上仍为25条的状态重新起算。v1/v2字节均与上一轮审阅包一致。
+
+全国专项输入：巡演、考试招录、教育校历、年度会展排期及独立festival节庆五类。输入是事件类型，未提供艺人姓名或具体活动名称。自动发现的全国会展排期入口按同一卡片的名称、明确年份日期和城市拆分，得到9条自动候选。仅实际读取到1页，没有可识别下一页链接，不能将5页预算冒充已读5页。数据接口和消费合同没有变更；新增的是显式运行的隔离审阅脚本及小型排期拆分函数，生产工作流未调用。
+
+全国巡演与会展计划：人工阅读全国巡演汇总后按艺人、城市和排期拆分成都、南京、深圳、武汉、厦门、南宁、广州、长沙活动；均明确human_assisted，不能计自动结构化成功。来源包含媒体汇总，主办方/许可/票务最终状态未全部交叉核验，仍为pending。原文范围日期仅作为已报道的日期范围，不自动生成每天一场，不推定人数及住宿收益。CMTF巡回计划中的成都3月4-5日、深圳7月15-17日分别记录；杭州新旧资料的9月2-3日与9月9-10日冲突，保留未定档待复核，不进入日历。旧宣传册直读超时，索引摘要仅作冲突线索。
+
+教育及考试：从成都、武汉、沈阳、福州等校历拆分学段与假期；原文仅明确开始日期的，名称标注“开始日”，没有凭开学日补造假期结束日。杭州材料仅覆盖部分城区，记录范围未扩成所有区县。江苏公务员笔试保留省级记录，不映射成南京、苏州、徐州都有考点。全国考试及原有全国节假日没有重复复制成城市活动。学生假期记录表示本地客源变化待评估，不代表当地新增住宿需求。
+
+独立节庆：成都非遗灯会按festival记录，原文明确2026年9月25日起、持续至2027年2月25日。该活动已经开始仍持续有效，不因为开始日在过去删除。没有把全国法定假日或展会名称含“节”直接归为独立节庆。
+
+定向补录：昆明新春购物博览会的第三方邀请函列2027年1月20日—2月2日、滇池国际会展中心；原始主办方尚未读到，因此仍待复核、未进入日历。该条明确targeted_supplement。上轮昆明薛之谦场次冲突情报保持原身份和状态，不利用本轮补漏强行升级。
+
+来源目录：29城×5类，共145个槽位。体育场馆、会展中心及高校名称中仍有待确认提议，不把名称提议当机构认证；未确认者有proposed状态。考试目录落到20个具名省市考试机构，省级机构可服务多个经营城市，但不证明城市考点。实际导航/具体栏目检查累计读取并记录HTTP失败、robots拒绝、正文无活动内容、动态页面及未找到栏目等情况。只有8个城市/来源槽位通过“具体栏目内容已读”的门禁，137个槽位仍未通过；这不代表有137个机构没有活动。
+
+五类来源的具体栏目通过数：
+stadium：1/29
+convention：0/29
+exam_education：5/29
+tourism：0/29
+university：2/29
+
+不能把官网HTTP200、门户通知栏目、一次活动正文或网页标题当成稳定的具体活动栏目。source-directory.json保留具名入口、观察到的栏目链接、栏目标题及可读取活动标题。它是候选来源与真实失败目录，不是“145个已验证源”。稳定性只做本轮可用性快照，尚未进行多日独立重复采集，不能宣称长期稳定。
+
+限额与失败：无密钥免费Provider全国专项实际发出12次请求，目录通道发出3次请求后收到429；全部停止，没有重试限流，没有换账号/代理、绕过访问控制或购买付费服务。两条队列合计实际15次，未执行的目录查询不计失败或成功访问。辅助公开网页检索属于本会话人工辅助链路，不是无人值守能力。全国节庆的自动检索队列未执行完，已明确未完成，独立节庆增量来自人工辅助。
+
+增量：41个新增候选身份，其中自动9、人工辅助31、定向补录1。合并后88个累计身份、81条未来365天日历、6条待复核情报、117条观察。旧47身份及76观察全部保留。日历城市从9增至18，其中具备目的地活动定档候选的城市17个；沈阳本轮新增的是假期，不能包装成目的地住宿增量。自动发现率没有独立盲测分母，未验收；9条自动候选只是实际输出数，不是“自动发现率100%”。
+
+29城新旧对比（本地定档候选，不含全国/省级记录；假期单列，不认定住宿增量）：
+成都市：0 -> 8；目的地活动5；缺类：sports、conference、exam、market_signal
+南京市：0 -> 1；目的地活动1；缺类：exhibition、sports、festival、holiday、conference、exam、market_signal
+重庆市：1 -> 1；目的地活动1；缺类：concert、exhibition、festival、holiday、conference、exam、market_signal
+杭州市：0 -> 2；目的地活动1；缺类：concert、sports、festival、conference、exam、market_signal
+武汉市：0 -> 6；目的地活动2；缺类：sports、festival、conference、exam、market_signal
+西安市：6 -> 6；目的地活动6；缺类：exhibition、sports、festival、holiday、exam、market_signal
+深圳市：0 -> 4；目的地活动4；缺类：sports、festival、holiday、conference、exam、market_signal
+南昌市：0 -> 0；目的地活动0；缺类：concert、exhibition、sports、festival、holiday、conference、exam、market_signal
+广州市：1 -> 6；目的地活动6；缺类：sports、festival、holiday、conference、exam、market_signal
+长沙市：1 -> 2；目的地活动2；缺类：sports、festival、holiday、conference、exam、market_signal
+贵阳市：0 -> 0；目的地活动0；缺类：concert、exhibition、sports、festival、holiday、conference、exam、market_signal
+沈阳市：0 -> 2；目的地活动0；缺类：concert、exhibition、sports、festival、conference、exam、market_signal
+哈尔滨市：0 -> 0；目的地活动0；缺类：concert、exhibition、sports、festival、holiday、conference、exam、market_signal
+洛阳市：0 -> 0；目的地活动0；缺类：concert、exhibition、sports、festival、holiday、conference、exam、market_signal
+珠海市：0 -> 0；目的地活动0；缺类：concert、exhibition、sports、festival、holiday、conference、exam、market_signal
+昆明市：0 -> 0；目的地活动0；缺类：concert、exhibition、sports、festival、holiday、conference、exam、market_signal
+郑州市：2 -> 3；目的地活动3；缺类：sports、festival、holiday、conference、exam、market_signal
+南宁市：0 -> 3；目的地活动3；缺类：sports、festival、holiday、conference、exam、market_signal
+徐州市：0 -> 0；目的地活动0；缺类：concert、exhibition、sports、festival、holiday、conference、exam、market_signal
+合肥市：0 -> 0；目的地活动0；缺类：concert、exhibition、sports、festival、holiday、conference、exam、market_signal
+苏州市：3 -> 3；目的地活动3；缺类：exhibition、sports、festival、holiday、conference、exam、market_signal
+福州市：1 -> 4；目的地活动1；缺类：exhibition、sports、festival、conference、exam、market_signal
+德阳市：0 -> 0；目的地活动0；缺类：concert、exhibition、sports、festival、holiday、conference、exam、market_signal
+遂宁市：0 -> 0；目的地活动0；缺类：concert、exhibition、sports、festival、holiday、conference、exam、market_signal
+济南市：10 -> 10；目的地活动5；缺类：sports、festival、market_signal
+厦门市：0 -> 1；目的地活动1；缺类：exhibition、sports、festival、holiday、conference、exam、market_signal
+金华市：0 -> 1；目的地活动1；缺类：concert、sports、festival、holiday、conference、exam、market_signal
+天津市：6 -> 6；目的地活动3；缺类：exhibition、sports、festival、holiday、conference、market_signal
+兰州市：0 -> 0；目的地活动0；缺类：concert、exhibition、sports、festival、holiday、conference、exam、market_signal
+
+重点城市：成都、南京、杭州、深圳、武汉已从0得到定档候选。昆明仍无达到本轮日历标准的记录；新春购物展邀请函及旧演唱会冲突继续待复核。其余仍为0的南昌、贵阳、哈尔滨、洛阳、珠海、徐州、合肥、德阳、遂宁、兰州不是“没有活动”，而是本轮合格证据缺口。不能宣布20城补漏已全部完成。
+
+验证：全量Python184项通过；随后新增的证据合同断言与拆分回归共6项通过；Node36项通过。验证同卡片城市日期、跨年不猜测、历史身份及核验状态不变、栏目状态不因主页成功提升、festival矩阵独立存在。隔离业务组装约0.38秒。页面、生产快照、seed和工作流相对b88fd77均未更改。首次源请求及有限页预算不构成长期采集稳定性验收。
+
+交付：agent-import.json是41条增量；event-catalog.json是88条累计记录；high-value-candidates.json是目的地事件性质候选（仍须核验规模和住宿影响）；coverage-comparison.json是29城对比；coverage-matrix.json为动态29城×8类；source-directory.json及source-runs.json是来源可用性与失败；assisted-source-evidence.json区分本会话正文读取和自动采集。JSON中仅保留必要字段、少量文字证据和链接；完整正文仅在忽略的本地review目录中。
+
+下一步发布阻塞：补齐剩余11城及137个未验收来源槽位，优先找主办方、场馆、地方考试机构和学校自身的具体预告/排期栏目；复核媒体巡演与聚合展会的原主办方状态；为自动拆分建立独立盲测与第二次独立采集。当前仅可提交Draft审阅，完整全国覆盖仍不具备GO条件。任何未来试用发布均需重新锁定当时main和有效快照，不直接部署本次隔离副本。

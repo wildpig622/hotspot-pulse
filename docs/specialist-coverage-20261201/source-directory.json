@@ -1,0 +1,4553 @@
+{
+  "slots": 145,
+  "method": "known_institution_names_plus_observed_navigation_links_not_homepage_success",
+  "directory_search_limited": true,
+  "data": [
+    {
+      "city": "成都市",
+      "role": "stadium",
+      "institution": "东安湖体育公园",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.chengdu.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "failed",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "成都市",
+      "role": "convention",
+      "institution": "成都世纪城新国际会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.chengdu.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "failed",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "成都市",
+      "role": "exam_education",
+      "institution": "四川省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.sceea.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "成都市",
+      "role": "tourism",
+      "institution": "成都市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.chengdu.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "failed",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "成都市",
+      "role": "university",
+      "institution": "四川大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://pe.scu.edu.cn/kxyj/xsdt.htm",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://pe.scu.edu.cn/kxyj/xsdt.htm",
+          "link_label": "supplied_specific_column",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:15:49Z",
+          "sha256": "14b0bef25b6c1ba405087bc074e587a61250fe3c67a3a5d6028d451143d3351d",
+          "status": "column_content_read",
+          "title": "",
+          "activity_links": [
+            {
+              "url": "https://pe.scu.edu.cn/info/1251/5558.htm",
+              "title": " 学术讲座及校园活动文化预告（11月23日-11月29日）"
+            },
+            {
+              "url": "https://pe.scu.edu.cn/info/1251/5559.htm",
+              "title": " 学术讲座及校园活动文化预告（11月9日-11月15日）"
+            },
+            {
+              "url": "https://pe.scu.edu.cn/info/1251/5560.htm",
+              "title": "学术讲座及校园活动文化预告（11月2日-11月8日）"
+            },
+            {
+              "url": "https://pe.scu.edu.cn/info/1251/5561.htm",
+              "title": " 学术讲座及校园活动文化预告（9月21日-9月30日）"
+            },
+            {
+              "url": "https://pe.scu.edu.cn/info/1251/5433.htm",
+              "title": " 学术讲座及校园活动文化预告（9月7日-9月20日）"
+            },
+            {
+              "url": "https://pe.scu.edu.cn/info/1251/5396.htm",
+              "title": "学术讲座及校园活动文化预告（7月3日-7月12日）"
+            }
+          ],
+          "has_date_text": true
+        },
+        {
+          "url": "https://pe.scu.edu.cn/kxyj/xsdt.htm",
+          "link_label": "学术动态",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:15:49Z",
+          "sha256": "14b0bef25b6c1ba405087bc074e587a61250fe3c67a3a5d6028d451143d3351d",
+          "status": "column_content_read",
+          "title": "",
+          "activity_links": [
+            {
+              "url": "https://pe.scu.edu.cn/info/1251/5558.htm",
+              "title": " 学术讲座及校园活动文化预告（11月23日-11月29日）"
+            },
+            {
+              "url": "https://pe.scu.edu.cn/info/1251/5559.htm",
+              "title": " 学术讲座及校园活动文化预告（11月9日-11月15日）"
+            },
+            {
+              "url": "https://pe.scu.edu.cn/info/1251/5560.htm",
+              "title": "学术讲座及校园活动文化预告（11月2日-11月8日）"
+            },
+            {
+              "url": "https://pe.scu.edu.cn/info/1251/5561.htm",
+              "title": " 学术讲座及校园活动文化预告（9月21日-9月30日）"
+            },
+            {
+              "url": "https://pe.scu.edu.cn/info/1251/5433.htm",
+              "title": " 学术讲座及校园活动文化预告（9月7日-9月20日）"
+            },
+            {
+              "url": "https://pe.scu.edu.cn/info/1251/5396.htm",
+              "title": "学术讲座及校园活动文化预告（7月3日-7月12日）"
+            }
+          ],
+          "has_date_text": true
+        }
+      ],
+      "status": "specific_column_content_read"
+    },
+    {
+      "city": "南京市",
+      "role": "stadium",
+      "institution": "南京奥体中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.njaoti.com/activety/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://www.njaoti.com/activety/",
+          "link_label": "supplied_specific_column",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:15:49Z",
+          "sha256": "0943877674d07bead86681e594a66da39c9eecc4572e7b13da3ce5a688857fc0",
+          "status": "column_content_read",
+          "title": "文体活动 - 南京奥体中心官方网站",
+          "activity_links": [
+            {
+              "url": "https://www.njaoti.com/activety/?type=list&category=1",
+              "title": "\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t精彩赛事\n\t\t\t\t\t\t\t查看更多\n\t\t\t\t\t\t\n\t\t\t\t\t"
+            },
+            {
+              "url": "https://www.njaoti.com/activety/?type=list&category=2",
+              "title": "\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t精彩演出\n\t\t\t\t\t\t\t查看更多\n\t\t\t\t\t\t\n\t\t\t\t\t"
+            }
+          ],
+          "has_date_text": true
+        },
+        {
+          "url": "https://www.njaoti.com/activety/",
+          "link_label": "文体活动 +",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:15:49Z",
+          "sha256": "0943877674d07bead86681e594a66da39c9eecc4572e7b13da3ce5a688857fc0",
+          "status": "column_content_read",
+          "title": "文体活动 - 南京奥体中心官方网站",
+          "activity_links": [
+            {
+              "url": "https://www.njaoti.com/activety/?type=list&category=1",
+              "title": "\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t精彩赛事\n\t\t\t\t\t\t\t查看更多\n\t\t\t\t\t\t\n\t\t\t\t\t"
+            },
+            {
+              "url": "https://www.njaoti.com/activety/?type=list&category=2",
+              "title": "\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t精彩演出\n\t\t\t\t\t\t\t查看更多\n\t\t\t\t\t\t\n\t\t\t\t\t"
+            }
+          ],
+          "has_date_text": true
+        }
+      ],
+      "status": "specific_column_content_read"
+    },
+    {
+      "city": "南京市",
+      "role": "convention",
+      "institution": "南京国际博览中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.nanjing.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "南京市",
+      "role": "exam_education",
+      "institution": "江苏省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.jseea.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "南京市",
+      "role": "tourism",
+      "institution": "南京市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.nanjing.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "南京市",
+      "role": "university",
+      "institution": "南京大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.nju.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "重庆市",
+      "role": "stadium",
+      "institution": "重庆奥体中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.cq.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://www.cq.gov.cn/zjcq/",
+          "link_label": "运动赛事",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:15:52Z",
+          "sha256": "de6e351936fb8bac5167d5a9ece55f7b39255cad6e6ed99d81fc793ae3b22c26",
+          "status": "readable_but_no_confirmed_activity_content",
+          "title": "走进重庆_重庆市人民政府网",
+          "activity_links": [
+            {
+              "url": "https://www.cq.gov.cn/zjcq/#ydss",
+              "title": "\n          \n          \n          运动赛事\n        "
+            }
+          ],
+          "has_date_text": false
+        }
+      ],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "重庆市",
+      "role": "convention",
+      "institution": "重庆国际博览中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.cq.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "重庆市",
+      "role": "exam_education",
+      "institution": "重庆市教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.cqksy.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "重庆市",
+      "role": "tourism",
+      "institution": "重庆市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.cq.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "重庆市",
+      "role": "university",
+      "institution": "重庆大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.cqu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://www.cqu.edu.cn/info/5101/69901.htm",
+          "link_label": "\r\n            \r\n            \r\n                \r\n                    23/\r\n                    11\r\n   ",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:15:52Z",
+          "sha256": "5f928c3e8d1712567986ac515397b1368924f131eb1c166994e63b578480229f",
+          "status": "activity_document_read",
+          "title": "大连理工大学胡祥培教授学术讲座",
+          "activity_links": [
+            {
+              "url": "https://www.cqu.edu.cn/info/5101/69911.htm",
+              "title": "荷兰莱顿大学Arnold Tukker教授学术讲座"
+            }
+          ],
+          "has_date_text": true
+        },
+        {
+          "url": "https://www.cqu.edu.cn/info/5101/69911.htm",
+          "link_label": "\r\n            \r\n            \r\n                \r\n                    23/\r\n                    11\r\n   ",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:15:53Z",
+          "sha256": "364556f9a4a1894572a2cdcd7197b3947873ac6c1c93ff78c40c3f808665661d",
+          "status": "activity_document_read",
+          "title": "荷兰莱顿大学Arnold Tukker教授学术讲座",
+          "activity_links": [
+            {
+              "url": "https://www.cqu.edu.cn/info/5101/69901.htm",
+              "title": "大连理工大学胡祥培教授学术讲座"
+            }
+          ],
+          "has_date_text": true
+        }
+      ],
+      "status": "document_only_column_not_confirmed"
+    },
+    {
+      "city": "杭州市",
+      "role": "stadium",
+      "institution": "杭州奥体中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.hangzhou.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "杭州市",
+      "role": "convention",
+      "institution": "杭州国际博览中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.hiechangzhou.com/index.php/expo/history.html",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://www.hiechangzhou.com/index.php/expo/history.html",
+          "link_label": "supplied_specific_column",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:15:52Z",
+          "sha256": "bcdac3f68fe10a249918e839aa9ac5e5ad363eecb730aae1eceeef1e6cdde6c7",
+          "status": "readable_but_no_confirmed_activity_content",
+          "title": "展会排期-展览中心-杭州国际博览中心有限公司",
+          "activity_links": [],
+          "has_date_text": true
+        },
+        {
+          "url": "https://www.hiechangzhou.com/expo/history.html",
+          "link_label": "展会排期",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:15:53Z",
+          "sha256": "bcdac3f68fe10a249918e839aa9ac5e5ad363eecb730aae1eceeef1e6cdde6c7",
+          "status": "readable_but_no_confirmed_activity_content",
+          "title": "展会排期-展览中心-杭州国际博览中心有限公司",
+          "activity_links": [],
+          "has_date_text": true
+        }
+      ],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "杭州市",
+      "role": "exam_education",
+      "institution": "浙江省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.zjzs.net/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "杭州市",
+      "role": "tourism",
+      "institution": "杭州市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.hangzhou.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "杭州市",
+      "role": "university",
+      "institution": "浙江大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.zju.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "武汉市",
+      "role": "stadium",
+      "institution": "武汉体育中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.wuhan.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://www.wuhan.gov.cn/sy/whyw/202612/t20261201_2887142.shtml",
+          "link_label": "\n                                            \n                                            \n         ",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:15:54Z",
+          "sha256": "2a1e76476745a2d88a5ce247083a91566e2b556ff01fd3f958b65b371b1889fa",
+          "status": "activity_document_read",
+          "title": "2026CFS世界总决赛在汉激战，加速将赛事流量转化为城市消费增量 - 武汉市人民政府门户网站",
+          "activity_links": [],
+          "has_date_text": true
+        },
+        {
+          "url": "https://www.wuhan.gov.cn/sy/whyw/202612/t20261201_2887142.shtml",
+          "link_label": "\n                                        2026CFS世界总决赛在汉激战，加速将赛事流量转化为城市消费增量\n                         ",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:15:54Z",
+          "sha256": "2a1e76476745a2d88a5ce247083a91566e2b556ff01fd3f958b65b371b1889fa",
+          "status": "activity_document_read",
+          "title": "2026CFS世界总决赛在汉激战，加速将赛事流量转化为城市消费增量 - 武汉市人民政府门户网站",
+          "activity_links": [],
+          "has_date_text": true
+        }
+      ],
+      "status": "document_only_column_not_confirmed"
+    },
+    {
+      "city": "武汉市",
+      "role": "convention",
+      "institution": "武汉国际博览中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.wuhan.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "武汉市",
+      "role": "exam_education",
+      "institution": "湖北省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.hbea.edu.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "武汉市",
+      "role": "tourism",
+      "institution": "武汉市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.wuhan.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "武汉市",
+      "role": "university",
+      "institution": "武汉大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.whu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "西安市",
+      "role": "stadium",
+      "institution": "西安奥体中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.xa.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "西安市",
+      "role": "convention",
+      "institution": "西安国际会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://xianicec.com/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "西安市",
+      "role": "exam_education",
+      "institution": "陕西省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.sneea.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "西安市",
+      "role": "tourism",
+      "institution": "西安市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.xa.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "西安市",
+      "role": "university",
+      "institution": "西安交通大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.xjtu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "深圳市",
+      "role": "stadium",
+      "institution": "深圳大运中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.sz.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "深圳市",
+      "role": "convention",
+      "institution": "深圳国际会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.szcec.com/szcec/cn-schedule/current/index.html",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://www.szcec.com/szcec/cn-schedule/current/index.html",
+          "link_label": "supplied_specific_column",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:15:58Z",
+          "sha256": "4d4700334a9e412603cc5552d95a48cd8a3b6dfd122d14c75c8ec606c28c5385",
+          "status": "readable_but_no_confirmed_activity_content",
+          "title": "深圳会展中心",
+          "activity_links": [],
+          "has_date_text": false
+        }
+      ],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "深圳市",
+      "role": "exam_education",
+      "institution": "广东省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://eea.gd.gov.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://eea.gd.gov.cn/tzgg/index.html",
+          "link_label": "通知公告",
+          "access_status": "ok",
+          "sha256": "cd474fb02fcafca786a250440a94f7a6a38e2ad0585f4328903dc3ec7b2f9e3b",
+          "checked_at": "2026-12-01T02:22:08Z",
+          "status": "column_content_read",
+          "title": "广东省教育考试院",
+          "activity_links": [
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4987324.html",
+              "title": "广东省招生委员会办公室  广东省退役军人事务厅  广东省人民政府征兵办公室关于做好广东省2027年普通高等学校专升本免文化课考试招收退役大学生士兵工作的通知"
+            },
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4986420.html",
+              "title": "广东省招生委员会办公室关于做好广东省2027年普通高等学校三二分段专升本转段招生工作的通知"
+            },
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4986382.html",
+              "title": "广东省招生委员会办公室关于印发《广东省2027年普通高等学校专升本招生工作规定》的通知"
+            },
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4982050.html",
+              "title": "广东省教育考试院关于广东省2027年普通高校招生艺术类专业省统考考试时间安排的通知"
+            },
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4981804.html",
+              "title": "广东省招生委员会办公室关于做好2027年度民航在广东省招收高中毕业生飞行学员工作的通知"
+            },
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4981796.html",
+              "title": "广东省招生委员会关于公布广东省2026年各类成人高校招生录取最低分数线的通知"
+            }
+          ]
+        }
+      ],
+      "status": "specific_column_content_read",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "深圳市",
+      "role": "tourism",
+      "institution": "深圳市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.sz.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "深圳市",
+      "role": "university",
+      "institution": "深圳大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.szu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://www.szu.edu.cn/kxyj/xsdt.htm",
+          "link_label": "学术动态",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:15:59Z",
+          "sha256": "02dfde9e0c5443b06a1a0cc1466b101b528abe7ccca0e09734c7128e20a7a3a2",
+          "status": "readable_but_no_confirmed_activity_content",
+          "title": "学术动态-深圳大学",
+          "activity_links": [],
+          "has_date_text": true
+        }
+      ],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "南昌市",
+      "role": "stadium",
+      "institution": "南昌国际体育中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.nc.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "南昌市",
+      "role": "convention",
+      "institution": "南昌绿地国际博览中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.nc.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "南昌市",
+      "role": "exam_education",
+      "institution": "江西省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.jxeea.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "南昌市",
+      "role": "tourism",
+      "institution": "南昌市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.nc.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "南昌市",
+      "role": "university",
+      "institution": "南昌大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.ncu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://www.ncu.edu.cn/index/xshd/qhjt.htm",
+          "link_label": "学术活动",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:16:00Z",
+          "sha256": "6ad50e407777dae31c96b8f2695c1a2d57b1566f5ed0644362cc1feb91fe5c5f",
+          "status": "readable_but_no_confirmed_activity_content",
+          "title": "前湖讲堂-南昌大学",
+          "activity_links": [],
+          "has_date_text": true
+        },
+        {
+          "url": "https://www.ncu.edu.cn/info/4831/232161.htm",
+          "link_label": "\r\n                                    \r\n                                        01\r\n                ",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:16:01Z",
+          "sha256": "820b305dbac0606f61eb4debf5bdaced2cfc6b1d35124edc15a163ae97b54500",
+          "status": "activity_document_read",
+          "title": "南昌大学流域碳中和高端论坛|学术讲座-南昌大学",
+          "activity_links": [
+            {
+              "url": "https://www.ncu.edu.cn/info/4831/232161.htm",
+              "title": "\r\n                                    11.01\r\n                                    南昌大学流域碳中和高端论坛|学术讲座\r\n                   "
+            }
+          ],
+          "has_date_text": true
+        }
+      ],
+      "status": "document_only_column_not_confirmed"
+    },
+    {
+      "city": "广州市",
+      "role": "stadium",
+      "institution": "广州天河体育中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.gz.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://www.gz.gov.cn/zlgz/wlzx/wthd/",
+          "link_label": "【文体活动】",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:16:00Z",
+          "sha256": "ea5f4176f6ffa96c0eff63608aae1950601da34736c3a97382737bc92c5cd77b",
+          "status": "readable_but_no_confirmed_activity_content",
+          "title": "文体活动 - 广州市人民政府门户网站",
+          "activity_links": [],
+          "has_date_text": true
+        }
+      ],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "广州市",
+      "role": "convention",
+      "institution": "中国进出口商品交易会展馆",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.gz.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "广州市",
+      "role": "exam_education",
+      "institution": "广东省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://eea.gd.gov.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://eea.gd.gov.cn/tzgg/index.html",
+          "link_label": "通知公告",
+          "access_status": "ok",
+          "sha256": "cd474fb02fcafca786a250440a94f7a6a38e2ad0585f4328903dc3ec7b2f9e3b",
+          "checked_at": "2026-12-01T02:22:08Z",
+          "status": "column_content_read",
+          "title": "广东省教育考试院",
+          "activity_links": [
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4987324.html",
+              "title": "广东省招生委员会办公室  广东省退役军人事务厅  广东省人民政府征兵办公室关于做好广东省2027年普通高等学校专升本免文化课考试招收退役大学生士兵工作的通知"
+            },
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4986420.html",
+              "title": "广东省招生委员会办公室关于做好广东省2027年普通高等学校三二分段专升本转段招生工作的通知"
+            },
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4986382.html",
+              "title": "广东省招生委员会办公室关于印发《广东省2027年普通高等学校专升本招生工作规定》的通知"
+            },
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4982050.html",
+              "title": "广东省教育考试院关于广东省2027年普通高校招生艺术类专业省统考考试时间安排的通知"
+            },
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4981804.html",
+              "title": "广东省招生委员会办公室关于做好2027年度民航在广东省招收高中毕业生飞行学员工作的通知"
+            },
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4981796.html",
+              "title": "广东省招生委员会关于公布广东省2026年各类成人高校招生录取最低分数线的通知"
+            }
+          ]
+        }
+      ],
+      "status": "specific_column_content_read",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "广州市",
+      "role": "tourism",
+      "institution": "广州市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.gz.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://www.gz.gov.cn/zlgz/wlzx/",
+          "link_label": "【文旅资讯】",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:16:02Z",
+          "sha256": "a556b8c1d4065a52713367cb1a24a4f4c874bb0d5a65f1197836752c7aa9cf1a",
+          "status": "readable_but_no_confirmed_activity_content",
+          "title": "文旅资讯 - 广州市人民政府门户网站",
+          "activity_links": [],
+          "has_date_text": true
+        }
+      ],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "广州市",
+      "role": "university",
+      "institution": "中山大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.sysu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "长沙市",
+      "role": "stadium",
+      "institution": "长沙贺龙体育中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.changsha.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "长沙市",
+      "role": "convention",
+      "institution": "长沙国际会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.changsha.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "长沙市",
+      "role": "exam_education",
+      "institution": "湖南省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://jyt.hunan.gov.cn/sjyt/hnsjyksy/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "长沙市",
+      "role": "tourism",
+      "institution": "长沙市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.changsha.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "长沙市",
+      "role": "university",
+      "institution": "湖南大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.hnu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://www.hnu.edu.cn/xysh/xshd.htm",
+          "link_label": "学术活动",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:16:05Z",
+          "sha256": "a6fe1cd4cf8c715ce5afa9b0e6998f65aec4b10908ccea6a56a93c33e9ce56b7",
+          "status": "readable_but_no_confirmed_activity_content",
+          "title": "学术活动-湖南大学",
+          "activity_links": [],
+          "has_date_text": true
+        }
+      ],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "贵阳市",
+      "role": "stadium",
+      "institution": "贵阳奥林匹克体育中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.guiyang.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "贵阳市",
+      "role": "convention",
+      "institution": "贵阳国际会议展览中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.guiyang.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "贵阳市",
+      "role": "exam_education",
+      "institution": "贵州省招生考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://zsksy.guizhou.gov.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "贵阳市",
+      "role": "tourism",
+      "institution": "贵阳市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.guiyang.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "贵阳市",
+      "role": "university",
+      "institution": "贵州大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.gzu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "沈阳市",
+      "role": "stadium",
+      "institution": "沈阳奥体中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.shenyang.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "沈阳市",
+      "role": "convention",
+      "institution": "沈阳新世界博览馆",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.shenyang.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "沈阳市",
+      "role": "exam_education",
+      "institution": "辽宁省高中等教育招生考试委员会办公室",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.lnzsks.com/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "沈阳市",
+      "role": "tourism",
+      "institution": "沈阳市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.shenyang.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "沈阳市",
+      "role": "university",
+      "institution": "东北大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.neu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "哈尔滨市",
+      "role": "stadium",
+      "institution": "哈尔滨国际会展体育中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.harbin.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "哈尔滨市",
+      "role": "convention",
+      "institution": "哈尔滨国际会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.harbin.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "哈尔滨市",
+      "role": "exam_education",
+      "institution": "黑龙江省招生考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.lzk.hl.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "哈尔滨市",
+      "role": "tourism",
+      "institution": "哈尔滨市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.harbin.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "哈尔滨市",
+      "role": "university",
+      "institution": "哈尔滨工业大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.hit.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "洛阳市",
+      "role": "stadium",
+      "institution": "洛阳奥林匹克中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.luoyang.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "洛阳市",
+      "role": "convention",
+      "institution": "洛阳会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.luoyang.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "洛阳市",
+      "role": "exam_education",
+      "institution": "河南省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.haeea.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "洛阳市",
+      "role": "tourism",
+      "institution": "洛阳市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.luoyang.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "洛阳市",
+      "role": "university",
+      "institution": "河南科技大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.haust.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://www.haust.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1101",
+          "link_label": "学术动态",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:16:18Z",
+          "sha256": "ae28d36d362a5dc3fc289a772a605f6782c24590e5b0fa78c438bda2eaceb4ce",
+          "status": "column_content_read",
+          "title": "",
+          "activity_links": [
+            {
+              "url": "https://www.haust.edu.cn/dyfxgndetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=347661",
+              "title": "\n        \n            01\n            2026-12\n        \n        【学术预告】大模型驱动的馆藏智慧系统构建——从可用到可信、可链\n        "
+            },
+            {
+              "url": "https://www.haust.edu.cn/dyfxgndetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=347631",
+              "title": "\n        \n            30\n            2026-11\n        \n        【学术预告】国家社科基金项目申报经验分享与辅导\n        "
+            },
+            {
+              "url": "https://www.haust.edu.cn/dyfxgndetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=347321",
+              "title": "\n        \n            18\n            2026-11\n        \n        【学术预告】重新认识土壤有机质\n        "
+            },
+            {
+              "url": "https://www.haust.edu.cn/dyfxgndetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=347301",
+              "title": "\n        \n            18\n            2026-11\n        \n        【学术预告】根际微生物与土壤健康\n        "
+            },
+            {
+              "url": "https://www.haust.edu.cn/dyfxgndetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=347111",
+              "title": "\n        \n            16\n            2026-11\n        \n        【学术预告】国家社科基金申报的选题、论证与前期成果——兼谈科研论文写作中的问题意识与学术积累\n        "
+            },
+            {
+              "url": "https://www.haust.edu.cn/dyfxgndetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=347061",
+              "title": "\n        \n            13\n            2026-11\n        \n        【学术预告】光电离质谱检测技术及应用研究\n        "
+            }
+          ],
+          "has_date_text": true
+        },
+        {
+          "url": "https://www.haust.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1101",
+          "link_label": "学术动态",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:16:18Z",
+          "sha256": "ae28d36d362a5dc3fc289a772a605f6782c24590e5b0fa78c438bda2eaceb4ce",
+          "status": "column_content_read",
+          "title": "",
+          "activity_links": [
+            {
+              "url": "https://www.haust.edu.cn/dyfxgndetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=347661",
+              "title": "\n        \n            01\n            2026-12\n        \n        【学术预告】大模型驱动的馆藏智慧系统构建——从可用到可信、可链\n        "
+            },
+            {
+              "url": "https://www.haust.edu.cn/dyfxgndetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=347631",
+              "title": "\n        \n            30\n            2026-11\n        \n        【学术预告】国家社科基金项目申报经验分享与辅导\n        "
+            },
+            {
+              "url": "https://www.haust.edu.cn/dyfxgndetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=347321",
+              "title": "\n        \n            18\n            2026-11\n        \n        【学术预告】重新认识土壤有机质\n        "
+            },
+            {
+              "url": "https://www.haust.edu.cn/dyfxgndetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=347301",
+              "title": "\n        \n            18\n            2026-11\n        \n        【学术预告】根际微生物与土壤健康\n        "
+            },
+            {
+              "url": "https://www.haust.edu.cn/dyfxgndetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=347111",
+              "title": "\n        \n            16\n            2026-11\n        \n        【学术预告】国家社科基金申报的选题、论证与前期成果——兼谈科研论文写作中的问题意识与学术积累\n        "
+            },
+            {
+              "url": "https://www.haust.edu.cn/dyfxgndetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=347061",
+              "title": "\n        \n            13\n            2026-11\n        \n        【学术预告】光电离质谱检测技术及应用研究\n        "
+            }
+          ],
+          "has_date_text": true
+        }
+      ],
+      "status": "specific_column_content_read"
+    },
+    {
+      "city": "珠海市",
+      "role": "stadium",
+      "institution": "珠海体育中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.zhuhai.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "珠海市",
+      "role": "convention",
+      "institution": "珠海国际会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.zhuhai.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "珠海市",
+      "role": "exam_education",
+      "institution": "广东省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://eea.gd.gov.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://eea.gd.gov.cn/tzgg/index.html",
+          "link_label": "通知公告",
+          "access_status": "ok",
+          "sha256": "cd474fb02fcafca786a250440a94f7a6a38e2ad0585f4328903dc3ec7b2f9e3b",
+          "checked_at": "2026-12-01T02:22:08Z",
+          "status": "column_content_read",
+          "title": "广东省教育考试院",
+          "activity_links": [
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4987324.html",
+              "title": "广东省招生委员会办公室  广东省退役军人事务厅  广东省人民政府征兵办公室关于做好广东省2027年普通高等学校专升本免文化课考试招收退役大学生士兵工作的通知"
+            },
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4986420.html",
+              "title": "广东省招生委员会办公室关于做好广东省2027年普通高等学校三二分段专升本转段招生工作的通知"
+            },
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4986382.html",
+              "title": "广东省招生委员会办公室关于印发《广东省2027年普通高等学校专升本招生工作规定》的通知"
+            },
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4982050.html",
+              "title": "广东省教育考试院关于广东省2027年普通高校招生艺术类专业省统考考试时间安排的通知"
+            },
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4981804.html",
+              "title": "广东省招生委员会办公室关于做好2027年度民航在广东省招收高中毕业生飞行学员工作的通知"
+            },
+            {
+              "url": "https://eea.gd.gov.cn/tzgg/content/post_4981796.html",
+              "title": "广东省招生委员会关于公布广东省2026年各类成人高校招生录取最低分数线的通知"
+            }
+          ]
+        }
+      ],
+      "status": "specific_column_content_read",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "珠海市",
+      "role": "tourism",
+      "institution": "珠海市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.zhuhai.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "珠海市",
+      "role": "university",
+      "institution": "北京师范大学珠海校区",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.zhuhai.bnu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "昆明市",
+      "role": "stadium",
+      "institution": "昆明拓东体育中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.km.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "昆明市",
+      "role": "convention",
+      "institution": "昆明滇池国际会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.km.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "昆明市",
+      "role": "exam_education",
+      "institution": "云南省招生考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.ynzs.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://www.ynzs.cn/html/web/zkdt-ptgk/index.html",
+          "link_label": "招考动态",
+          "access_status": "ok",
+          "sha256": "16d7a08b8cdd262bc4eba2764ca8d41a7295fd8f248c3be27fb48836fab20a62",
+          "checked_at": "2026-12-01T02:22:10Z",
+          "status": "column_content_read",
+          "title": "云南省招考频道",
+          "activity_links": [
+            {
+              "url": "https://www.ynzs.cn/html/web/zkdt-yjsks/index.html",
+              "title": "\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t研究生考试\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t"
+            },
+            {
+              "url": "https://www.ynzs.cn/html/web/zkdt-zxks/index.html",
+              "title": "\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t自学考试\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t"
+            },
+            {
+              "url": "https://www.ynzs.cn/html/content/9170.html",
+              "title": "\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t云南省2027年春招、职教高考职业技能考试说明网址链接表\r\n\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t"
+            },
+            {
+              "url": "https://www.ynzs.cn/html/content/9116.html",
+              "title": "\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t云南省2027年普通高校招生网上报名考生须知\r\n\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t2026/"
+            },
+            {
+              "url": "https://www.ynzs.cn/html/content/9078.html",
+              "title": "\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t2026年普通高校招生高职专科补录征集志愿将于9月13-14日进行\r\n\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t"
+            },
+            {
+              "url": "https://www.ynzs.cn/html/content/9013.html",
+              "title": "\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t2026年普通高校招生高职专科批征集志愿将于8月8日14时开始进行\r\n\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t"
+            }
+          ]
+        }
+      ],
+      "status": "specific_column_content_read",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "昆明市",
+      "role": "tourism",
+      "institution": "昆明市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.km.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "昆明市",
+      "role": "university",
+      "institution": "云南大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.ynu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "郑州市",
+      "role": "stadium",
+      "institution": "郑州奥林匹克体育中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.zhengzhou.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "郑州市",
+      "role": "convention",
+      "institution": "郑州国际会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.zhengzhou.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "郑州市",
+      "role": "exam_education",
+      "institution": "河南省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.haeea.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "郑州市",
+      "role": "tourism",
+      "institution": "郑州市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.zhengzhou.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "郑州市",
+      "role": "university",
+      "institution": "郑州大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.zzu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://www.zzu.edu.cn/info/1219/89143.htm",
+          "link_label": "\r\n        \r\n            \r\n        \r\n        \r\n            \r\n            李忠明教授做客我校研究生名师名家讲坛学术预告\r\n    ",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:16:19Z",
+          "sha256": "f2d23816d2711af24735454dc92f458bc5503b6d6f1cbf42d8499dd2dfe9a246",
+          "status": "activity_document_read",
+          "title": "",
+          "activity_links": [
+            {
+              "url": "https://www.zzu.edu.cn/xsyg.jsp?urltype=tree.TreeTempUrl&wbtreeid=1219",
+              "title": "查看全部学术预告"
+            }
+          ],
+          "has_date_text": true
+        },
+        {
+          "url": "https://www.zzu.edu.cn/info/1219/89130.htm",
+          "link_label": "\r\n        \r\n            \r\n        \r\n        \r\n            \r\n            郑州大学机械与动力工程学院“外国及港澳台专家大讲堂”学术",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:16:20Z",
+          "sha256": "88e62a382eac75dbdba23c9b7a3150a5f7594dbe2a86ddca6336e863e466e325",
+          "status": "activity_document_read",
+          "title": "",
+          "activity_links": [
+            {
+              "url": "https://www.zzu.edu.cn/xsyg.jsp?urltype=tree.TreeTempUrl&wbtreeid=1219",
+              "title": "查看全部学术预告"
+            },
+            {
+              "url": "https://www.zzu.edu.cn/info/1219/89129.htm",
+              "title": "\r\n        下一篇\r\n        郑州大学政治与公共管理学院“政管论坛”学术预告\r\n        "
+            }
+          ],
+          "has_date_text": true
+        }
+      ],
+      "status": "document_only_column_not_confirmed"
+    },
+    {
+      "city": "南宁市",
+      "role": "stadium",
+      "institution": "广西体育中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.nanning.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "南宁市",
+      "role": "convention",
+      "institution": "南宁国际会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.nanning.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "南宁市",
+      "role": "exam_education",
+      "institution": "广西招生考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.gxeea.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "南宁市",
+      "role": "tourism",
+      "institution": "南宁市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.nanning.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "南宁市",
+      "role": "university",
+      "institution": "广西大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.gxu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://www.gxu.edu.cn/xshd.htm",
+          "link_label": "学术活动",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:16:21Z",
+          "sha256": "bf101dcde66be7924eb270415e8eab772fffa2b7b7dd6bc2ba5a321f60435b43",
+          "status": "readable_but_no_confirmed_activity_content",
+          "title": "学术活动-广西大学",
+          "activity_links": [],
+          "has_date_text": true
+        }
+      ],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "徐州市",
+      "role": "stadium",
+      "institution": "徐州奥体中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.xz.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "徐州市",
+      "role": "convention",
+      "institution": "徐州淮海国际博览中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.xz.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "徐州市",
+      "role": "exam_education",
+      "institution": "江苏省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.jseea.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "徐州市",
+      "role": "tourism",
+      "institution": "徐州市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.xz.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "徐州市",
+      "role": "university",
+      "institution": "中国矿业大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.cumt.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "合肥市",
+      "role": "stadium",
+      "institution": "合肥体育中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.hefei.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "合肥市",
+      "role": "convention",
+      "institution": "合肥滨湖国际会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.hefei.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "合肥市",
+      "role": "exam_education",
+      "institution": "安徽省教育招生考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.ahzsks.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "合肥市",
+      "role": "tourism",
+      "institution": "合肥市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.hefei.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "合肥市",
+      "role": "university",
+      "institution": "中国科学技术大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.ustc.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "苏州市",
+      "role": "stadium",
+      "institution": "苏州奥林匹克体育中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.suzhou.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "苏州市",
+      "role": "convention",
+      "institution": "苏州国际博览中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.suzhou.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "苏州市",
+      "role": "exam_education",
+      "institution": "江苏省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.jseea.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "苏州市",
+      "role": "tourism",
+      "institution": "苏州市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.suzhou.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "苏州市",
+      "role": "university",
+      "institution": "苏州大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.suda.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "福州市",
+      "role": "stadium",
+      "institution": "福州海峡奥体中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.fuzhou.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "福州市",
+      "role": "convention",
+      "institution": "福州海峡国际会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.fuzhou.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "福州市",
+      "role": "exam_education",
+      "institution": "福建省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.eeafj.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "福州市",
+      "role": "tourism",
+      "institution": "福州市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.fuzhou.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "福州市",
+      "role": "university",
+      "institution": "福州大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.fzu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "德阳市",
+      "role": "stadium",
+      "institution": "德阳体育中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.deyang.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "德阳市",
+      "role": "convention",
+      "institution": "德阳文德国际会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.deyang.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "德阳市",
+      "role": "exam_education",
+      "institution": "四川省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.sceea.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "德阳市",
+      "role": "tourism",
+      "institution": "德阳市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.deyang.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "德阳市",
+      "role": "university",
+      "institution": "四川工程职业技术大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.scetc.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "遂宁市",
+      "role": "stadium",
+      "institution": "遂宁体育中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.suining.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "遂宁市",
+      "role": "convention",
+      "institution": "遂宁国际会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.suining.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "遂宁市",
+      "role": "exam_education",
+      "institution": "四川省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.sceea.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "遂宁市",
+      "role": "tourism",
+      "institution": "遂宁市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.suining.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "遂宁市",
+      "role": "university",
+      "institution": "四川职业技术学院",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.scvtc.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "failed",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "济南市",
+      "role": "stadium",
+      "institution": "济南奥体中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.jinan.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://mp.weixin.qq.com/s/2Kuy2JuNNlRCivcw7S7C6g",
+          "link_label": "每周赛事（11月30日-12月6日）\n    ",
+          "access_status": "blocked",
+          "checked_at": "2026-12-01T02:16:30Z",
+          "sha256": null,
+          "status": "unreadable"
+        },
+        {
+          "url": "https://mp.weixin.qq.com/s/RqkcPTvrdXYHFjEnIjBpOw",
+          "link_label": "每周赛事（11月23日-11月29日）\n    ",
+          "access_status": "blocked",
+          "checked_at": "2026-12-01T02:16:30Z",
+          "sha256": null,
+          "status": "unreadable"
+        }
+      ],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "济南市",
+      "role": "convention",
+      "institution": "山东国际会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.jinan.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "济南市",
+      "role": "exam_education",
+      "institution": "山东省教育招生考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.sdzk.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://www.sdzk.cn/NewsList.aspx?BCID=1&CID=16",
+          "link_label": "通知公告",
+          "access_status": "ok",
+          "sha256": "eba104ca6481ee0de8c2375aa3cf2723336554174acf39573cbdb819b198aba0",
+          "checked_at": "2026-12-01T02:22:11Z",
+          "status": "column_content_read",
+          "title": "工作动态_山东省教育招生考试院",
+          "activity_links": [
+            {
+              "url": "https://www.sdzk.cn/NewsListM.aspx?BCID=35&CID=1164",
+              "title": "全国大学英语四、六级考试"
+            },
+            {
+              "url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7446",
+              "title": "关于征订《现代教育》2027年“艺术体育类专业考试指导专刊”的通知2026-12-01"
+            },
+            {
+              "url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7445",
+              "title": "山东省2027年普通高等教育专科升本科招生考试公共基础课考试要求2026-11-30"
+            },
+            {
+              "url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7443",
+              "title": "山东省2027年普通高等学校艺术类专业统一考试试题（三）2026-11-29"
+            },
+            {
+              "url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7442",
+              "title": "山东省2027年普通高等学校艺术类专业统一考试试题（二）2026-11-28"
+            },
+            {
+              "url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7441",
+              "title": "山东省2027年普通高等学校艺术类专业统一考试试题（一）2026-11-28"
+            }
+          ]
+        }
+      ],
+      "status": "specific_column_content_read",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "济南市",
+      "role": "tourism",
+      "institution": "济南市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.jinan.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "济南市",
+      "role": "university",
+      "institution": "山东大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.sdu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "厦门市",
+      "role": "stadium",
+      "institution": "厦门奥林匹克体育中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.xm.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "厦门市",
+      "role": "convention",
+      "institution": "厦门国际会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.xm.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "厦门市",
+      "role": "exam_education",
+      "institution": "福建省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.eeafj.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "厦门市",
+      "role": "tourism",
+      "institution": "厦门市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.xm.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "厦门市",
+      "role": "university",
+      "institution": "厦门大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.xmu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://mp.weixin.qq.com/s/qYHMH_XuE-VfP3U7vtJhDg",
+          "link_label": "【南强学术讲座】货币、国际货币体系演进与货币国际化",
+          "access_status": "blocked",
+          "checked_at": "2026-12-01T02:16:33Z",
+          "sha256": null,
+          "status": "unreadable"
+        },
+        {
+          "url": "https://mp.weixin.qq.com/s/_t0uKlwDAIhAw0jsP7KGtA",
+          "link_label": "【南强学术讲座】应用型高校转型发展：机遇·挑战·路径",
+          "access_status": "blocked",
+          "checked_at": "2026-12-01T02:16:33Z",
+          "sha256": null,
+          "status": "unreadable"
+        }
+      ],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "金华市",
+      "role": "stadium",
+      "institution": "金华市体育中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.jinhua.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://www.jinhua.gov.cn/col/col1229797538/art/2026/art_915523276e8740ad9f8e549641cba443.html",
+          "link_label": "\r\n                                    \r\n                                    浙婺70周年惠民演出启幕 婺韵华音连通中非情\r\n",
+          "access_status": "ok",
+          "checked_at": "2026-12-01T02:16:34Z",
+          "sha256": "376a945a1fe15293c90f0747afbb53ef58e1bd1abd77fe5888c031e45031da75",
+          "status": "readable_but_no_confirmed_activity_content",
+          "title": "浙婺70周年惠民演出启幕 婺韵华音连通中非情",
+          "activity_links": [],
+          "has_date_text": true
+        }
+      ],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "金华市",
+      "role": "convention",
+      "institution": "金华国际会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.jinhua.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "金华市",
+      "role": "exam_education",
+      "institution": "浙江省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.zjzs.net/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "金华市",
+      "role": "tourism",
+      "institution": "金华市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.jinhua.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "金华市",
+      "role": "university",
+      "institution": "浙江师范大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.zjnu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "天津市",
+      "role": "stadium",
+      "institution": "天津奥林匹克中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.tj.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "天津市",
+      "role": "convention",
+      "institution": "国家会展中心天津",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.ncectj.com/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "天津市",
+      "role": "exam_education",
+      "institution": "天津市教育招生考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.zhaokao.net/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "blocked",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "天津市",
+      "role": "tourism",
+      "institution": "天津市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.tj.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "ok",
+      "columns": [],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "天津市",
+      "role": "university",
+      "institution": "天津大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.tju.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "ok",
+      "columns": [
+        {
+          "url": "https://mp.weixin.qq.com/s/BPvafsLdLBzY6h_SG9Zehw",
+          "link_label": "\r\n                        \r\n                            \r\n                                \r\n        ",
+          "access_status": "blocked",
+          "checked_at": "2026-12-01T02:16:36Z",
+          "sha256": null,
+          "status": "unreadable"
+        },
+        {
+          "url": "https://mp.weixin.qq.com/s/MZFMymZqBzq0GcM9Rjvx1Q",
+          "link_label": "\r\n                        \r\n                            \r\n                                \r\n        ",
+          "access_status": "blocked",
+          "checked_at": "2026-12-01T02:16:36Z",
+          "sha256": null,
+          "status": "unreadable"
+        }
+      ],
+      "status": "specific_column_not_verified"
+    },
+    {
+      "city": "兰州市",
+      "role": "stadium",
+      "institution": "兰州奥体中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.lanzhou.gov.cn/",
+      "pattern": "赛事|演出|活动日历|文体活动",
+      "root_is_institution_homepage": false,
+      "root_status": "failed",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "兰州市",
+      "role": "convention",
+      "institution": "兰州新区丝路绿地国际会展中心",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.lanzhou.gov.cn/",
+      "pattern": "展会排期|展览计划|展会预告|展览日程",
+      "root_is_institution_homepage": false,
+      "root_status": "failed",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "兰州市",
+      "role": "exam_education",
+      "institution": "甘肃省教育考试院",
+      "directory_identity_status": "named_provincial_exam_authority_no_city_site_assertion",
+      "discovery_root": "https://www.ganseea.cn/",
+      "pattern": "考试安排|考试动态|招考|通知公告",
+      "root_is_institution_homepage": true,
+      "root_status": "failed",
+      "columns": [],
+      "status": "specific_column_not_verified",
+      "scope": "province_or_municipality_not_local_test_center"
+    },
+    {
+      "city": "兰州市",
+      "role": "tourism",
+      "institution": "兰州市文化和旅游主管部门",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.lanzhou.gov.cn/",
+      "pattern": "演出审批|审批公示|节庆|活动预告|文旅资讯",
+      "root_is_institution_homepage": false,
+      "root_status": "failed",
+      "columns": [],
+      "status": "unresolved"
+    },
+    {
+      "city": "兰州市",
+      "role": "university",
+      "institution": "兰州大学",
+      "directory_identity_status": "proposed_name_not_all_authorities_confirmed",
+      "discovery_root": "https://www.lzu.edu.cn/",
+      "pattern": "学术活动|学术预告|学术动态|学术讲座|学术会议",
+      "root_is_institution_homepage": true,
+      "root_status": "failed",
+      "columns": [],
+      "status": "unresolved"
+    }
+  ],
+  "checks": [
+    {
+      "url": "https://www.chengdu.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:47Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.094
+    },
+    {
+      "url": "https://www.chengdu.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:48Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 412: Precondition Failed",
+      "http_status": 412,
+      "elapsed_seconds": 0.032
+    },
+    {
+      "url": "https://pe.scu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:48Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.047
+    },
+    {
+      "url": "https://www.nanjing.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:48Z",
+      "http_status": 200,
+      "final_url": "https://www.nanjing.gov.cn/robots.txt",
+      "status": "ok",
+      "sha256": "2909b84f421bf5557ab62ef1d38a1da59ddb4def9c4eccd97c4cb96283ffdf36",
+      "encoding": "utf-8",
+      "bytes": 210,
+      "elapsed_seconds": 0.203
+    },
+    {
+      "url": "https://www.njaoti.com/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:48Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.203
+    },
+    {
+      "url": "https://pe.scu.edu.cn/kxyj/xsdt.htm",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:49Z",
+      "http_status": 200,
+      "final_url": "https://pe.scu.edu.cn/kxyj/xsdt.htm",
+      "status": "ok",
+      "sha256": "14b0bef25b6c1ba405087bc074e587a61250fe3c67a3a5d6028d451143d3351d",
+      "encoding": "utf-8",
+      "bytes": 14344,
+      "elapsed_seconds": 0.047
+    },
+    {
+      "url": "https://www.nanjing.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:49Z",
+      "http_status": 200,
+      "final_url": "https://www.nanjing.gov.cn/",
+      "status": "ok",
+      "sha256": "569f79595e9411052da9f0f5cf85b006a516973cef6db1e5727bd1be344e208c",
+      "encoding": "utf-8",
+      "bytes": 642,
+      "elapsed_seconds": 0.125
+    },
+    {
+      "url": "https://www.cq.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:49Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.063
+    },
+    {
+      "url": "https://www.njaoti.com/activety/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:49Z",
+      "http_status": 200,
+      "final_url": "https://www.njaoti.com/activety/",
+      "status": "ok",
+      "sha256": "0943877674d07bead86681e594a66da39c9eecc4572e7b13da3ce5a688857fc0",
+      "encoding": "utf-8",
+      "bytes": 15007,
+      "elapsed_seconds": 0.235
+    },
+    {
+      "url": "https://www.nju.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:49Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.188
+    },
+    {
+      "url": "https://www.cq.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:50Z",
+      "http_status": 200,
+      "final_url": "https://www.cq.gov.cn/",
+      "status": "ok",
+      "sha256": "dce307b6f8f4d79d5331dbbd1c5125665d0b71325d3c72fab66d632a110ba4df",
+      "encoding": "UTF-8",
+      "bytes": 109187,
+      "elapsed_seconds": 0.094
+    },
+    {
+      "url": "https://www.cqu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:50Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.156
+    },
+    {
+      "url": "https://www.nju.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:50Z",
+      "http_status": 200,
+      "final_url": "https://www.nju.edu.cn/",
+      "status": "ok",
+      "sha256": "28be07917a697b589fdca737406813a95cd5aeabc2dcbf05a49e4f96744de0a7",
+      "encoding": "utf-8",
+      "bytes": 315327,
+      "elapsed_seconds": 0.563
+    },
+    {
+      "url": "https://www.hangzhou.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:50Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.375
+    },
+    {
+      "url": "https://www.cq.gov.cn/ywdt/tzgg/",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:15:51Z",
+      "http_status": 200,
+      "final_url": "https://www.cq.gov.cn/ywdt/tzgg/",
+      "status": "ok",
+      "sha256": "f619d5708e556718455ad07cbd905ed4c7b73c5bf6fcc5826afcb95fa8b6ff2c",
+      "encoding": "UTF-8",
+      "bytes": 84913,
+      "elapsed_seconds": 0.094
+    },
+    {
+      "url": "https://www.cqu.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:51Z",
+      "http_status": 200,
+      "final_url": "https://www.cqu.edu.cn/",
+      "status": "ok",
+      "sha256": "2147ab4475276f72f98773554be8e47b4d9d14246edfc56b77be1bb23b4ffbb2",
+      "encoding": "utf-8",
+      "bytes": 268408,
+      "elapsed_seconds": 0.297
+    },
+    {
+      "url": "https://www.hiechangzhou.com/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:51Z",
+      "http_status": 200,
+      "final_url": "https://www.hiechangzhou.com/robots.txt",
+      "status": "ok",
+      "sha256": "4efb142a1a14ed567e9fb5c1e0e3c5d235d6f6b92ba9f948e6f04bc57f8509f5",
+      "encoding": "utf-8",
+      "bytes": 51,
+      "elapsed_seconds": 0.547
+    },
+    {
+      "url": "https://www.cq.gov.cn/zjcq/",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:15:52Z",
+      "http_status": 200,
+      "final_url": "https://www.cq.gov.cn/zjcq/",
+      "status": "ok",
+      "sha256": "de6e351936fb8bac5167d5a9ece55f7b39255cad6e6ed99d81fc793ae3b22c26",
+      "encoding": "UTF-8",
+      "bytes": 141109,
+      "elapsed_seconds": 0.11
+    },
+    {
+      "url": "https://www.cqu.edu.cn/info/5101/69901.htm",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:15:52Z",
+      "http_status": 200,
+      "final_url": "https://www.cqu.edu.cn/info/5101/69901.htm",
+      "status": "ok",
+      "sha256": "5f928c3e8d1712567986ac515397b1368924f131eb1c166994e63b578480229f",
+      "encoding": "utf-8",
+      "bytes": 21148,
+      "elapsed_seconds": 0.125
+    },
+    {
+      "url": "https://www.hiechangzhou.com/index.php/expo/history.html",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:52Z",
+      "http_status": 200,
+      "final_url": "https://www.hiechangzhou.com/index.php/expo/history.html",
+      "status": "ok",
+      "sha256": "bcdac3f68fe10a249918e839aa9ac5e5ad363eecb730aae1eceeef1e6cdde6c7",
+      "encoding": "utf-8",
+      "bytes": 78581,
+      "elapsed_seconds": 0.312
+    },
+    {
+      "url": "https://www.hangzhou.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:51Z",
+      "http_status": 200,
+      "final_url": "https://www.hangzhou.gov.cn/",
+      "status": "ok",
+      "sha256": "b7af52247dd1f773aaa8ee54470e29d4541a14a167804c29284ed7318999d600",
+      "encoding": "utf-8",
+      "bytes": 115975,
+      "elapsed_seconds": 1.031
+    },
+    {
+      "url": "https://www.zju.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:52Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.36
+    },
+    {
+      "url": "https://www.cqu.edu.cn/info/5101/69911.htm",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:15:53Z",
+      "http_status": 200,
+      "final_url": "https://www.cqu.edu.cn/info/5101/69911.htm",
+      "status": "ok",
+      "sha256": "364556f9a4a1894572a2cdcd7197b3947873ac6c1c93ff78c40c3f808665661d",
+      "encoding": "utf-8",
+      "bytes": 21164,
+      "elapsed_seconds": 0.125
+    },
+    {
+      "url": "https://www.wuhan.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:52Z",
+      "http_status": 200,
+      "final_url": "https://www.wuhan.gov.cn/",
+      "status": "ok",
+      "sha256": "fc2ac7240157edd84bdedff7484d05ede7b6e3d386c1081c83b2665a91d58aea",
+      "encoding": "UTF-8",
+      "bytes": 204561,
+      "elapsed_seconds": 0.672
+    },
+    {
+      "url": "https://www.hiechangzhou.com/expo/history.html",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:15:53Z",
+      "http_status": 200,
+      "final_url": "https://www.hiechangzhou.com/expo/history.html",
+      "status": "ok",
+      "sha256": "bcdac3f68fe10a249918e839aa9ac5e5ad363eecb730aae1eceeef1e6cdde6c7",
+      "encoding": "utf-8",
+      "bytes": 78581,
+      "elapsed_seconds": 0.297
+    },
+    {
+      "url": "https://www.wuhan.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:53Z",
+      "http_status": 200,
+      "final_url": "https://www.wuhan.gov.cn/",
+      "status": "ok",
+      "sha256": "fc2ac7240157edd84bdedff7484d05ede7b6e3d386c1081c83b2665a91d58aea",
+      "encoding": "UTF-8",
+      "bytes": 204561,
+      "elapsed_seconds": 0.25
+    },
+    {
+      "url": "https://www.whu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:54Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.156
+    },
+    {
+      "url": "https://www.zju.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:53Z",
+      "http_status": 200,
+      "final_url": "https://www.zju.edu.cn/",
+      "status": "ok",
+      "sha256": "96b5e9ad7ed79507ca1df259b729d351152470b403669596f334b5efbc75792a",
+      "encoding": "UTF-8",
+      "bytes": 100037,
+      "elapsed_seconds": 0.469
+    },
+    {
+      "url": "https://xianicec.com/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:54Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.344
+    },
+    {
+      "url": "https://www.wuhan.gov.cn/sy/whyw/202612/t20261201_2887142.shtml",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:15:54Z",
+      "http_status": 200,
+      "final_url": "https://www.wuhan.gov.cn/sy/whyw/202612/t20261201_2887142.shtml",
+      "status": "ok",
+      "sha256": "2a1e76476745a2d88a5ce247083a91566e2b556ff01fd3f958b65b371b1889fa",
+      "encoding": "UTF-8",
+      "bytes": 111810,
+      "elapsed_seconds": 0.282
+    },
+    {
+      "url": "https://www.whu.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:55Z",
+      "http_status": 200,
+      "final_url": "https://www.whu.edu.cn/",
+      "status": "ok",
+      "sha256": "f1a87aaede2685a4b5d6390335ef4884347ba62cad279d0d8f17fef39d92ca24",
+      "encoding": "utf-8",
+      "bytes": 122956,
+      "elapsed_seconds": 0.407
+    },
+    {
+      "url": "https://www.xa.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:54Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 1.468
+    },
+    {
+      "url": "https://xianicec.com/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:55Z",
+      "http_status": 200,
+      "final_url": "https://xianicec.com/",
+      "status": "ok",
+      "sha256": "64fca58281835369c527b17711c1debd7aef92410850b27302278f44576eec53",
+      "encoding": "utf-8",
+      "bytes": 263339,
+      "elapsed_seconds": 0.688
+    },
+    {
+      "url": "https://www.xjtu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:56Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.093
+    },
+    {
+      "url": "https://www.xa.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:55Z",
+      "http_status": 200,
+      "final_url": "https://www.xa.gov.cn/",
+      "status": "ok",
+      "sha256": "71aa98a8bcc1cf3fba65185262808ed335df20e506826d09b602690384784a7b",
+      "encoding": "UTF-8",
+      "bytes": 121314,
+      "elapsed_seconds": 1.5
+    },
+    {
+      "url": "https://www.xjtu.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:57Z",
+      "http_status": 200,
+      "final_url": "https://www.xjtu.edu.cn/",
+      "status": "ok",
+      "sha256": "c5e359858599527347f0751983d4e3de09d106c06b28a475442e3486374ac56b",
+      "encoding": "UTF-8",
+      "bytes": 60004,
+      "elapsed_seconds": 0.14
+    },
+    {
+      "url": "https://www.sz.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:57Z",
+      "status": "failed",
+      "error_type": "URLError",
+      "error": "<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1010)>",
+      "http_status": null,
+      "elapsed_seconds": 0.141
+    },
+    {
+      "url": "https://www.sz.gov.cn/",
+      "role": "source_directory_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:15:57Z"
+    },
+    {
+      "url": "https://www.szu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:57Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.203
+    },
+    {
+      "url": "https://www.nc.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:57Z",
+      "http_status": 200,
+      "final_url": "https://www.nc.gov.cn/",
+      "status": "ok",
+      "sha256": "b73ded12af20c189d6d3e862e3f86501792721f53ba2e5f2dbd2ec05bc397c65",
+      "encoding": "utf-8",
+      "bytes": 99250,
+      "elapsed_seconds": 0.734
+    },
+    {
+      "url": "https://www.szcec.com/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:57Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 1.0
+    },
+    {
+      "url": "https://www.szu.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:58Z",
+      "http_status": 200,
+      "final_url": "https://www.szu.edu.cn/",
+      "status": "ok",
+      "sha256": "48507ef8cb1d212a9f0b5567511d7c21e265ba13ae5621bcf582c8ce58ed3d95",
+      "encoding": "utf-8",
+      "bytes": 94696,
+      "elapsed_seconds": 0.328
+    },
+    {
+      "url": "https://www.nc.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:58Z",
+      "http_status": 200,
+      "final_url": "https://www.nc.gov.cn/",
+      "status": "ok",
+      "sha256": "b73ded12af20c189d6d3e862e3f86501792721f53ba2e5f2dbd2ec05bc397c65",
+      "encoding": "utf-8",
+      "bytes": 99250,
+      "elapsed_seconds": 0.343
+    },
+    {
+      "url": "https://www.ncu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:58Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.235
+    },
+    {
+      "url": "https://www.gz.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:15:58Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.391
+    },
+    {
+      "url": "https://www.szcec.com/szcec/cn-schedule/current/index.html",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:58Z",
+      "http_status": 200,
+      "final_url": "https://www.szcec.com/szcec/cn-schedule/current/index.html",
+      "status": "ok",
+      "sha256": "4d4700334a9e412603cc5552d95a48cd8a3b6dfd122d14c75c8ec606c28c5385",
+      "encoding": "utf-8",
+      "bytes": 91889,
+      "elapsed_seconds": 1.234
+    },
+    {
+      "url": "https://www.szu.edu.cn/kxyj/xsdt.htm",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:15:59Z",
+      "http_status": 200,
+      "final_url": "https://www.szu.edu.cn/kxyj/xsdt.htm",
+      "status": "ok",
+      "sha256": "02dfde9e0c5443b06a1a0cc1466b101b528abe7ccca0e09734c7128e20a7a3a2",
+      "encoding": "utf-8",
+      "bytes": 36141,
+      "elapsed_seconds": 0.265
+    },
+    {
+      "url": "https://www.gz.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:59Z",
+      "http_status": 200,
+      "final_url": "https://www.gz.gov.cn/",
+      "status": "ok",
+      "sha256": "0e6811d0c006ee286221441acdcd53daf84743c95ddbd164db9297640d8e077f",
+      "encoding": "utf-8",
+      "bytes": 133779,
+      "elapsed_seconds": 0.172
+    },
+    {
+      "url": "https://www.ncu.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:15:59Z",
+      "http_status": 200,
+      "final_url": "https://www.ncu.edu.cn/",
+      "status": "ok",
+      "sha256": "6fdcb7abf393a56d96fba678f134dc7fd1995d63d25d59b3694d21a407f35ffa",
+      "encoding": "utf-8",
+      "bytes": 188968,
+      "elapsed_seconds": 0.641
+    },
+    {
+      "url": "https://www.gz.gov.cn/zlgz/wlzx/wthd/",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:16:00Z",
+      "http_status": 200,
+      "final_url": "https://www.gz.gov.cn/zlgz/wlzx/wthd/",
+      "status": "ok",
+      "sha256": "ea5f4176f6ffa96c0eff63608aae1950601da34736c3a97382737bc92c5cd77b",
+      "encoding": "utf-8",
+      "bytes": 67340,
+      "elapsed_seconds": 0.313
+    },
+    {
+      "url": "https://www.ncu.edu.cn/index/xshd/qhjt.htm",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:16:00Z",
+      "http_status": 200,
+      "final_url": "https://www.ncu.edu.cn/index/xshd/qhjt.htm",
+      "status": "ok",
+      "sha256": "6ad50e407777dae31c96b8f2695c1a2d57b1566f5ed0644362cc1feb91fe5c5f",
+      "encoding": "utf-8",
+      "bytes": 50038,
+      "elapsed_seconds": 0.344
+    },
+    {
+      "url": "https://www.sysu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:01Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.25
+    },
+    {
+      "url": "https://www.gz.gov.cn/xw/tzgg/index.html",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:16:01Z",
+      "http_status": 200,
+      "final_url": "https://www.gz.gov.cn/xw/tzgg/index.html",
+      "status": "ok",
+      "sha256": "1a065f29fabbad68f8c9cfb7b8d82073807c4b416c6b827e3f6d96bb2c83d473",
+      "encoding": "utf-8",
+      "bytes": 74489,
+      "elapsed_seconds": 0.125
+    },
+    {
+      "url": "https://www.ncu.edu.cn/info/4831/232161.htm",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:16:01Z",
+      "http_status": 200,
+      "final_url": "https://www.ncu.edu.cn/info/4831/232161.htm",
+      "status": "ok",
+      "sha256": "820b305dbac0606f61eb4debf5bdaced2cfc6b1d35124edc15a163ae97b54500",
+      "encoding": "utf-8",
+      "bytes": 49409,
+      "elapsed_seconds": 0.344
+    },
+    {
+      "url": "https://www.changsha.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:01Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.297
+    },
+    {
+      "url": "https://www.sysu.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:02Z",
+      "http_status": 200,
+      "final_url": "https://www.sysu.edu.cn/",
+      "status": "ok",
+      "sha256": "391bf28e3e5edb90a3854910c1d8f8a7bcb1963a6c46d2bdeb402694cecb9cbb",
+      "encoding": "utf-8",
+      "bytes": 113296,
+      "elapsed_seconds": 0.562
+    },
+    {
+      "url": "https://www.changsha.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:02Z",
+      "http_status": 200,
+      "final_url": "https://www.changsha.gov.cn/",
+      "status": "ok",
+      "sha256": "c74e8f73fbbc6e5e5fc334f9aa3492c2d3c079169333caea37be174937210876",
+      "encoding": "UTF-8",
+      "bytes": 124054,
+      "elapsed_seconds": 0.172
+    },
+    {
+      "url": "https://www.gz.gov.cn/zlgz/wlzx/",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:16:02Z",
+      "http_status": 200,
+      "final_url": "https://www.gz.gov.cn/zlgz/wlzx/",
+      "status": "ok",
+      "sha256": "a556b8c1d4065a52713367cb1a24a4f4c874bb0d5a65f1197836752c7aa9cf1a",
+      "encoding": "utf-8",
+      "bytes": 67903,
+      "elapsed_seconds": 0.516
+    },
+    {
+      "url": "https://www.guiyang.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:03Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.219
+    },
+    {
+      "url": "https://www.hnu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:03Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.469
+    },
+    {
+      "url": "https://www.changsha.gov.cn/szf/tzgg/",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:16:03Z",
+      "http_status": 200,
+      "final_url": "https://www.changsha.gov.cn/szf/tzgg/",
+      "status": "ok",
+      "sha256": "2db9f5d37598aff17d1a3a0f5df4c32401dc757f3215afedaa6bb143a9842978",
+      "encoding": "UTF-8",
+      "bytes": 18825,
+      "elapsed_seconds": 0.188
+    },
+    {
+      "url": "https://www.guiyang.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:04Z",
+      "http_status": 200,
+      "final_url": "https://www.guiyang.gov.cn/",
+      "status": "ok",
+      "sha256": "026df8f26a2b39915039dfd31dd49b0321b4a30495cb9f8c8fe3c83b9356276b",
+      "encoding": "UTF-8",
+      "bytes": 100653,
+      "elapsed_seconds": 0.281
+    },
+    {
+      "url": "https://www.gzu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:04Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.125
+    },
+    {
+      "url": "https://www.hnu.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:04Z",
+      "http_status": 200,
+      "final_url": "https://www.hnu.edu.cn/",
+      "status": "ok",
+      "sha256": "6b243dc3aceaaa1ccb91915bdb2acc7d2c6714725a7292a0e5dc923f53f493fe",
+      "encoding": "UTF-8",
+      "bytes": 39830,
+      "elapsed_seconds": 0.516
+    },
+    {
+      "url": "https://www.shenyang.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:04Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.219
+    },
+    {
+      "url": "https://www.hnu.edu.cn/xysh/xshd.htm",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:16:05Z",
+      "http_status": 200,
+      "final_url": "https://www.hnu.edu.cn/xysh/xshd.htm",
+      "status": "ok",
+      "sha256": "a6fe1cd4cf8c715ce5afa9b0e6998f65aec4b10908ccea6a56a93c33e9ce56b7",
+      "encoding": "UTF-8",
+      "bytes": 43337,
+      "elapsed_seconds": 0.516
+    },
+    {
+      "url": "https://www.shenyang.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:05Z",
+      "http_status": 200,
+      "final_url": "https://www.shenyang.gov.cn/",
+      "status": "ok",
+      "sha256": "7bfc71df82f3766ec0c7cfc9047b1e2bdfc09a42a077a598cf9e9e48deb87758",
+      "encoding": "utf-8",
+      "bytes": 75330,
+      "elapsed_seconds": 0.312
+    },
+    {
+      "url": "https://www.neu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:05Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.281
+    },
+    {
+      "url": "https://www.harbin.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:05Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 403: Forbidden",
+      "http_status": 403,
+      "elapsed_seconds": 0.36
+    },
+    {
+      "url": "https://www.harbin.gov.cn/",
+      "role": "source_directory_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:16:06Z"
+    },
+    {
+      "url": "https://www.hit.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:06Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.297
+    },
+    {
+      "url": "https://www.gzu.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:05Z",
+      "http_status": 200,
+      "final_url": "https://www.gzu.edu.cn/",
+      "status": "ok",
+      "sha256": "55559a6b4fc71ff3f0f9acbc450cdf8e0d3f40990f1d73d290800425dec1b8e4",
+      "encoding": "utf-8",
+      "bytes": 153836,
+      "elapsed_seconds": 1.578
+    },
+    {
+      "url": "https://www.neu.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:06Z",
+      "http_status": 200,
+      "final_url": "https://www.neu.edu.cn/",
+      "status": "ok",
+      "sha256": "48e860b812c1cfe7d2fd9a55295866c22b6276a70921fdc115b34e65bf77da2a",
+      "encoding": "UTF-8",
+      "bytes": 243150,
+      "elapsed_seconds": 0.718
+    },
+    {
+      "url": "https://www.hit.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:07Z",
+      "http_status": 200,
+      "final_url": "https://www.hit.edu.cn/",
+      "status": "ok",
+      "sha256": "ca240cf45a23fa6c052dd810f53687d975d9961a92a5d105046e61bf50afe4c5",
+      "encoding": "utf-8",
+      "bytes": 128592,
+      "elapsed_seconds": 0.687
+    },
+    {
+      "url": "https://www.luoyang.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:06Z",
+      "status": "failed",
+      "error_type": "URLError",
+      "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+      "http_status": null,
+      "elapsed_seconds": 10.015
+    },
+    {
+      "url": "https://www.luoyang.gov.cn/",
+      "role": "source_directory_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:16:16Z"
+    },
+    {
+      "url": "https://www.zhuhai.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:16Z",
+      "status": "failed",
+      "error_type": "RemoteDisconnected",
+      "error": "Remote end closed connection without response",
+      "http_status": null,
+      "elapsed_seconds": 0.172
+    },
+    {
+      "url": "https://www.zhuhai.gov.cn/",
+      "role": "source_directory_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:16:16Z"
+    },
+    {
+      "url": "https://www.haust.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:16Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.297
+    },
+    {
+      "url": "https://www.km.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:16Z",
+      "http_status": 200,
+      "final_url": "https://www.km.gov.cn/robots.txt",
+      "status": "ok",
+      "sha256": "5faf46d6eb8d2cb077c0aaef5601d5f28f76367ce74f633329fe8c9dcc445c80",
+      "encoding": "utf-8",
+      "bytes": 34,
+      "elapsed_seconds": 0.172
+    },
+    {
+      "url": "https://www.haust.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:17Z",
+      "http_status": 200,
+      "final_url": "https://www.haust.edu.cn/",
+      "status": "ok",
+      "sha256": "5ceffd5ddb04bb9efabef4e1947a60e754cc4e4a0deccbc4baf37083705df862",
+      "encoding": "utf-8",
+      "bytes": 69239,
+      "elapsed_seconds": 0.391
+    },
+    {
+      "url": "https://www.km.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:17Z",
+      "http_status": 200,
+      "final_url": "https://www.km.gov.cn/",
+      "status": "ok",
+      "sha256": "70bb0f7d6fd5602bdc749fab35a67006fccf72173f50e646fd64c01565feca68",
+      "encoding": "utf-8",
+      "bytes": 175815,
+      "elapsed_seconds": 0.281
+    },
+    {
+      "url": "https://www.zhengzhou.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:17Z",
+      "http_status": 200,
+      "final_url": "https://www.zhengzhou.gov.cn/robots.txt",
+      "status": "ok",
+      "sha256": "133e4db054e73a10017a1f429c80c35cd5bfa9c3a1aba581b364ecc459c48a4b",
+      "encoding": "utf-8",
+      "bytes": 26,
+      "elapsed_seconds": 0.125
+    },
+    {
+      "url": "https://www.zhengzhou.gov.cn/",
+      "role": "source_directory_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:16:17Z"
+    },
+    {
+      "url": "https://www.ynu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:17Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.172
+    },
+    {
+      "url": "https://www.zzu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:17Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.203
+    },
+    {
+      "url": "https://www.haust.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1101",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:16:18Z",
+      "http_status": 200,
+      "final_url": "https://www.haust.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1101",
+      "status": "ok",
+      "sha256": "ae28d36d362a5dc3fc289a772a605f6782c24590e5b0fa78c438bda2eaceb4ce",
+      "encoding": "utf-8",
+      "bytes": 51491,
+      "elapsed_seconds": 0.313
+    },
+    {
+      "url": "https://www.nanning.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:18Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.188
+    },
+    {
+      "url": "https://www.ynu.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:18Z",
+      "http_status": 200,
+      "final_url": "https://www.ynu.edu.cn/",
+      "status": "ok",
+      "sha256": "91c6e021bbe8633134621322288810c0d9896c4b7dc1bbdde4e55f678cd624a6",
+      "encoding": "UTF-8",
+      "bytes": 131662,
+      "elapsed_seconds": 0.187
+    },
+    {
+      "url": "https://www.zzu.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:18Z",
+      "http_status": 200,
+      "final_url": "https://www.zzu.edu.cn/",
+      "status": "ok",
+      "sha256": "68cb20ae9e58f3d8a597884e2f24174a6b4603e284d19db4fed191c536d70b27",
+      "encoding": "UTF-8",
+      "bytes": 99064,
+      "elapsed_seconds": 0.281
+    },
+    {
+      "url": "https://www.nanning.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:19Z",
+      "http_status": 200,
+      "final_url": "https://www.nanning.gov.cn/",
+      "status": "ok",
+      "sha256": "7df6999c7788600a97534c119eac492c1063f53799579db8ff45ae524eb48224",
+      "encoding": "UTF-8",
+      "bytes": 156635,
+      "elapsed_seconds": 0.344
+    },
+    {
+      "url": "https://www.zzu.edu.cn/info/1219/89143.htm",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:16:19Z",
+      "http_status": 200,
+      "final_url": "https://www.zzu.edu.cn/info/1219/89143.htm",
+      "status": "ok",
+      "sha256": "f2d23816d2711af24735454dc92f458bc5503b6d6f1cbf42d8499dd2dfe9a246",
+      "encoding": "UTF-8",
+      "bytes": 36786,
+      "elapsed_seconds": 0.25
+    },
+    {
+      "url": "https://www.gxu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:19Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.25
+    },
+    {
+      "url": "https://www.xz.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:19Z",
+      "http_status": 200,
+      "final_url": "https://www.xz.gov.cn/robots.txt",
+      "status": "ok",
+      "sha256": "133e4db054e73a10017a1f429c80c35cd5bfa9c3a1aba581b364ecc459c48a4b",
+      "encoding": "utf-8",
+      "bytes": 26,
+      "elapsed_seconds": 0.266
+    },
+    {
+      "url": "https://www.xz.gov.cn/",
+      "role": "source_directory_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:16:20Z"
+    },
+    {
+      "url": "https://www.cumt.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:20Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.234
+    },
+    {
+      "url": "https://www.zzu.edu.cn/info/1219/89130.htm",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:16:20Z",
+      "http_status": 200,
+      "final_url": "https://www.zzu.edu.cn/info/1219/89130.htm",
+      "status": "ok",
+      "sha256": "88e62a382eac75dbdba23c9b7a3150a5f7594dbe2a86ddca6336e863e466e325",
+      "encoding": "UTF-8",
+      "bytes": 37772,
+      "elapsed_seconds": 0.203
+    },
+    {
+      "url": "https://www.gxu.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:20Z",
+      "http_status": 200,
+      "final_url": "https://www.gxu.edu.cn/",
+      "status": "ok",
+      "sha256": "c9c9119372050a1fad4f927a4272e906e38b20b7e0846a0a750f01b3c884a354",
+      "encoding": "utf-8",
+      "bytes": 71778,
+      "elapsed_seconds": 0.266
+    },
+    {
+      "url": "https://www.hefei.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:21Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 521: ",
+      "http_status": 521,
+      "elapsed_seconds": 0.172
+    },
+    {
+      "url": "https://www.hefei.gov.cn/",
+      "role": "source_directory_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:16:21Z"
+    },
+    {
+      "url": "https://www.ustc.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:21Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.172
+    },
+    {
+      "url": "https://www.cumt.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:21Z",
+      "http_status": 200,
+      "final_url": "https://www.cumt.edu.cn/",
+      "status": "ok",
+      "sha256": "85be616e3b35a5d74fdb824905d1262d903f492b5ae8a41047ece41a5f2b4598",
+      "encoding": "UTF-8",
+      "bytes": 161469,
+      "elapsed_seconds": 0.281
+    },
+    {
+      "url": "https://www.suzhou.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:21Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 403: Forbidden",
+      "http_status": 403,
+      "elapsed_seconds": 0.281
+    },
+    {
+      "url": "https://www.suzhou.gov.cn/",
+      "role": "source_directory_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:16:21Z"
+    },
+    {
+      "url": "https://www.gxu.edu.cn/xshd.htm",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:16:21Z",
+      "http_status": 200,
+      "final_url": "https://www.gxu.edu.cn/xshd.htm",
+      "status": "ok",
+      "sha256": "bf101dcde66be7924eb270415e8eab772fffa2b7b7dd6bc2ba5a321f60435b43",
+      "encoding": "utf-8",
+      "bytes": 24214,
+      "elapsed_seconds": 0.235
+    },
+    {
+      "url": "https://www.fuzhou.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:22Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.204
+    },
+    {
+      "url": "https://www.ustc.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:22Z",
+      "http_status": 200,
+      "final_url": "https://www.ustc.edu.cn/",
+      "status": "ok",
+      "sha256": "5f6423660bdfacbc0dae109e81e85ff757e77d5edd57be997ad3b34e7727b8b1",
+      "encoding": "UTF-8",
+      "bytes": 40452,
+      "elapsed_seconds": 0.156
+    },
+    {
+      "url": "https://www.fuzhou.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:23Z",
+      "http_status": 200,
+      "final_url": "https://www.fuzhou.gov.cn/",
+      "status": "ok",
+      "sha256": "060fd00f5f127fc498f412da04fc57b338a076c61aedaf99a5cfad0c4c537ba3",
+      "encoding": "UTF-8",
+      "bytes": 201389,
+      "elapsed_seconds": 0.657
+    },
+    {
+      "url": "https://www.fzu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:23Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.438
+    },
+    {
+      "url": "https://www.fuzhou.gov.cn/zwgk/tzgg/",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:16:24Z",
+      "http_status": 200,
+      "final_url": "https://www.fuzhou.gov.cn/zwgk/tzgg/",
+      "status": "ok",
+      "sha256": "1e7d0b605df7314b20b2c6218705a6aae171f38a9d8410e92540cd995a189a76",
+      "encoding": "UTF-8",
+      "bytes": 191806,
+      "elapsed_seconds": 0.594
+    },
+    {
+      "url": "https://www.deyang.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:24Z",
+      "http_status": 200,
+      "final_url": "https://www.deyang.gov.cn/robots.txt",
+      "status": "ok",
+      "sha256": "56fa6315777e807c85501f41f16cbc6ab23d5848206b4e1f400795d1ba0f0678",
+      "encoding": "utf-8",
+      "bytes": 108,
+      "elapsed_seconds": 0.078
+    },
+    {
+      "url": "https://www.fzu.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:24Z",
+      "http_status": 200,
+      "final_url": "https://www.fzu.edu.cn/",
+      "status": "ok",
+      "sha256": "d999f552e5cf91e9baf3a61896f7a9b5f1ebd2d445923ed45ceab882de2cd646",
+      "encoding": "utf-8",
+      "bytes": 75482,
+      "elapsed_seconds": 0.641
+    },
+    {
+      "url": "https://www.zhuhai.bnu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:16Z",
+      "status": "failed",
+      "error_type": "URLError",
+      "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+      "http_status": null,
+      "elapsed_seconds": 10.0
+    },
+    {
+      "url": "https://www.zhuhai.bnu.edu.cn/",
+      "role": "source_directory_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:16:26Z"
+    },
+    {
+      "url": "https://www.deyang.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:25Z",
+      "http_status": 200,
+      "final_url": "https://www.deyang.gov.cn/",
+      "status": "ok",
+      "sha256": "8800d5c1866ac61b4a1bf6ccf25bfd11effb40a4e1e5eb392ce2aa361fe577a3",
+      "encoding": "utf-8",
+      "bytes": 101510,
+      "elapsed_seconds": 1.235
+    },
+    {
+      "url": "https://www.deyang.gov.cn/info/iList.jsp?node_id=GKdyszf&cat_id=10681&tm_id=2239",
+      "role": "specific_activity_column",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:16:26Z"
+    },
+    {
+      "url": "https://www.suining.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:26Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: ",
+      "http_status": 404,
+      "elapsed_seconds": 0.328
+    },
+    {
+      "url": "https://www.scetc.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:26Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.485
+    },
+    {
+      "url": "https://www.suining.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:27Z",
+      "http_status": 200,
+      "final_url": "https://www.suining.gov.cn/",
+      "status": "ok",
+      "sha256": "a5ef1d12af4524690ff6fdf9e660f2945bebe0c6201c5873d0c7023a93eb1d6d",
+      "encoding": "utf-8",
+      "bytes": 76137,
+      "elapsed_seconds": 0.781
+    },
+    {
+      "url": "https://www.scvtc.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:28Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.093
+    },
+    {
+      "url": "https://www.scetc.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:27Z",
+      "http_status": 200,
+      "final_url": "https://www.scetc.edu.cn/",
+      "status": "ok",
+      "sha256": "e75cbc8646185a609a890dac4c6bf848254b8d32269ee363f7e2ade2daff11c5",
+      "encoding": "UTF-8",
+      "bytes": 59554,
+      "elapsed_seconds": 1.046
+    },
+    {
+      "url": "https://www.jinan.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:28Z",
+      "http_status": 200,
+      "final_url": "https://www.jinan.gov.cn/robots.txt",
+      "status": "ok",
+      "sha256": "fc14f6bebb16bf10e9d2df17e3be236194c17d9b648d470e6346232b0275447e",
+      "encoding": "utf-8",
+      "bytes": 227693,
+      "elapsed_seconds": 0.468
+    },
+    {
+      "url": "https://www.scvtc.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:29Z",
+      "http_status": 200,
+      "final_url": "https://www.scvtc.edu.cn/",
+      "status": "failed",
+      "error_type": "ValueError",
+      "error": "access_challenge",
+      "elapsed_seconds": 0.125
+    },
+    {
+      "url": "https://www.jinan.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:29Z",
+      "http_status": 200,
+      "final_url": "https://www.jinan.gov.cn/",
+      "status": "ok",
+      "sha256": "fc14f6bebb16bf10e9d2df17e3be236194c17d9b648d470e6346232b0275447e",
+      "encoding": "utf-8",
+      "bytes": 227693,
+      "elapsed_seconds": 0.391
+    },
+    {
+      "url": "https://mp.weixin.qq.com/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:30Z",
+      "http_status": 200,
+      "final_url": "https://mp.weixin.qq.com/robots.txt",
+      "status": "ok",
+      "sha256": "a977bd9cd7a2fd924457fe0e671ad93754ada7b998083a75b3f58b713a6c409e",
+      "encoding": "utf-8",
+      "bytes": 251,
+      "elapsed_seconds": 0.14
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s/2Kuy2JuNNlRCivcw7S7C6g",
+      "role": "specific_activity_column",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:16:30Z"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s/RqkcPTvrdXYHFjEnIjBpOw",
+      "role": "specific_activity_column",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:16:30Z"
+    },
+    {
+      "url": "https://www.sdu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:30Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.265
+    },
+    {
+      "url": "https://www.xm.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:30Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.25
+    },
+    {
+      "url": "https://www.jinan.gov.cn/col/col44545/index.html",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:16:30Z",
+      "http_status": 200,
+      "final_url": "https://www.jinan.gov.cn/col/col44545/index.html",
+      "status": "ok",
+      "sha256": "d64a59bbc8dfc9dfce5b1321928de16a27ae56c708246efd3a97820db6c665f9",
+      "encoding": "utf-8",
+      "bytes": 4391,
+      "elapsed_seconds": 0.188
+    },
+    {
+      "url": "https://www.sdu.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:31Z",
+      "http_status": 200,
+      "final_url": "https://www.sdu.edu.cn/",
+      "status": "ok",
+      "sha256": "3beba11bb19a9e9e13753ca8999f91b5b616a2fc42525f2e7072988fec16565c",
+      "encoding": "utf-8",
+      "bytes": 113537,
+      "elapsed_seconds": 0.437
+    },
+    {
+      "url": "https://www.suda.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:21Z",
+      "status": "failed",
+      "error_type": "TimeoutError",
+      "error": "The read operation timed out",
+      "http_status": null,
+      "elapsed_seconds": 10.234
+    },
+    {
+      "url": "https://www.suda.edu.cn/",
+      "role": "source_directory_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:16:31Z"
+    },
+    {
+      "url": "https://www.xm.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:31Z",
+      "http_status": 200,
+      "final_url": "https://www.xm.gov.cn/",
+      "status": "ok",
+      "sha256": "4551371d94a328112050e4ef2aa9dbab3fe017b882802af38bbbf8cf980cda4a",
+      "encoding": "gb2312",
+      "bytes": 191142,
+      "elapsed_seconds": 0.657
+    },
+    {
+      "url": "https://www.xmu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:32Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.297
+    },
+    {
+      "url": "https://www.jinhua.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:32Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.328
+    },
+    {
+      "url": "https://www.xmu.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:33Z",
+      "http_status": 200,
+      "final_url": "https://www.xmu.edu.cn/",
+      "status": "ok",
+      "sha256": "e1ee8f58a511f1b6b65668a42d6ec42d040d53dcc1bc2f82ceaffd207dadf362",
+      "encoding": "UTF-8",
+      "bytes": 125245,
+      "elapsed_seconds": 0.391
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s/qYHMH_XuE-VfP3U7vtJhDg",
+      "role": "specific_activity_column",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:16:33Z"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s/_t0uKlwDAIhAw0jsP7KGtA",
+      "role": "specific_activity_column",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:16:33Z"
+    },
+    {
+      "url": "https://www.jinhua.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:33Z",
+      "http_status": 200,
+      "final_url": "https://www.jinhua.gov.cn/",
+      "status": "ok",
+      "sha256": "844b93ccde941443e852ca752e0b702b70c56258c14097d8d3bc5b6a180e60ae",
+      "encoding": "utf-8",
+      "bytes": 55236,
+      "elapsed_seconds": 0.484
+    },
+    {
+      "url": "https://www.zjnu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:33Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.437
+    },
+    {
+      "url": "https://www.jinhua.gov.cn/col/col1229797538/art/2026/art_915523276e8740ad9f8e549641cba443.html",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:16:34Z",
+      "http_status": 200,
+      "final_url": "https://www.jinhua.gov.cn/col/col1229797538/art/2026/art_915523276e8740ad9f8e549641cba443.html",
+      "status": "ok",
+      "sha256": "376a945a1fe15293c90f0747afbb53ef58e1bd1abd77fe5888c031e45031da75",
+      "encoding": "utf-8",
+      "bytes": 15206,
+      "elapsed_seconds": 0.375
+    },
+    {
+      "url": "https://www.tj.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:33Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.922
+    },
+    {
+      "url": "https://www.zjnu.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:34Z",
+      "http_status": 200,
+      "final_url": "https://www.zjnu.edu.cn/",
+      "status": "ok",
+      "sha256": "9d16d01fb7035315dd4cb4aa512d1a1ed056bf6b3c530158aa1a4a8ef2f7f8bb",
+      "encoding": "utf-8",
+      "bytes": 58397,
+      "elapsed_seconds": 0.485
+    },
+    {
+      "url": "https://www.tj.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:34Z",
+      "http_status": 200,
+      "final_url": "https://www.tj.gov.cn/",
+      "status": "ok",
+      "sha256": "fd1534bf46423861e625f290a47a863f32bc2b07a019b8d26d972ae787dee5c4",
+      "encoding": "UTF-8",
+      "bytes": 195926,
+      "elapsed_seconds": 0.719
+    },
+    {
+      "url": "https://www.jinhua.gov.cn/col/col1229160415/index.html",
+      "role": "specific_activity_column",
+      "checked_at": "2026-12-01T02:16:35Z",
+      "http_status": 200,
+      "final_url": "https://www.jinhua.gov.cn/col/col1229160415/index.html",
+      "status": "ok",
+      "sha256": "c945efe4e5f77dcb1c25e3200b085244fec7e56dbca719dc0a290cec51a05e0b",
+      "encoding": "utf-8",
+      "bytes": 13776,
+      "elapsed_seconds": 0.344
+    },
+    {
+      "url": "https://www.lanzhou.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:35Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.125
+    },
+    {
+      "url": "https://www.ncectj.com/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:34Z",
+      "http_status": 200,
+      "final_url": "https://www.ncectj.com/robots.txt",
+      "status": "ok",
+      "sha256": "adbd2ec356965f7e93329fdef92be705849451fbde82a7707c425ee8c336938d",
+      "encoding": "utf-8",
+      "bytes": 61888,
+      "elapsed_seconds": 1.109
+    },
+    {
+      "url": "https://www.tju.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:35Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.25
+    },
+    {
+      "url": "https://www.ncectj.com/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:35Z",
+      "http_status": 200,
+      "final_url": "https://www.ncectj.com/",
+      "status": "ok",
+      "sha256": "adbd2ec356965f7e93329fdef92be705849451fbde82a7707c425ee8c336938d",
+      "encoding": "utf-8",
+      "bytes": 61888,
+      "elapsed_seconds": 0.719
+    },
+    {
+      "url": "https://www.lanzhou.gov.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:36Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 412: Precondition Failed",
+      "http_status": 412,
+      "elapsed_seconds": 0.109
+    },
+    {
+      "url": "https://www.tju.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:36Z",
+      "http_status": 200,
+      "final_url": "https://www.tju.edu.cn/",
+      "status": "ok",
+      "sha256": "428d56aa2cc56101707056fadb43254a60d6af3babe6d1d2eef4267dc7250633",
+      "encoding": "UTF-8",
+      "bytes": 200952,
+      "elapsed_seconds": 0.36
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s/BPvafsLdLBzY6h_SG9Zehw",
+      "role": "specific_activity_column",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:16:36Z"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s/MZFMymZqBzq0GcM9Rjvx1Q",
+      "role": "specific_activity_column",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:16:36Z"
+    },
+    {
+      "url": "https://www.lzu.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:16:36Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.266
+    },
+    {
+      "url": "https://www.lzu.edu.cn/",
+      "role": "source_directory_root",
+      "checked_at": "2026-12-01T02:16:37Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 412: Precondition Failed",
+      "http_status": 412,
+      "elapsed_seconds": 0.188
+    },
+    {
+      "url": "https://www.cqksy.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:05Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 403: Forbidden",
+      "http_status": 403,
+      "elapsed_seconds": 0.172
+    },
+    {
+      "url": "https://www.cqksy.cn/",
+      "role": "exam_authority_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:22:05Z"
+    },
+    {
+      "url": "https://www.zjzs.net/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:05Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.281
+    },
+    {
+      "url": "https://www.jseea.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:05Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.344
+    },
+    {
+      "url": "https://www.hbea.edu.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:05Z",
+      "http_status": 200,
+      "final_url": "https://www.hbea.edu.cn/robots.txt",
+      "status": "ok",
+      "sha256": "c8012aade9bf5ea5ff6b35fd1518fb7a5a6062adef11d87c8368adb2907b41e4",
+      "encoding": "utf-8",
+      "bytes": 1635,
+      "elapsed_seconds": 0.219
+    },
+    {
+      "url": "https://www.sceea.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:05Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 406: Not Acceptable",
+      "http_status": 406,
+      "elapsed_seconds": 0.531
+    },
+    {
+      "url": "https://www.sceea.cn/",
+      "role": "exam_authority_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:22:06Z"
+    },
+    {
+      "url": "https://www.sneea.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:06Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.219
+    },
+    {
+      "url": "https://www.zjzs.net/",
+      "role": "exam_authority_root",
+      "checked_at": "2026-12-01T02:22:06Z",
+      "http_status": 200,
+      "final_url": "https://www.zjzs.net/",
+      "status": "ok",
+      "sha256": "2ec906a060a78e152e6d9edf0204d7eeee7a7f6b665f62e43858a12913f39f9f",
+      "encoding": "UTF-8",
+      "bytes": 4884,
+      "elapsed_seconds": 0.14
+    },
+    {
+      "url": "https://www.jseea.cn/",
+      "role": "exam_authority_root",
+      "checked_at": "2026-12-01T02:22:06Z",
+      "http_status": 200,
+      "final_url": "https://www.jseea.cn/",
+      "status": "ok",
+      "sha256": "9ea91356aa8366f47c38615e2644ebbc799a1d0977e868ed9e58d4eccc753611",
+      "encoding": "utf-8",
+      "bytes": 31247,
+      "elapsed_seconds": 0.328
+    },
+    {
+      "url": "https://eea.gd.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:06Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.329
+    },
+    {
+      "url": "https://www.hbea.edu.cn/",
+      "role": "exam_authority_root",
+      "checked_at": "2026-12-01T02:22:06Z",
+      "http_status": 200,
+      "final_url": "https://www.hbea.edu.cn/",
+      "status": "ok",
+      "sha256": "fe217431b2d7062639e982b91cb7c456ff565602f7106eb35b426218aff69f04",
+      "encoding": "utf-8",
+      "bytes": 48735,
+      "elapsed_seconds": 0.375
+    },
+    {
+      "url": "https://jyt.hunan.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:07Z",
+      "status": "failed",
+      "error_type": "URLError",
+      "error": "<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1010)>",
+      "http_status": null,
+      "elapsed_seconds": 0.078
+    },
+    {
+      "url": "https://jyt.hunan.gov.cn/sjyt/hnsjyksy/",
+      "role": "exam_authority_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:22:07Z"
+    },
+    {
+      "url": "https://zsksy.guizhou.gov.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:07Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.109
+    },
+    {
+      "url": "https://www.sneea.cn/",
+      "role": "exam_authority_root",
+      "checked_at": "2026-12-01T02:22:07Z",
+      "http_status": 200,
+      "final_url": "https://www.sneea.cn/",
+      "status": "ok",
+      "sha256": "38eed22ffc8cea7ebfde89310cd61f2f27e8991bf32dc23324b5eb76d186978e",
+      "encoding": "utf-8",
+      "bytes": 26523,
+      "elapsed_seconds": 0.203
+    },
+    {
+      "url": "https://www.lnzsks.com/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:07Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.219
+    },
+    {
+      "url": "https://eea.gd.gov.cn/",
+      "role": "exam_authority_root",
+      "checked_at": "2026-12-01T02:22:07Z",
+      "http_status": 200,
+      "final_url": "https://eea.gd.gov.cn/",
+      "status": "ok",
+      "sha256": "8940df99912dfa5dc2def9668ca2952435b735fe534346c4dd4ca10908598df2",
+      "encoding": "utf-8",
+      "bytes": 66707,
+      "elapsed_seconds": 0.485
+    },
+    {
+      "url": "https://zsksy.guizhou.gov.cn/",
+      "role": "exam_authority_root",
+      "checked_at": "2026-12-01T02:22:08Z",
+      "http_status": 200,
+      "final_url": "https://zsksy.guizhou.gov.cn/",
+      "status": "ok",
+      "sha256": "e6cb9fd1c861be06073a4675fa54a479e060b1fabb19ec20fa3bba75a0352145",
+      "encoding": "utf-8",
+      "bytes": 68748,
+      "elapsed_seconds": 0.141
+    },
+    {
+      "url": "https://www.lnzsks.com/",
+      "role": "exam_authority_root",
+      "checked_at": "2026-12-01T02:22:08Z",
+      "http_status": 200,
+      "final_url": "https://www.lnzsks.com/",
+      "status": "ok",
+      "sha256": "b34e35dc89a393079b09ec20a75e152cf1ad08b896ef2e411116bee9caa9e37c",
+      "encoding": "utf-8",
+      "bytes": 36936,
+      "elapsed_seconds": 0.328
+    },
+    {
+      "url": "https://www.lzk.hl.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:08Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 406: Not Acceptable",
+      "http_status": 406,
+      "elapsed_seconds": 0.312
+    },
+    {
+      "url": "https://www.lzk.hl.cn/",
+      "role": "exam_authority_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:22:08Z"
+    },
+    {
+      "url": "https://www.ynzs.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:08Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.109
+    },
+    {
+      "url": "https://www.haeea.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:08Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 406: Not Acceptable",
+      "http_status": 406,
+      "elapsed_seconds": 0.172
+    },
+    {
+      "url": "https://www.haeea.cn/",
+      "role": "exam_authority_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:22:08Z"
+    },
+    {
+      "url": "https://www.gxeea.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:08Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.11
+    },
+    {
+      "url": "https://eea.gd.gov.cn/tzgg/index.html",
+      "role": "exam_specific_column",
+      "checked_at": "2026-12-01T02:22:08Z",
+      "http_status": 200,
+      "final_url": "https://eea.gd.gov.cn/tzgg/index.html",
+      "status": "ok",
+      "sha256": "cd474fb02fcafca786a250440a94f7a6a38e2ad0585f4328903dc3ec7b2f9e3b",
+      "encoding": "utf-8",
+      "bytes": 19054,
+      "elapsed_seconds": 0.329
+    },
+    {
+      "url": "https://www.jxeea.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:06Z",
+      "status": "failed",
+      "error_type": "URLError",
+      "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+      "http_status": null,
+      "elapsed_seconds": 2.266
+    },
+    {
+      "url": "https://www.jxeea.cn/",
+      "role": "exam_authority_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:22:09Z"
+    },
+    {
+      "url": "https://www.eeafj.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:09Z",
+      "status": "failed",
+      "error_type": "URLError",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+      "http_status": null,
+      "elapsed_seconds": 0.125
+    },
+    {
+      "url": "https://www.eeafj.cn/",
+      "role": "exam_authority_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:22:09Z"
+    },
+    {
+      "url": "https://www.ahzsks.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:09Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: ",
+      "http_status": 404,
+      "elapsed_seconds": 0.234
+    },
+    {
+      "url": "https://www.sdzk.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:09Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "elapsed_seconds": 0.343
+    },
+    {
+      "url": "https://www.ynzs.cn/",
+      "role": "exam_authority_root",
+      "checked_at": "2026-12-01T02:22:09Z",
+      "http_status": 200,
+      "final_url": "https://www.ynzs.cn/",
+      "status": "ok",
+      "sha256": "00ff442ee137685434312ab7a6be480f7ca8860f1e7bce3ebd978629892044d3",
+      "encoding": "utf-8",
+      "bytes": 57506,
+      "elapsed_seconds": 0.219
+    },
+    {
+      "url": "https://www.gxeea.cn/",
+      "role": "exam_authority_root",
+      "checked_at": "2026-12-01T02:22:09Z",
+      "http_status": 200,
+      "final_url": "https://www.gxeea.cn/",
+      "status": "ok",
+      "sha256": "71f9845ec52e047c0263c3fafa0f870df0015e58b4e7309aa66195fdc862eda0",
+      "encoding": "gbk",
+      "bytes": 139449,
+      "elapsed_seconds": 0.25
+    },
+    {
+      "url": "https://www.sdzk.cn/",
+      "role": "exam_authority_root",
+      "checked_at": "2026-12-01T02:22:10Z",
+      "http_status": 200,
+      "final_url": "https://www.sdzk.cn/",
+      "status": "ok",
+      "sha256": "e532f2b817cd8f52dfac07eae8d09577f51f4f27c2144d0e82538f47abf927a8",
+      "encoding": "utf-8",
+      "bytes": 68235,
+      "elapsed_seconds": 0.218
+    },
+    {
+      "url": "https://www.ynzs.cn/html/web/zkdt-ptgk/index.html",
+      "role": "exam_specific_column",
+      "checked_at": "2026-12-01T02:22:10Z",
+      "http_status": 200,
+      "final_url": "https://www.ynzs.cn/html/web/zkdt-ptgk/index.html",
+      "status": "ok",
+      "sha256": "16d7a08b8cdd262bc4eba2764ca8d41a7295fd8f248c3be27fb48836fab20a62",
+      "encoding": "utf-8",
+      "bytes": 23431,
+      "elapsed_seconds": 0.141
+    },
+    {
+      "url": "https://www.ganseea.cn/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:10Z",
+      "http_status": 200,
+      "final_url": "https://www.ganseea.cn/robots.txt",
+      "status": "ok",
+      "sha256": "d9066d29c1dfed62e1bbde2c102079a5ccc0c1e9f669644fd89fd652cdc156bb",
+      "encoding": "utf-8",
+      "bytes": 13,
+      "elapsed_seconds": 0.156
+    },
+    {
+      "url": "https://www.ahzsks.cn/",
+      "role": "exam_authority_root",
+      "checked_at": "2026-12-01T02:22:10Z",
+      "http_status": 200,
+      "final_url": "https://www.ahzsks.cn/index.htm",
+      "status": "ok",
+      "sha256": "ebe0768f97ba0e6cf70d1c5fc39196e986f0934bc7ae9216de997e575deead34",
+      "encoding": "gb2312",
+      "bytes": 31720,
+      "elapsed_seconds": 0.875
+    },
+    {
+      "url": "https://www.sdzk.cn/NewsList.aspx?BCID=1&CID=16",
+      "role": "exam_specific_column",
+      "checked_at": "2026-12-01T02:22:11Z",
+      "http_status": 200,
+      "final_url": "https://www.sdzk.cn/NewsList.aspx?BCID=1&CID=16",
+      "status": "ok",
+      "sha256": "eba104ca6481ee0de8c2375aa3cf2723336554174acf39573cbdb819b198aba0",
+      "encoding": "utf-8",
+      "bytes": 36108,
+      "elapsed_seconds": 0.218
+    },
+    {
+      "url": "https://www.ganseea.cn/",
+      "role": "exam_authority_root",
+      "checked_at": "2026-12-01T02:22:11Z",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 412: Precondition Failed",
+      "http_status": 412,
+      "elapsed_seconds": 0.078
+    },
+    {
+      "url": "https://www.zhaokao.net/robots.txt",
+      "role": "robots",
+      "checked_at": "2026-12-01T02:22:10Z",
+      "status": "failed",
+      "error_type": "URLError",
+      "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+      "http_status": null,
+      "elapsed_seconds": 5.063
+    },
+    {
+      "url": "https://www.zhaokao.net/",
+      "role": "exam_authority_root",
+      "status": "blocked",
+      "error": "robots_or_host_denial",
+      "checked_at": "2026-12-01T02:22:15Z"
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "base_sha": "aae407cb73712b3fdaa78e78695bd913e431eb17",
+  "policy": "Opt-in isolated review only; entry roots are proposals until live checks. National/province/origin records never establish city test sites. No paid provider. No production workflow calls this script.",
+  "sources": [
+    {
+      "id": "national-neea",
+      "url": "https://www.neea.edu.cn/",
+      "scope": "national",
+      "topic": "exam"
+    },
+    {
+      "id": "national-yz",
+      "url": "https://yz.chsi.com.cn/kyzx/",
+      "scope": "national",
+      "topic": "exam"
+    },
+    {
+      "id": "national-ntce",
+      "url": "https://ntce.neea.edu.cn/",
+      "scope": "national",
+      "topic": "exam"
+    },
+    {
+      "id": "national-scs",
+      "url": "https://www.scs.gov.cn/",
+      "scope": "national",
+      "topic": "exam"
+    },
+    {
+      "id": "national-cpta",
+      "url": "https://www.cpta.com.cn/",
+      "scope": "national",
+      "topic": "exam"
+    },
+    {
+      "id": "shaanxi-exam",
+      "url": "https://www.sneea.cn/",
+      "scope": "province",
+      "topic": "exam"
+    },
+    {
+      "id": "shaanxi-personnel",
+      "url": "https://www.sxrsks.cn/",
+      "scope": "province",
+      "topic": "exam"
+    },
+    {
+      "id": "shandong-exam",
+      "url": "https://www.sdzk.cn/",
+      "scope": "province",
+      "topic": "exam"
+    },
+    {
+      "id": "shandong-personnel",
+      "url": "https://hrss.shandong.gov.cn/rsks/",
+      "scope": "province",
+      "topic": "exam"
+    },
+    {
+      "id": "tianjin-exam",
+      "url": "https://www.zhaokao.net/",
+      "scope": "city",
+      "city": "天津市",
+      "topic": "exam"
+    },
+    {
+      "id": "tianjin-personnel",
+      "url": "https://hrss.tj.gov.cn/jsdw/rsksw/",
+      "scope": "city",
+      "city": "天津市",
+      "topic": "exam"
+    },
+    {
+      "id": "xian-education",
+      "url": "https://edu.xa.gov.cn/",
+      "scope": "city",
+      "city": "西安市",
+      "topic": "holiday"
+    },
+    {
+      "id": "jinan-education",
+      "url": "https://jnedu.jinan.gov.cn/col/col19092/index.html",
+      "scope": "city",
+      "city": "济南市",
+      "topic": "holiday"
+    },
+    {
+      "id": "tianjin-education",
+      "url": "https://jy.tj.gov.cn/",
+      "scope": "city",
+      "city": "天津市",
+      "topic": "holiday"
+    },
+    {
+      "id": "xidian-graduate",
+      "url": "https://gr.xidian.edu.cn/",
+      "scope": "test_center",
+      "city": "西安市",
+      "topic": "exam"
+    },
+    {
+      "id": "xjtu-conference",
+      "url": "https://sfs.xjtu.edu.cn/",
+      "scope": "organizer",
+      "city": "西安市",
+      "topic": "conference"
+    },
+    {
+      "id": "sdu-conference",
+      "url": "https://www.flc.sdu.edu.cn/",
+      "scope": "organizer",
+      "city": "济南市",
+      "topic": "conference"
+    },
+    {
+      "id": "tust-conference",
+      "url": "https://wgy.tust.edu.cn/xwdt/tzgg/",
+      "scope": "organizer",
+      "city": "天津市",
+      "topic": "conference"
+    },
+    {
+      "id": "tju-conference",
+      "url": "https://news.tju.edu.cn/xw/xysx/hd.htm",
+      "scope": "organizer",
+      "city": "天津市",
+      "topic": "conference"
+    },
+    {
+      "id": "xian-association",
+      "url": "https://mnems.xjtu.edu.cn/",
+      "scope": "organizer",
+      "city": "西安市",
+      "topic": "conference"
+    },
+    {
+      "id": "jinan-association",
+      "url": "https://sklcm.sdu.edu.cn/",
+      "scope": "organizer",
+      "city": "济南市",
+      "topic": "conference"
+    },
+    {
+      "id": "xian-convention",
+      "url": "https://xianicec.com/",
+      "scope": "organizer",
+      "city": "西安市",
+      "topic": "exhibition"
+    },
+    {
+      "id": "origin-hanzhong",
+      "url": "https://jyj.hanzhong.gov.cn/",
+      "scope": "origin_market",
+      "impact_cities": [
+        "西安市"
+      ],
+      "topic": "holiday"
+    },
+    {
+      "id": "tianjin-convention",
+      "url": "https://www.ncectj.com/",
+      "scope": "organizer",
+      "city": "天津市",
+      "topic": "exhibition"
+    },
+    {
+      "id": "jinan-performances",
+      "url": "https://zwfw.jinan.gov.cn/col/col58015/index.html",
+      "scope": "city",
+      "city": "济南市",
+      "topic": "concert"
+    },
+    {
+      "id": "jinan-government-education-qa",
+      "url": "https://www.jinan.gov.cn/col/col118356/index.html",
+      "scope": "city",
+      "city": "济南市",
+      "topic": "holiday"
+    },
+    {
+      "id": "national-holidays",
+      "url": "https://www.gov.cn/zhengce/",
+      "scope": "national",
+      "topic": "holiday"
+    },
+    {
+      "id": "chengdu-public-entry",
+      "url": "https://www.chengdu.gov.cn/",
+      "scope": "city",
+      "city": "成都市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "nanjing-public-entry",
+      "url": "https://www.nanjing.gov.cn/",
+      "scope": "city",
+      "city": "南京市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "chongqing-public-entry",
+      "url": "https://www.cq.gov.cn/",
+      "scope": "city",
+      "city": "重庆市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "hangzhou-public-entry",
+      "url": "https://www.hangzhou.gov.cn/",
+      "scope": "city",
+      "city": "杭州市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "wuhan-public-entry",
+      "url": "https://www.wuhan.gov.cn/",
+      "scope": "city",
+      "city": "武汉市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "xian-public-entry",
+      "url": "https://www.xa.gov.cn/",
+      "scope": "city",
+      "city": "西安市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "shenzhen-public-entry",
+      "url": "https://www.sz.gov.cn/",
+      "scope": "city",
+      "city": "深圳市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "nanchang-public-entry",
+      "url": "https://www.nc.gov.cn/",
+      "scope": "city",
+      "city": "南昌市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "guangzhou-public-entry",
+      "url": "https://www.gz.gov.cn/",
+      "scope": "city",
+      "city": "广州市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "changsha-public-entry",
+      "url": "https://www.changsha.gov.cn/",
+      "scope": "city",
+      "city": "长沙市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "guiyang-public-entry",
+      "url": "https://www.guiyang.gov.cn/",
+      "scope": "city",
+      "city": "贵阳市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "shenyang-public-entry",
+      "url": "https://www.shenyang.gov.cn/",
+      "scope": "city",
+      "city": "沈阳市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "harbin-public-entry",
+      "url": "https://www.harbin.gov.cn/",
+      "scope": "city",
+      "city": "哈尔滨市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "luoyang-public-entry",
+      "url": "https://www.luoyang.gov.cn/",
+      "scope": "city",
+      "city": "洛阳市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "zhuhai-public-entry",
+      "url": "https://www.zhuhai.gov.cn/",
+      "scope": "city",
+      "city": "珠海市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "kunming-public-entry",
+      "url": "https://www.km.gov.cn/",
+      "scope": "city",
+      "city": "昆明市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "zhengzhou-public-entry",
+      "url": "https://www.zhengzhou.gov.cn/",
+      "scope": "city",
+      "city": "郑州市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "nanning-public-entry",
+      "url": "https://www.nanning.gov.cn/",
+      "scope": "city",
+      "city": "南宁市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "xuzhou-public-entry",
+      "url": "https://www.xz.gov.cn/",
+      "scope": "city",
+      "city": "徐州市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "hefei-public-entry",
+      "url": "https://www.hefei.gov.cn/",
+      "scope": "city",
+      "city": "合肥市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "suzhou-public-entry",
+      "url": "https://www.suzhou.gov.cn/",
+      "scope": "city",
+      "city": "苏州市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "fuzhou-public-entry",
+      "url": "https://www.fuzhou.gov.cn/",
+      "scope": "city",
+      "city": "福州市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "deyang-public-entry",
+      "url": "https://www.deyang.gov.cn/",
+      "scope": "city",
+      "city": "德阳市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "suining-public-entry",
+      "url": "https://www.suining.gov.cn/",
+      "scope": "city",
+      "city": "遂宁市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "jinan-public-entry",
+      "url": "https://www.jinan.gov.cn/",
+      "scope": "city",
+      "city": "济南市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "xiamen-public-entry",
+      "url": "https://www.xm.gov.cn/",
+      "scope": "city",
+      "city": "厦门市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "jinhua-public-entry",
+      "url": "https://www.jinhua.gov.cn/",
+      "scope": "city",
+      "city": "金华市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "tianjin-public-entry",
+      "url": "https://www.tj.gov.cn/",
+      "scope": "city",
+      "city": "天津市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "lanzhou-public-entry",
+      "url": "https://www.lanzhou.gov.cn/",
+      "scope": "city",
+      "city": "兰州市",
+      "topic": "other",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "sichuan-exam",
+      "url": "https://www.sceea.cn/",
+      "scope": "province",
+      "topic": "exam",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "jiangsu-exam",
+      "url": "https://www.jseea.cn/",
+      "scope": "province",
+      "topic": "exam",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "chongqing-exam",
+      "url": "https://www.cqksy.cn/",
+      "scope": "province",
+      "topic": "exam",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "zhejiang-exam",
+      "url": "https://www.zjzs.net/",
+      "scope": "province",
+      "topic": "exam",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "hubei-exam",
+      "url": "https://www.hbea.edu.cn/",
+      "scope": "province",
+      "topic": "exam",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "guangdong-exam",
+      "url": "https://eea.gd.gov.cn/",
+      "scope": "province",
+      "topic": "exam",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "jiangxi-exam",
+      "url": "https://www.jxeea.cn/",
+      "scope": "province",
+      "topic": "exam",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "hunan-exam",
+      "url": "https://jyt.hunan.gov.cn/sjyt/hnsjyksy/",
+      "scope": "province",
+      "topic": "exam",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "guizhou-exam",
+      "url": "https://zsksy.guizhou.gov.cn/",
+      "scope": "province",
+      "topic": "exam",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "liaoning-exam",
+      "url": "https://www.lnzsks.com/",
+      "scope": "province",
+      "topic": "exam",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "heilongjiang-exam",
+      "url": "https://www.lzk.hl.cn/",
+      "scope": "province",
+      "topic": "exam",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "henan-exam",
+      "url": "https://www.haeea.cn/",
+      "scope": "province",
+      "topic": "exam",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "yunnan-exam",
+      "url": "https://www.ynzs.cn/",
+      "scope": "province",
+      "topic": "exam",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "guangxi-exam",
+      "url": "https://www.gxeea.cn/",
+      "scope": "province",
+      "topic": "exam",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "anhui-exam",
+      "url": "https://www.ahzsks.cn/",
+      "scope": "province",
+      "topic": "exam",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "fujian-exam",
+      "url": "https://www.eeafj.cn/",
+      "scope": "province",
+      "topic": "exam",
+      "authority_status": "entry_to_be_tested_not_verified"
+    },
+    {
+      "id": "gansu-exam",
+      "url": "https://www.ganseea.cn/",
+      "scope": "province",
+      "topic": "exam",
+      "authority_status": "entry_to_be_tested_not_verified"
+    }
+  ]
+}

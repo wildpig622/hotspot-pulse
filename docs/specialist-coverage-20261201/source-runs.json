@@ -1,0 +1,3338 @@
+{
+  "specialties": {
+    "mode": "specialties",
+    "observed_at": "2026-12-01T02:12:46.315593+00:00",
+    "tasks": 15,
+    "search_calls": 12,
+    "paid_calls": 0,
+    "rate_limit_stop": true,
+    "input_rule": "national_event_types_first",
+    "sources": [
+      {
+        "topic": "concert",
+        "lane": "automatic_type_first",
+        "url": "https://feng.ifeng.com/c/8y9QhfcB29q",
+        "search_title": "上海演唱会排期更新（2026年12月-2027年2月）_大风号_凤凰网",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "d51e2a79c6808708cd9edab51d4599cfbbd415c85c700f4a64fca40312fd7395",
+        "checked_at": "2026-12-01T02:12:30Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "上海演唱会排期更新（2026年12月-2027年2月）",
+        "homepage_only": false,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [],
+        "next_pages": [],
+        "text_characters": 2001
+      },
+      {
+        "topic": "concert",
+        "lane": "automatic_type_first",
+        "url": "https://news.qq.com/rain/a/20261126A0GE0N00",
+        "search_title": "东莞演唱会排期更新(2026年12月-2027年1月)_腾讯新闻",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "df2829f5a1a48ce8683f3aac93ba25a459007d741d542185f637ba917c935151",
+        "checked_at": "2026-12-01T02:12:31Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "东莞演唱会排期更新(2026年12月-2027年1月)",
+        "homepage_only": false,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [],
+        "next_pages": [],
+        "text_characters": 1485
+      },
+      {
+        "topic": "concert",
+        "lane": "automatic_type_first",
+        "url": "https://nb.ifeng.com/c/8y9IrMa3WoU",
+        "search_title": "广州11月—2027年1月演唱会一览，附购票与周边购买攻略_凤凰网",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "972c90b11b358e4c011a0b9daba80ff960b6eb54df3ba66befabccd8f3b230d8",
+        "checked_at": "2026-12-01T02:12:33Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "广州11月—2027年1月演唱会一览，附购票与周边购买攻略",
+        "homepage_only": false,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [],
+        "next_pages": [],
+        "text_characters": 2884
+      },
+      {
+        "topic": "concert",
+        "lane": "automatic_type_first",
+        "url": "https://baby.ifeng.com/c/8yMpKYe9kP4",
+        "search_title": "2026-2027广州演唱会购票攻略：排期、靠谱购票渠道对比与周边选购参考_凤凰网",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "c5de5166bc4847c87ee5cda8b4b3cdba570dc366bc925204a0522d77169879ad",
+        "checked_at": "2026-12-01T02:12:34Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "2026-2027广州演唱会购票攻略：排期、靠谱购票渠道对比与周边选购参考",
+        "homepage_only": false,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [],
+        "next_pages": [],
+        "text_characters": 3214
+      },
+      {
+        "topic": "concert",
+        "lane": "automatic_type_first",
+        "url": "https://www.livenation.cn",
+        "search_title": "演唱会门票与巡回日程 | Live Nation 中国",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "70396840a9180180b2930f72b77c731adb0596f472b88218fedd493ef0936f9c",
+        "checked_at": "2026-12-01T02:12:36Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "演唱会门票与巡回日程 | Live Nation 中国",
+        "homepage_only": true,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [
+          {
+            "url": "https://www.livenation.cn/event/allevents",
+            "title": "演唱会 & 演出"
+          }
+        ],
+        "next_pages": [],
+        "text_characters": 833
+      },
+      {
+        "topic": "concert",
+        "lane": "automatic_type_first",
+        "url": "https://k.sina.com.cn/article_7879776328_1d5abd84806802isxm.html?from=ent",
+        "search_title": "刘德华2027年演唱会巡演会在哪些城市举办？|上海|广州|档期|场次|亨泰_新浪新闻",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "c913d723fe582bc4acc5d30bbeb6285868306c750d24423bc6caca8d64d8c288",
+        "checked_at": "2026-12-01T02:12:30Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "新浪看点",
+        "homepage_only": false,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [],
+        "next_pages": [],
+        "text_characters": 1744
+      },
+      {
+        "topic": "concert",
+        "lane": "automatic_type_first",
+        "url": "https://www.sohu.com/a/1016390496_532230",
+        "search_title": "李健“万物安生时”2026-2027巡回演唱会Encore官宣 14城横跨海内外 诗意之旅启幕_音乐_专辑_城市",
+        "access_status": "blocked",
+        "http_status": null,
+        "body_sha256": null,
+        "checked_at": "2026-12-01T02:12:30Z",
+        "authority": "publisher_requires_confirmation"
+      },
+      {
+        "topic": "concert",
+        "lane": "automatic_type_first",
+        "url": "https://www.df962388.com/yanchu/446707.html",
+        "search_title": "2027海阔天空·致敬BEYOND摇滚演唱会时间、地点、门票价格 - 东方演出网",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "cdf079ce25e1b84f56bf807a57791449f3fe720ccf4beb396575d1f75a6d8776",
+        "checked_at": "2026-12-01T02:12:31Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "海阔天空·致敬BEYOND摇滚演唱会",
+        "homepage_only": false,
+        "column_status": "readable_specific_activity_content",
+        "activity_links": [
+          {
+            "url": "https://www.df962388.com/yanchu",
+            "title": "全国演出按类型找现场"
+          },
+          {
+            "url": "https://www.df962388.com/calendar",
+            "title": "演出日历按日期安排"
+          },
+          {
+            "url": "https://www.df962388.com/cities",
+            "title": "演出城市切换目的地"
+          },
+          {
+            "url": "https://www.df962388.com/categories",
+            "title": "演出类目浏览全部类型"
+          },
+          {
+            "url": "https://www.df962388.com/rankings",
+            "title": "演出榜单发现关注焦点"
+          },
+          {
+            "url": "https://www.df962388.com/artists",
+            "title": "艺人演出与动态"
+          },
+          {
+            "url": "https://www.df962388.com/news",
+            "title": "演出资讯了解最新消息"
+          },
+          {
+            "url": "https://www.df962388.com/zhuanti",
+            "title": "演出专题节假日与特别企划"
+          },
+          {
+            "url": "https://www.df962388.com/topics",
+            "title": "演出主题作品与兴趣发现"
+          },
+          {
+            "url": "https://www.df962388.com/qa",
+            "title": "演出问答解答观演疑问"
+          },
+          {
+            "url": "https://www.df962388.com/swyc",
+            "title": "涉外演出演出审批信息"
+          },
+          {
+            "url": "https://www.df962388.com/search",
+            "title": "全国搜索演出、艺人与场馆"
+          }
+        ],
+        "next_pages": [],
+        "text_characters": 6929
+      },
+      {
+        "topic": "concert",
+        "lane": "automatic_type_first",
+        "url": "https://www.df962388.com",
+        "search_title": "东方演出网 -2026/2027演唱会_音乐节_话剧演出信息及门票价格查询平台",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "bb2d77589d7be322fbcbd358f2c5c573b855d2a45cb162a8bc8c3e4e7ebf0643",
+        "checked_at": "2026-12-01T02:12:32Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "全国演出时间、 门票价格与演出资讯",
+        "homepage_only": true,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [
+          {
+            "url": "https://www.df962388.com/yanchu",
+            "title": "全国演出按类型找现场"
+          },
+          {
+            "url": "https://www.df962388.com/calendar",
+            "title": "演出日历按日期安排"
+          },
+          {
+            "url": "https://www.df962388.com/cities",
+            "title": "演出城市切换目的地"
+          },
+          {
+            "url": "https://www.df962388.com/categories",
+            "title": "演出类目浏览全部类型"
+          },
+          {
+            "url": "https://www.df962388.com/rankings",
+            "title": "演出榜单发现关注焦点"
+          },
+          {
+            "url": "https://www.df962388.com/artists",
+            "title": "艺人演出与动态"
+          },
+          {
+            "url": "https://www.df962388.com/news",
+            "title": "演出资讯了解最新消息"
+          },
+          {
+            "url": "https://www.df962388.com/zhuanti",
+            "title": "演出专题节假日与特别企划"
+          },
+          {
+            "url": "https://www.df962388.com/topics",
+            "title": "演出主题作品与兴趣发现"
+          },
+          {
+            "url": "https://www.df962388.com/qa",
+            "title": "演出问答解答观演疑问"
+          },
+          {
+            "url": "https://www.df962388.com/swyc",
+            "title": "涉外演出演出审批信息"
+          },
+          {
+            "url": "https://www.df962388.com/search",
+            "title": "全国搜索演出、艺人与场馆"
+          }
+        ],
+        "next_pages": [],
+        "text_characters": 6667
+      },
+      {
+        "topic": "concert",
+        "lane": "automatic_type_first",
+        "url": "https://ent.sina.cn/2026-08-10/detail-inimwcmh6233243.d.html?vt=4",
+        "search_title": "李健巡演后续还会去哪些城市？|演唱会|活动公告|场次|佛山|体育_手机新浪网",
+        "access_status": "failed",
+        "http_status": 404,
+        "body_sha256": null,
+        "checked_at": "2026-12-01T02:12:34Z",
+        "authority": "publisher_requires_confirmation"
+      },
+      {
+        "topic": "concert",
+        "lane": "automatic_type_first",
+        "url": "https://www.instagram.com/p/DfjTwoPFOyx",
+        "search_title": "Kwangor GyumAdmin on Instagram: \"🌟 cr 大麥 《赴新向前 燃動灣區－2027跨年演唱會》 演出日期：2026年12月31日 20:30 演出地點：江門體育中心體育場 票價 ：内场888/ 688、看台588/ 388/ 288 #…\"",
+        "access_status": "blocked",
+        "http_status": null,
+        "body_sha256": null,
+        "checked_at": "2026-12-01T02:12:29Z",
+        "authority": "publisher_requires_confirmation"
+      },
+      {
+        "topic": "concert",
+        "lane": "automatic_type_first",
+        "url": "https://www.sina.cn/news/detail/5369459272581623.html",
+        "search_title": "周传雄深圳演唱会跨年双场开售|大麦 APP|周传雄|念念不忘再遇见 plus 巡回演唱会_新浪新闻",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "75e4162cbbbad73eae3e30d868ba6b352c7b6ae8b4b6c83a0b1f97e461e3af39",
+        "checked_at": "2026-12-01T02:12:30Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "周传雄深圳演唱会跨年双场开售|大麦 APP|周传雄|念念不忘再遇见 plus 巡回演唱会_新浪新闻",
+        "homepage_only": false,
+        "column_status": "readable_specific_activity_content",
+        "activity_links": [
+          {
+            "url": "https://www.sina.cn/news/detail/5364052542620288.html",
+            "title": "马思唯-乐透人生 The Lottery TOUR 巡回演唱会-香港站 Boxing Day重磅登陆西九竹翠公园！🔥 12月26日 🎰 乐透人生，即刻入戏！ 马思唯-乐透人生 The Lottery TOUR 巡回演唱会-香港站 演出时间：12月26日 19:00 地点：安盛竹翠公园，西九文化区 票价：688元（全站席"
+          },
+          {
+            "url": "https://www.sina.cn/news/detail/5361162021503792.html",
+            "title": "马思唯 「乐透人生」2026全国巡回演唱会-北京站正式官宣！🔥 ⏰演出时间：2026年12月5日 19:30 🏟演出地点：国家体育馆 🎫预售锁定：@纷玩岛 @大麦APP @猫眼演出 预售即将开启，敬请期待！ #马思唯北京演唱会##马思唯乐透人生2026全国巡演##马思唯[超话]# ​"
+          },
+          {
+            "url": "https://www.sina.cn/news/detail/5363615330994712.html",
+            "title": "#虞书欣u&s心迹巡回演唱会# 纷玩岛 大麦APP 猫眼演出 飞猪旅行发言人保佑我🙏 ​"
+          },
+          {
+            "url": "https://www.sina.cn/news/detail/5359643296796217.html",
+            "title": "#看看今天抢什么票# 麦麦准时来报！今天抢票动态已送达🔍戳图速看👇 以每日9点更新为准，更多开票信息可前往【大麦】App-首页【抢票播报站】查看哦～ 票来票来！麦麦祝大家抢票顺利[爱慕] #抢票##微博演出季# ​"
+          },
+          {
+            "url": "https://www.sina.cn/news/detail/5365859120057936.html",
+            "title": "#侯明昊属于我们的巡回演唱会# ‼️开抢提醒‼️ 北京·收官站 ⏰开票时间：11月16日13:18 🗓演出时间：11月27日-11月29日 🎫官方购票平台：@大麦APP 📍演出地点：华熙生物·润百颜ECM中心 ​​​ 票来票来票从四面八方来到猕猴桃身边[打call][打call] ​"
+          },
+          {
+            "url": "https://www.sina.cn/news/detail/5369457960289150.html",
+            "title": "再遇見深圳🟰2026 plus 2027[比耶]#周传雄深圳演唱会# ⭐️深圳站 演出時間:2026.12.31（四）/2027.01.01（五） 演出地點:深圳灣體育中心\"春繭\"體育場 購票指路: 11月30日11:00 紛玩島&大麥優先購 12月1日11:00 全平臺開售 ⭐台州站 演出時間:2026.11.28("
+          },
+          {
+            "url": "https://www.sina.cn/news/detail/5363722094381320.html",
+            "title": "回廈門！再遇見一廈[大学生能飞]#周传雄厦门演唱会# ⭐廈門站 演出時間:2026.12.12(六) 演出地點:廈門奧林匹克體育中心-白鷺體育場 購票指路: 11月16日12:00 紛玩島&大麥優先購 11月17日12:00 全平臺開售 ⭐成都站 演出時間:2026.11.14(售罄)/2026.11.15(加場) 演"
+          }
+        ],
+        "next_pages": [],
+        "text_characters": 3411
+      },
+      {
+        "topic": "concert",
+        "lane": "automatic_type_first",
+        "url": "https://nb.ifeng.com/c/8y9IrMa3WoY",
+        "search_title": "2026-2027周杰伦世界巡回演唱会观演购票参考指南_凤凰网",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "345d3e75a7d54789ffd4151176b874a5aaa357a4d4c7657d283645c15cb869a7",
+        "checked_at": "2026-12-01T02:12:32Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "2026-2027周杰伦世界巡回演唱会观演购票参考指南",
+        "homepage_only": false,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [],
+        "next_pages": [],
+        "text_characters": 1618
+      },
+      {
+        "topic": "concert",
+        "lane": "automatic_type_first",
+        "url": "https://www.xinruipiao.com/yanchanghui/38519.html",
+        "search_title": "11.08丨「天鹅之旅」 石岩·二〇二六全国巡演 - 演出圈",
+        "access_status": "failed",
+        "http_status": 404,
+        "body_sha256": null,
+        "checked_at": "2026-12-01T02:12:33Z",
+        "authority": "publisher_requires_confirmation"
+      },
+      {
+        "topic": "concert",
+        "lane": "automatic_type_first",
+        "url": "https://www.xinruipiao.com/yanchanghui/39384.html",
+        "search_title": "达丰 12.18 贰佰2026「贰话不说」巡演-长沙站 - 演出圈",
+        "access_status": "failed",
+        "http_status": 404,
+        "body_sha256": null,
+        "checked_at": "2026-12-01T02:12:34Z",
+        "authority": "publisher_requires_confirmation"
+      },
+      {
+        "topic": "exam",
+        "lane": "automatic_type_first",
+        "url": "https://www.eoffcn.com/kszx/detail/1897536.html",
+        "search_title": "2027国家公务员考试公告发布时间_中公网校",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "3bffef4bdc3da76ed5025ba787f9f9a884c9698cb3830306e31952b4a8031822",
+        "checked_at": "2026-12-01T02:12:30Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "2027国家公务员考试公告发布时间",
+        "homepage_only": false,
+        "column_status": "readable_specific_activity_content",
+        "activity_links": [
+          {
+            "url": "https://www.eoffcn.com/kszx/detail/2245631.html",
+            "title": "2027国家公务员考试笔试成绩查询入口"
+          },
+          {
+            "url": "https://www.eoffcn.com/kszx/detail/2245625.html",
+            "title": "2027国家公务员考试笔试成绩查询网站"
+          },
+          {
+            "url": "https://www.eoffcn.com/kszx/detail/2245535.html",
+            "title": "2027国家公务员考试行测申论试题解读汇总"
+          }
+        ],
+        "next_pages": [],
+        "text_characters": 5987
+      },
+      {
+        "topic": "exam",
+        "lane": "automatic_type_first",
+        "url": "https://baike.baidu.com/item/2027%E5%B9%B4%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%8A%A1%E5%91%98%E8%80%83%E8%AF%95/69365785",
+        "search_title": "2027年国家公务员考试_百度百科",
+        "access_status": "blocked",
+        "http_status": null,
+        "body_sha256": null,
+        "checked_at": "2026-12-01T02:12:31Z",
+        "authority": "publisher_requires_confirmation"
+      },
+      {
+        "topic": "exam",
+        "lane": "automatic_type_first",
+        "url": "https://news.cctv.com/2026/09/24/ARTIeidqzSZX9vD1JXosirCB260924.shtml",
+        "search_title": "2027年全国硕士研究生招生初试时间为2026年12月19日至20日_新闻频道_央视网(cctv.com)",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "19cdd2218ca7b37506759974e476b7d14e2435fee2a52fe0f9ca126f940d8b86",
+        "checked_at": "2026-12-01T02:12:32Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "2027年全国硕士研究生招生初试时间为2026年12月19日至20日",
+        "homepage_only": false,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [],
+        "next_pages": [],
+        "text_characters": 449
+      },
+      {
+        "topic": "exam",
+        "lane": "automatic_type_first",
+        "url": "https://ah.huatu.com/zw/zwb",
+        "search_title": "2027年各省公务员职位表下载|查询_2027年省考考试职位表-国家公务员考试网",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "cc5992840cd7c28fc8f21bfec5c4dc698046d1a24858f5aa30da68343e571e9d",
+        "checked_at": "2026-12-01T02:12:33Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "2027年各省公务员职位表下载|查询_2027年省考考试职位表-国家公务员考试网",
+        "homepage_only": false,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [],
+        "next_pages": [],
+        "text_characters": 3173
+      },
+      {
+        "topic": "exam",
+        "lane": "automatic_type_first",
+        "url": "https://zh-hans.resemom.jp/article/2026/03/09/796.html",
+        "search_title": "2027年「国家公务员录用考试」日程提前一个月 | 考试、升学及进路相关教育新闻，尽在“ReseMom”",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "7e41fcdd9120a404d77b4d522244d5cfee6a0b7d1311850ce2e78ceffb24e541",
+        "checked_at": "2026-12-01T02:12:34Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "2027年「国家公务员录用考试」日程提前一个月",
+        "homepage_only": false,
+        "column_status": "readable_specific_activity_content",
+        "activity_links": [
+          {
+            "url": "https://zh-hans.resemom.jp/article/2026/12/01/3678.html",
+            "title": "【初中入学考试】下个月可参加的初高中一贯制“校园参观”活动将于1月举行……丰岛冈、颂荣等10所女子学校"
+          },
+          {
+            "url": "https://zh-hans.resemom.jp/article/2026/12/01/3677.html",
+            "title": "【初中入学考试】下个月可参加的“学校参观”活动（1月）……世田谷、逗子开成等10所男子学校"
+          },
+          {
+            "url": "https://zh-hans.resemom.jp/article/2026/11/30/3675.html",
+            "title": "利用My Number卡进行资格考试的身份验证和成绩证明，以及英语检定考试等试点项目"
+          },
+          {
+            "url": "https://zh-hans.resemom.jp/article/2026/11/27/3657.html",
+            "title": "开创月球活动新时代的“国际太空探索研讨会” JAXA 12月4日"
+          }
+        ],
+        "next_pages": [],
+        "text_characters": 1699
+      },
+      {
+        "topic": "exam",
+        "lane": "automatic_type_first",
+        "url": "https://yuantuedu.com/list_12/11789.html",
+        "search_title": "2027年12月6日省考公告汇总-公务员-原图教育",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "a1356cc9abbf828ee5b8158c6ca496534fcab0c230006a5478dae777b0e2c20f",
+        "checked_at": "2026-12-01T02:12:37Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "您所在的位置： 首页 >> 招考信息 >> 公务员",
+        "homepage_only": false,
+        "column_status": "readable_specific_activity_content",
+        "activity_links": [
+          {
+            "url": "https://yuantuedu.com/list_12/11788.html",
+            "title": "江苏省2027年度考试录用公务员8149人公告"
+          },
+          {
+            "url": "https://yuantuedu.com/list_12/11792.html",
+            "title": "广东省2027年考试录用公务员10293人公告"
+          },
+          {
+            "url": "https://yuantuedu.com/list_12/11879.html",
+            "title": "2027年浙江省考试录用公务员···"
+          },
+          {
+            "url": "https://yuantuedu.com/list_12/11852.html",
+            "title": "北京市各级机关2027年度考试···"
+          },
+          {
+            "url": "https://yuantuedu.com/list_12/10891.html",
+            "title": "青海省2026年度考试录用13···"
+          },
+          {
+            "url": "https://yuantuedu.com/list_12/10861.html",
+            "title": "安徽省2026年度考试录用公务···"
+          },
+          {
+            "url": "https://yuantuedu.com/list_49/",
+            "title": "国企考试···"
+          }
+        ],
+        "next_pages": [],
+        "text_characters": 2222
+      },
+      {
+        "topic": "exam",
+        "lane": "automatic_type_first",
+        "url": "http://m.hangzhou.offcn.com/html/2026/10/105916.html",
+        "search_title": "2027公务员考试公告时间|报名时间|笔试时间|考试信息汇总_杭州中公教育网",
+        "access_status": "rejected",
+        "http_status": null,
+        "body_sha256": null,
+        "checked_at": null,
+        "authority": "publisher_requires_confirmation"
+      },
+      {
+        "topic": "exam",
+        "lane": "automatic_type_first",
+        "url": "https://www.sohu.com/a/1095477068_121124345",
+        "search_title": "出了！2027年省考招29957人！岗位表已出！_考试_笔试_时间",
+        "access_status": "blocked",
+        "http_status": null,
+        "body_sha256": null,
+        "checked_at": "2026-12-01T02:12:38Z",
+        "authority": "publisher_requires_confirmation"
+      },
+      {
+        "topic": "exam",
+        "lane": "automatic_type_first",
+        "url": "https://www.sohu.com/a/1097232873_121124345",
+        "search_title": "出了！2027年省考招38891人！岗位表已出！_公告_笔试_考试",
+        "access_status": "blocked",
+        "http_status": null,
+        "body_sha256": null,
+        "checked_at": "2026-12-01T02:12:38Z",
+        "authority": "publisher_requires_confirmation"
+      },
+      {
+        "topic": "exam",
+        "lane": "automatic_type_first",
+        "url": "https://www.sohu.com/a/1099965255_120872648",
+        "search_title": "第二批省考机会！2027公务员联考招录公告发布时间！_重庆_申论_岗位",
+        "access_status": "blocked",
+        "http_status": null,
+        "body_sha256": null,
+        "checked_at": "2026-12-01T02:12:38Z",
+        "authority": "publisher_requires_confirmation"
+      },
+      {
+        "topic": "exam",
+        "lane": "automatic_type_first",
+        "url": "https://zh-hans.resemom.jp/article/2026/03/09/796.html",
+        "search_title": "2027年「国家公务员录用考试」日程提前一个月 | 考试、升学及进路相关教育新闻，尽在“ReseMom”",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "7e41fcdd9120a404d77b4d522244d5cfee6a0b7d1311850ce2e78ceffb24e541",
+        "checked_at": "2026-12-01T02:12:34Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "2027年「国家公务员录用考试」日程提前一个月",
+        "homepage_only": false,
+        "column_status": "readable_specific_activity_content",
+        "activity_links": [
+          {
+            "url": "https://zh-hans.resemom.jp/article/2026/12/01/3678.html",
+            "title": "【初中入学考试】下个月可参加的初高中一贯制“校园参观”活动将于1月举行……丰岛冈、颂荣等10所女子学校"
+          },
+          {
+            "url": "https://zh-hans.resemom.jp/article/2026/12/01/3677.html",
+            "title": "【初中入学考试】下个月可参加的“学校参观”活动（1月）……世田谷、逗子开成等10所男子学校"
+          },
+          {
+            "url": "https://zh-hans.resemom.jp/article/2026/11/30/3675.html",
+            "title": "利用My Number卡进行资格考试的身份验证和成绩证明，以及英语检定考试等试点项目"
+          },
+          {
+            "url": "https://zh-hans.resemom.jp/article/2026/11/27/3657.html",
+            "title": "开创月球活动新时代的“国际太空探索研讨会” JAXA 12月4日"
+          }
+        ],
+        "next_pages": [],
+        "text_characters": 1699
+      },
+      {
+        "topic": "exam",
+        "lane": "automatic_type_first",
+        "url": "https://www.peipao.org/kaoji",
+        "search_title": "陪跑 Peipao · 学习陪跑",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "67542f33bce6cb913f0a7c490696e06a11e1b720a600215bbc90ef9c34126c46",
+        "checked_at": "2026-12-01T02:12:36Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "考季日历",
+        "homepage_only": false,
+        "column_status": "readable_specific_activity_content",
+        "activity_links": [
+          {
+            "url": "https://www.peipao.org/kaoji/daoyou-2026?from=topbar",
+            "title": "导全国导游资格考试 · 今日现场面试"
+          },
+          {
+            "url": "https://www.peipao.org/kaoji/guokao-2027",
+            "title": "国家公务员考试（国考）2027年度面试（各招录机关组织） · 2月27日 · 预计88天后"
+          },
+          {
+            "url": "https://www.peipao.org/kaoji/guokao-2027",
+            "title": "国家公务员考试（国考）2027年度考公编制中央机关及其直属机构公务员招录，考行测与申论，是全年热度最高的公考。真题 2007–2026 · 78 卷 · 详情页可刷题去刷题 ›报考资格年龄一般为 18 周岁以上、38 周岁以下，应届硕士、博士研究生放宽至 43 周岁以下；须具备大学专科及以上学历（多数职位要求本科），并"
+          },
+          {
+            "url": "https://www.peipao.org/kaoji/shengkao-liankao-2027",
+            "title": "省考联考（多省公务员联考）2027年考公编制多省统一时间举行的公务员考试，各省分别发布公告、分别招录。报考资格各省条件不一，一般要求 18 周岁以上、38 周岁以下、大专及以上学历；部分省份限户籍或生源地，定向职位面向应届毕业生与基层服务项目人员。招录规模—主管机构各省委组织部 / 各省人事考试网最近节点：报名开始（各"
+          },
+          {
+            "url": "https://www.peipao.org/kaoji/shiyedanwei-liankao-2027",
+            "title": "事业单位联考2027年上半年考公编制多省事业单位分类考试联考，职测加综应，分综合、教师、医疗等类别。真题 2019–2026 · 135 卷 · 详情页可刷题去刷题 ›报考资格一般要求大专及以上学历、年龄在 38 周岁以下，各省与岗位要求不一；须按综合管理类、教师类、医疗卫生类等类别报考对应试卷。招录规模—主管机构人力"
+          }
+        ],
+        "next_pages": [],
+        "text_characters": 2112
+      },
+      {
+        "topic": "exam",
+        "lane": "automatic_type_first",
+        "url": "https://www.gwy.com/gjgwy/414392.html",
+        "search_title": "11月29日笔试！2027年国考考试时间及科目一览 - 上岸鸭公考",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "8c71a343e6851c9fb2f9ba1e8b512cbabd0adb1ce57806faca510f96d0d8d218",
+        "checked_at": "2026-12-01T02:12:38Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "11月29日笔试！2027年国考考试时间及科目一览",
+        "homepage_only": false,
+        "column_status": "readable_specific_activity_content",
+        "activity_links": [
+          {
+            "url": "https://www.gwy.com/gjgwy/409789.html",
+            "title": "2027年国家公务员考试报名入口官网是什么？小白必看！ 3831"
+          },
+          {
+            "url": "https://www.gwy.com/gjgwy/414031.html",
+            "title": "小白备考指南！2027国家公务员考试报名时间及条件必看 9750"
+          },
+          {
+            "url": "https://www.gwy.com/gjgwy/414823.html",
+            "title": "2027年国家公务员考试岗位表已出，报名必看！ 7984"
+          },
+          {
+            "url": "https://www.gwy.com/gjgwy/410918.html",
+            "title": "2027国家公务员考试报考指南，一起来看 5372"
+          },
+          {
+            "url": "https://www.gwy.com/gjgwy/412259.html",
+            "title": "国家公务员考试职位表查阅与选岗完整指南，请收藏 6815"
+          },
+          {
+            "url": "https://www.gwy.com/gjgwy/414349.html",
+            "title": "2027年国考考试时间已确定：笔试及全阶段时间梳理！ 5675"
+          },
+          {
+            "url": "https://www.gwy.com/gjgwy/415485.html",
+            "title": "2027年国家公务员考试几次一年？一年招考一次！ 8210"
+          },
+          {
+            "url": "https://www.gwy.com/gjgwy/413053.html",
+            "title": "2027国家公务员考试，报考与备考全解析 3000"
+          },
+          {
+            "url": "https://www.gwy.com/gjgwy/409554.html",
+            "title": "小白必知！国家公务员考试报名入口：国考考录专题 8697"
+          },
+          {
+            "url": "https://www.gwy.com/gjgwy/414889.html",
+            "title": "倒计时2天！2027国家公务员考试报名时间：10月15日-24日 6245"
+          },
+          {
+            "url": "https://www.gwy.com/gjgwy/415427.html",
+            "title": "1月中旬！2027国家公务员考试成绩公布时间已明确 1776"
+          },
+          {
+            "url": "https://www.gwy.com/gjgwy/411176.html",
+            "title": "国家公务员考试公告2027年何时发布？近几年都是10月14日 7601"
+          }
+        ],
+        "next_pages": [
+          "https://www.gwy.com/gjgwy/kssj/"
+        ],
+        "text_characters": 3904
+      },
+      {
+        "topic": "exam",
+        "lane": "automatic_type_first",
+        "url": "https://www.cnitpm.com/pm2/192823yd3wpigwds.html",
+        "search_title": "《2027年度专业技术人员职业资格考试工作计划及有关事项的通知》什么时候发布_考试资讯-信管网",
+        "access_status": "blocked",
+        "http_status": null,
+        "body_sha256": null,
+        "checked_at": "2026-12-01T02:12:39Z",
+        "authority": "publisher_requires_confirmation"
+      },
+      {
+        "topic": "exam",
+        "lane": "automatic_type_first",
+        "url": "https://cq.jinbiaochi.com/newstag/121798.html",
+        "search_title": "2023国家公务员考试备考资料-重庆金标尺教育",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "1f1150b264e5885a8feb90cb9db4d0701467051ffc7077f136ed6081455cbefb",
+        "checked_at": "2026-12-01T02:12:40Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "2023国家公务员考试备考资料-重庆金标尺教育",
+        "homepage_only": false,
+        "column_status": "readable_specific_activity_content",
+        "activity_links": [
+          {
+            "url": "https://cq.jinbiaochi.com/gk/news_960955.html",
+            "title": "2027国家公务员考试，报考与备考全解析"
+          },
+          {
+            "url": "https://cq.jinbiaochi.com/newstag/40.html",
+            "title": "国家公务员考试网"
+          },
+          {
+            "url": "https://cq.jinbiaochi.com/gk/news_966582.html",
+            "title": "2027年国家公务员考试科目，零基础备考指南！"
+          },
+          {
+            "url": "https://cq.jinbiaochi.com/gk/news_967721.html",
+            "title": "国家公务员考试培训：金标尺教育助力考生稳步备考"
+          },
+          {
+            "url": "https://cq.jinbiaochi.com/gk/news_951429.html",
+            "title": "国家公务员考试报考流程与备考规划指南"
+          },
+          {
+            "url": "https://cq.jinbiaochi.com/gk/news_966910.html",
+            "title": "国家公务员考试哪里考编更轻松？哪里更难？"
+          },
+          {
+            "url": "https://cq.jinbiaochi.com/gk/news_964087.html",
+            "title": "国家公务员考试课程哪家好？27考生首选这家！"
+          },
+          {
+            "url": "https://cq.jinbiaochi.com/gk/news_956282.html",
+            "title": "﻿2027年国家公务员考试录用准考证打印入口（11.23-11.29）"
+          },
+          {
+            "url": "https://cq.jinbiaochi.com/gk/news_969731.html",
+            "title": "2027年国家公务员录用考试重庆考区笔试温馨提示"
+          },
+          {
+            "url": "https://cq.jinbiaochi.com/gk/news_970745.html",
+            "title": "2027年国家公务员考试录用公务员笔试考前温馨提示（涪陵区）"
+          },
+          {
+            "url": "https://cq.jinbiaochi.com/gk/news_971971.html",
+            "title": "2027年国家公务员招录考试《申论》试题及答案（行政执法）"
+          },
+          {
+            "url": "https://cq.jinbiaochi.com/gk/news_956280.html",
+            "title": "﻿2027年国家公务员考试录用报名入口（10.15-10.24）"
+          }
+        ],
+        "next_pages": [],
+        "text_characters": 8919
+      },
+      {
+        "topic": "holiday",
+        "lane": "automatic_type_first",
+        "url": "https://www.sohu.com/a/1042156809_121106994",
+        "search_title": "最新！2026—2027学年校历来了_学期_初中_小学",
+        "access_status": "blocked",
+        "http_status": null,
+        "body_sha256": null,
+        "checked_at": "2026-12-01T02:12:35Z",
+        "authority": "publisher_requires_confirmation"
+      },
+      {
+        "topic": "holiday",
+        "lane": "automatic_type_first",
+        "url": "https://www.aps.edu/schools/school-calendars-and-grading-periods/school-calendars-2026-2027-1/aps-26_27-printable-calendar_simplified-chinese-pdf",
+        "search_title": "<u>2026-2027 学年</u>校历",
+        "access_status": "failed",
+        "http_status": 403,
+        "body_sha256": null,
+        "checked_at": "2026-12-01T02:12:36Z",
+        "authority": "publisher_requires_confirmation"
+      },
+      {
+        "topic": "holiday",
+        "lane": "automatic_type_first",
+        "url": "https://www.sohu.com/a/1065737089_121119258",
+        "search_title": "注意！宁德中小学开学时间定了！_学期_学年_幼儿园",
+        "access_status": "blocked",
+        "http_status": null,
+        "body_sha256": null,
+        "checked_at": "2026-12-01T02:12:36Z",
+        "authority": "publisher_requires_confirmation"
+      },
+      {
+        "topic": "holiday",
+        "lane": "automatic_type_first",
+        "url": "https://jw.beijing.gov.cn/xxgk/2024zcwj/2024qtwj/202604/t20260417_4588623.html",
+        "search_title": "北京市教育委员会关于印发2026—2027学年度各级各类学校校历的通知",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "fd173b23f5e8aadb137ba10c209ed4db372b2ef038a1254a82ad3fd200efc91a",
+        "checked_at": "2026-12-01T02:12:37Z",
+        "authority": "official_domain",
+        "page_title": "北京市教育委员会关于印发2026—2027学年度各级各类学校校历的通知",
+        "homepage_only": false,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [],
+        "next_pages": [],
+        "text_characters": 1534
+      },
+      {
+        "topic": "holiday",
+        "lane": "automatic_type_first",
+        "url": "https://www.163.com/dy/article/L07ABBLN0514D3UH.html",
+        "search_title": "家长请收藏！成都中小学下学期考试、放假“时间表”来了|教学|学年|校历|成都市|期末考试|普通高中_网易订阅",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "454fab60f033f0604092513a7ea5e5968fcd237af2e0d2b1223ff7eacad861a0",
+        "checked_at": "2026-12-01T02:12:39Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "家长请收藏！成都中小学下学期考试、放假“时间表”来了",
+        "homepage_only": false,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [],
+        "next_pages": [
+          "https://www.163.com/dy/media/T1486536858294.html"
+        ],
+        "text_characters": 7076
+      },
+      {
+        "topic": "holiday",
+        "lane": "automatic_type_first",
+        "url": "https://www.xscxx.com/rdgz/zxzx/2026081914044.html",
+        "search_title": "北京 2027 中小学寒暑假出炉？超长暑假时长到底有多少天-北京小升初信息网",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "abd40babbd434e6a9f0320a2e96fde742592f3891c329c25894d185a8a67d32b",
+        "checked_at": "2026-12-01T02:12:39Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "北京 2027 中小学寒暑假出炉？超长暑假时长到底有多少天",
+        "homepage_only": false,
+        "column_status": "readable_specific_activity_content",
+        "activity_links": [
+          {
+            "url": "https://www.xscxx.com/sjb/202501037638.html",
+            "title": "1 2024-2025学年度第一学期北京各区期末考试真题试卷汇总 新"
+          },
+          {
+            "url": "https://www.xscxx.com/rdgz/rmtj/2026090814126.html",
+            "title": "北京小升初数学杯赛全解析：含金量、难度梯队、完整考试时间轴"
+          }
+        ],
+        "next_pages": [],
+        "text_characters": 3854
+      },
+      {
+        "topic": "holiday",
+        "lane": "automatic_type_first",
+        "url": "https://www.sina.cn/news/detail/5359658387899306.html",
+        "search_title": "福州中小学寒假时间定了，2027 年 1 月 28 日放寒假_新浪新闻",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "e9f8418bea05446d616c80019ac63c645d39c7024906ec199f1e78c3e4ee970b",
+        "checked_at": "2026-12-01T02:12:40Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "福州中小学寒假时间定了，2027 年 1 月 28 日放寒假_新浪新闻",
+        "homepage_only": false,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [],
+        "next_pages": [],
+        "text_characters": 391
+      },
+      {
+        "topic": "holiday",
+        "lane": "automatic_type_first",
+        "url": "https://m.maigoo.com/news/755808.html",
+        "search_title": "2026-2027深圳校历出炉 深圳中小学2026-2027年校历表→买购APP",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "e9e8ca20aa550eb6b8c2efda654bea4c1f16c2956381495fe50955e55ab5de6b",
+        "checked_at": "2026-12-01T02:12:42Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "2026-2027深圳校历出炉 深圳中小学2026-2027年校历表",
+        "homepage_only": false,
+        "column_status": "readable_specific_activity_content",
+        "activity_links": [
+          {
+            "url": "https://m.maigoo.com/news/755809.html",
+            "title": "2026-2027学年深圳寒假放假时间 深圳2027寒假开学时间"
+          },
+          {
+            "url": "https://m.maigoo.com/news/755805.html",
+            "title": "广州2026-2027校历最新信息 广州市2026-2027年校历表公布"
+          },
+          {
+            "url": "https://m.maigoo.com/news/755793.html",
+            "title": "上海2026至2027学年校历 2026-2027上海学校校历"
+          },
+          {
+            "url": "https://m.maigoo.com/news/755790.html",
+            "title": "北京2026到2027校历 2026-2027校历北京最新版"
+          },
+          {
+            "url": "https://m.maigoo.com/news/755840.html",
+            "title": "2026-2027成都校历安排 成都2026至2027学年度校历"
+          },
+          {
+            "url": "https://m.maigoo.com/news/755834.html",
+            "title": "长沙2026-2027年校历表 长沙2026-2027学年中小学校历"
+          },
+          {
+            "url": "https://m.maigoo.com/news/755831.html",
+            "title": "南宁2026到2027中小学校历 南宁2026-2027年校历表"
+          }
+        ],
+        "next_pages": [],
+        "text_characters": 3714
+      },
+      {
+        "topic": "holiday",
+        "lane": "automatic_type_first",
+        "url": "https://m.bendibao.com/show1009683.html",
+        "search_title": "2026-2027深圳中小学校历（开学时间+寒暑假）- 深圳本地宝",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "fdbc7f1bb6ae5525665642b1255b780940fd7576caa91a685d6ccff9c045e68d",
+        "checked_at": "2026-12-01T02:12:43Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "2026-2027深圳中小学校历（开学时间+寒暑假）",
+        "homepage_only": false,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [],
+        "next_pages": [],
+        "text_characters": 4724
+      },
+      {
+        "topic": "holiday",
+        "lane": "automatic_type_first",
+        "url": "https://jw.beijing.gov.cn/xxgk/2024zcwj/2024qtwj/202604/t20260417_4588623.html",
+        "search_title": "北京市教育委员会关于印发2026—2027学年度各级各类学校校历的通知",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "fd173b23f5e8aadb137ba10c209ed4db372b2ef038a1254a82ad3fd200efc91a",
+        "checked_at": "2026-12-01T02:12:37Z",
+        "authority": "official_domain",
+        "page_title": "北京市教育委员会关于印发2026—2027学年度各级各类学校校历的通知",
+        "homepage_only": false,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [],
+        "next_pages": [],
+        "text_characters": 1534
+      },
+      {
+        "topic": "holiday",
+        "lane": "automatic_type_first",
+        "url": "https://jsnews.jschina.com.cn/jsyw/202611/t20261129_s6b0c20f7e4b05291cf162d92.shtml",
+        "search_title": "秋假刚结束，国内部分城市2027年中小学春假日程就来了！_中国江苏网",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "264ca31e15ae64e463bcf85193b417a0e3c1d09b5c42f04ef632c9310c1237e5",
+        "checked_at": "2026-12-01T02:12:39Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "秋假刚结束，国内部分城市2027年中小学春假日程就来了！_中国江苏网",
+        "homepage_only": false,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [],
+        "next_pages": [],
+        "text_characters": 1383
+      },
+      {
+        "topic": "holiday",
+        "lane": "automatic_type_first",
+        "url": "https://www.163.com/dy/article/L97DLOR9053469M5.html",
+        "search_title": "江苏多地中小学寒假时间定了！|秋假|校历|教育局|放寒假|学年度|江苏省|义务教育阶段学校_网易订阅",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "7c0eabbb80ba892c4acd022500d866b24f6b0ff50bc7b68e34d8b07dc7da4db2",
+        "checked_at": "2026-12-01T02:12:40Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "江苏多地中小学寒假时间定了！",
+        "homepage_only": false,
+        "column_status": "readable_specific_activity_content",
+        "activity_links": [
+          {
+            "url": "https://www.163.com/dy/article/LCV7RA200512GU5O.html?f=post2020_dy_recommends",
+            "title": "定了！无锡市中小学 期末考试时间"
+          },
+          {
+            "url": "https://www.163.com/dy/article/LD1F2H080516HGOR.html?f=post2020_dy_recommends",
+            "title": "南京中小学期末考试时间定了"
+          },
+          {
+            "url": "https://www.163.com/dy/article/LD19A28S0545AR5G.html?f=post2020_dy_recommends",
+            "title": "最新！泉州中小学、幼儿园寒假放假安排！"
+          }
+        ],
+        "next_pages": [
+          "https://www.163.com/dy/media/T1545105840851.html"
+        ],
+        "text_characters": 7358
+      },
+      {
+        "topic": "holiday",
+        "lane": "automatic_type_first",
+        "url": "https://www.qzts.gov.cn/zwgk/zfxxgkzl/bmzfxxgk/jywtlyj/zfxxgkml/202609/t20260924_3331079.htm",
+        "search_title": "【教育信息】泉州台商投资区管理委员会教育文体旅游局关于2026-2027学年义务教育阶段春秋假时间安排的通知_法定主动公开内容_泉州台商投资区管理委员会",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "a089099983f5aa5eedd2c91909414983dc560d149fc067ce0ed184952bc59c66",
+        "checked_at": "2026-12-01T02:12:41Z",
+        "authority": "official_domain",
+        "page_title": "【教育信息】泉州台商投资区管理委员会教育文体旅游局关于2026-2027学年义务教育阶段春秋假时间安排的通知_法定主动公开内容_泉州台商投资区管理委员会",
+        "homepage_only": false,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [],
+        "next_pages": [],
+        "text_characters": 3201
+      },
+      {
+        "topic": "holiday",
+        "lane": "automatic_type_first",
+        "url": "https://www.sina.cn/news/detail/5352385128172860.html",
+        "search_title": "不用调休！深圳中小学春秋假来了，秋假 11 月，春假 4 月_新浪新闻",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "02dda9994994ad730b8bb539df44d308b2dac6c1cb0125c634c57a61c52379d3",
+        "checked_at": "2026-12-01T02:12:42Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "不用调休！深圳中小学春秋假来了，秋假 11 月，春假 4 月_新浪新闻",
+        "homepage_only": false,
+        "column_status": "homepage_or_no_activity_links",
+        "activity_links": [],
+        "next_pages": [],
+        "text_characters": 1191
+      },
+      {
+        "topic": "holiday",
+        "lane": "automatic_type_first",
+        "url": "https://www.aps.edu/schools/school-calendars-and-grading-periods/school-calendars-2026-2027-1/aps-26_27-printable-calendar_simplified-chinese-pdf",
+        "search_title": "<u>2026-2027 学年</u>校历",
+        "access_status": "failed",
+        "http_status": 403,
+        "body_sha256": null,
+        "checked_at": "2026-12-01T02:12:36Z",
+        "authority": "publisher_requires_confirmation"
+      },
+      {
+        "topic": "exhibition",
+        "lane": "automatic_type_first",
+        "url": "https://m.expoci.com/zhanhui",
+        "search_title": "2026-2027国内展会排期表_全国展会时间查询_展录网",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "be20ccad275dcadd195b016029cbe50fb3cf944362154362f5519e2461681df4",
+        "checked_at": "2026-12-01T02:12:40Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "2026-2027国内展会排期表_全国展会时间查询_展录网",
+        "homepage_only": false,
+        "column_status": "readable_specific_activity_content",
+        "activity_links": [
+          {
+            "url": "https://m.expoci.com/zhanhui/show-295.html",
+            "title": "2027义乌国际家电与个护电器出海展览会 2027-03-25 ~ 03-27 金华 倒计时113天"
+          },
+          {
+            "url": "https://m.expoci.com/zhanhui/show-294.html",
+            "title": "2027深圳国际覆铜板与电子铜箔展览会 2027-06-16 ~ 06-18 深圳 倒计时196天"
+          },
+          {
+            "url": "https://m.expoci.com/zhanhui/show-293.html",
+            "title": "第二十届(2027)国际储能和电池(上海)大会暨展览会 2027-06-02 ~ 06-04 青浦区 倒计时182天"
+          },
+          {
+            "url": "https://m.expoci.com/zhanhui/show-292.html",
+            "title": "SNEC SMART E 2027国际充电桩技术与装备（上海）大会暨展览会 2027-06-02 ~ 06-04 青浦区 倒计时182天"
+          },
+          {
+            "url": "https://m.expoci.com/zhanhui/show-291.html",
+            "title": "SNEC SMART E 2027国际算电协同与智算中心（上海）大会暨展览会 2027-06-02 ~ 06-04 青浦区 倒计时182天"
+          },
+          {
+            "url": "https://m.expoci.com/zhanhui/show-290.html",
+            "title": "Y Growth 2027北京国际青少年成长与能力培养展览会 2027-05-21 ~ 05-23 朝阳区 倒计时170天"
+          },
+          {
+            "url": "https://m.expoci.com/zhanhui/show-289.html",
+            "title": "2027大湾区AI智算中心、液冷供应链大会暨展览会（东莞） 2027-03-03 ~ 03-05 东莞 倒计时91天"
+          },
+          {
+            "url": "https://m.expoci.com/zhanhui/show-288.html",
+            "title": "2027北京国际商业航天展览会（ICSE） 2027-01-07 ~ 01-09 大兴区 倒计时36天"
+          },
+          {
+            "url": "https://m.expoci.com/zhanhui/show-287.html",
+            "title": "良之隆·2027第十五届中国食材电商节暨餐饮食材加工与包装设备展览会 2027-03-28 ~ 03-31 武汉 倒计时116天"
+          },
+          {
+            "url": "https://m.expoci.com/zhanhui/show-286.html",
+            "title": "2027广西医疗器械展览会 2027-04-23 ~ 04-25 南宁 倒计时142天"
+          },
+          {
+            "url": "https://m.expoci.com/zhanhui/show-285.html",
+            "title": "2027西部AI算力产业与数据中心液冷技术展览会 2027-04-27 ~ 04-29 成都 倒计时146天"
+          }
+        ],
+        "next_pages": [
+          "https://m.expoci.com/zhanhui/index-htm-page-2.html"
+        ],
+        "text_characters": 2117
+      },
+      {
+        "topic": "exhibition",
+        "lane": "automatic_type_first",
+        "url": "http://www.cntigerexpo.com/cn/exhibition/schedule",
+        "search_title": "展会排期",
+        "access_status": "rejected",
+        "http_status": null,
+        "body_sha256": null,
+        "checked_at": null,
+        "authority": "publisher_requires_confirmation"
+      },
+      {
+        "topic": "exhibition",
+        "lane": "automatic_type_first",
+        "url": "https://www.hiexpo.cn/expo-schedule-of-ciefc",
+        "search_title": "中国进出口商品交易会展馆2027年上半年展会排期v1.0会展中心_展会信息_展讯播报，尽在海客思博展览会议网http://www.hiexpo.cn/ | 会展中心_展会信息_展讯播报，尽在海客思博展览会议网http://www.hiexpo.cn/",
+        "access_status": "ok",
+        "http_status": 200,
+        "body_sha256": "cc231deaefd012f2e4b1613e347f7df8b851c57761771b2bd095893f604703cf",
+        "checked_at": "2026-12-01T02:12:42Z",
+        "authority": "publisher_requires_confirmation",
+        "page_title": "中国进出口商品交易会展馆2027年上半年展会排期v1.0",
+        "homepage_only": false,
+        "column_status": "readable_specific_activity_content",
+        "activity_links": [
+          {
+            "url": "https://www.hiexpo.cn/list/exhibition/exhibition-information/exhibition-in-guangdong/",
+            "title": "广东省展会信息"
+          },
+          {
+            "url": "https://www.hiexpo.cn/list/exhibition/exhibition-information/exhibition-in-jiangsu/",
+            "title": "江苏省展会信息"
+          },
+          {
+            "url": "https://www.hiexpo.cn/list/exhibition/exhibition-information/exhibition-in-zhejiang/",
+            "title": "浙江省展会信息"
+          },
+          {
+            "url": "https://www.hiexpo.cn/list/exhibition/exhibition-information/exhibition-in-other-area/",
+            "title": "其他省市展会信息"
+          },
+          {
+            "url": "https://www.hiexpo.cn/",
+            "title": "会展中心_展会信息_展讯播报，尽在海客思博展览会议网http://www.hiexpo.cn/ 专注会展行业，提供展览馆及其展会信息，全中国各省市如北京、上海、广州、深圳国际会展中心、博览中心、展览中心等展馆的官方展览计划、展会日程、展会排期等。"
+          },
+          {
+            "url": "https://www.hiexpo.cn/gdmiec/",
+            "title": "广东现代国际展览中心"
+          },
+          {
+            "url": "https://www.hiexpo.cn/nciec/",
+            "title": "中国国际展览中心顺义馆"
+          },
+          {
+            "url": "https://www.hiexpo.cn/ciec/",
+            "title": "中国国际展览中心朝阳馆"
+          },
+          {
+            "url": "https://www.hiexpo.cn/expo-schedule-of-cncc/",
+            "title": "上一篇： 北京国家会议中心2027年上半年展会排期v1.0"
+          },
+          {
+            "url": "https://www.hiexpo.cn/expo-schedule-of-nbicec/",
+            "title": "下一篇： 宁波国际会议展览中心2027年上半年展会排期v1.0"
+          }
+        ],
+        "next_pages": [],
+        "text_characters": 4179
+      },
+      {
+        "topic": "exhibition",
+        "lane": "automatic_type_first",
+        "url": "https://jufair.com/exhibition-0-0-50-64-2027-6-1",
+        "search_title": "麦加展会_沙特阿拉伯麦加2026年6月展会大全一览表_时间表_排期-聚展",
+        "access_status": "failed",
+        "http_status": 410,
+        "body_sha256": null,
+        "checked_at": "2026-12-01T02:12:45Z",
+        "authority": "publisher_requires_confirmation"
+      },
+      {
+        "topic": "exhibition",
+        "lane": "automatic_type_first",
+        "url": "https://www.168fair.com",
+        "search_title": "չ_2026չڱ_2026չϢ_չʱ_168չ",
+        "access_status": "blocked",
+        "http_status": null,
+        "body_sha256": null,
+        "checked_at": "2026-12-01T02:12:46Z",
+        "authority": "publisher_requires_confirmation"
+      }
+    ],
+    "requests": [
+      {
+        "url": "https://www.eoffcn.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:29Z",
+        "http_status": 200,
+        "final_url": "https://www.eoffcn.com/robots.txt",
+        "status": "ok",
+        "sha256": "e98d36f6c3b680327561e234efac4373cdf3981619648088149d0727d0440bcc",
+        "encoding": "utf-8",
+        "bytes": 408,
+        "elapsed_seconds": 0.172
+      },
+      {
+        "url": "https://feng.ifeng.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:29Z",
+        "status": "failed",
+        "error_type": "HTTPError",
+        "error": "HTTP Error 404: Not Found",
+        "http_status": 404,
+        "elapsed_seconds": 0.266
+      },
+      {
+        "url": "https://www.instagram.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:29Z",
+        "http_status": 200,
+        "final_url": "https://www.instagram.com/robots.txt",
+        "status": "ok",
+        "sha256": "0aee13890b6a7453a9d15fb5bdbb5efa15ea2a9a45552ef0a4d57c90a9831587",
+        "encoding": "utf-8",
+        "bytes": 6481,
+        "elapsed_seconds": 0.391
+      },
+      {
+        "url": "https://www.instagram.com/p/DfjTwoPFOyx",
+        "role": "type_first_source",
+        "status": "blocked",
+        "error": "robots_or_host_denial",
+        "checked_at": "2026-12-01T02:12:29Z"
+      },
+      {
+        "url": "https://www.sina.cn/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:29Z",
+        "http_status": 200,
+        "final_url": "https://www.sina.cn/robots.txt",
+        "status": "ok",
+        "sha256": "77206b3c0e43813b5a062cf9acd69898663a794082239fd61579280c921ac10a",
+        "encoding": "utf-8",
+        "bytes": 345,
+        "elapsed_seconds": 0.172
+      },
+      {
+        "url": "https://k.sina.com.cn/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:29Z",
+        "http_status": 200,
+        "final_url": "https://www.sina.com.cn/",
+        "status": "ok",
+        "sha256": "82bd88cef9c865cf70baab343b441dc495fc4f4e9a11b57d7ca282622e1ebcdc",
+        "encoding": "utf-8",
+        "bytes": 402055,
+        "elapsed_seconds": 0.719
+      },
+      {
+        "url": "https://k.sina.com.cn/article_7879776328_1d5abd84806802isxm.html?from=ent",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:30Z",
+        "http_status": 200,
+        "final_url": "https://k.sina.com.cn/article_7879776328_1d5abd84806802isxm.html?from=ent",
+        "status": "ok",
+        "sha256": "c913d723fe582bc4acc5d30bbeb6285868306c750d24423bc6caca8d64d8c288",
+        "encoding": "utf-8",
+        "bytes": 81052,
+        "elapsed_seconds": 0.297
+      },
+      {
+        "url": "https://feng.ifeng.com/c/8y9QhfcB29q",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:30Z",
+        "http_status": 200,
+        "final_url": "https://feng.ifeng.com/c/8y9QhfcB29q",
+        "status": "ok",
+        "sha256": "d51e2a79c6808708cd9edab51d4599cfbbd415c85c700f4a64fca40312fd7395",
+        "encoding": "utf-8",
+        "bytes": 48014,
+        "elapsed_seconds": 0.438
+      },
+      {
+        "url": "https://www.sohu.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:30Z",
+        "http_status": 200,
+        "final_url": "https://www.sohu.com/robots.txt",
+        "status": "ok",
+        "sha256": "06a2166c549a518ed89bfd544c9f8ddaeab5ea2d655e1955988e5a227b702aab",
+        "encoding": "utf-8",
+        "bytes": 3097,
+        "elapsed_seconds": 0.141
+      },
+      {
+        "url": "https://www.sohu.com/a/1016390496_532230",
+        "role": "type_first_source",
+        "status": "blocked",
+        "error": "robots_or_host_denial",
+        "checked_at": "2026-12-01T02:12:30Z"
+      },
+      {
+        "url": "https://www.eoffcn.com/kszx/detail/1897536.html",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:30Z",
+        "http_status": 200,
+        "final_url": "https://www.eoffcn.com/kszx/detail/1897536.html",
+        "status": "ok",
+        "sha256": "3bffef4bdc3da76ed5025ba787f9f9a884c9698cb3830306e31952b4a8031822",
+        "encoding": "utf-8",
+        "bytes": 76676,
+        "elapsed_seconds": 0.5
+      },
+      {
+        "url": "https://baike.baidu.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:30Z",
+        "http_status": 200,
+        "final_url": "https://baike.baidu.com/robots.txt",
+        "status": "ok",
+        "sha256": "dd88cea884aaa7c358fb331a317665fc93cd492b572abfcba075344f2940a6f2",
+        "encoding": "utf-8",
+        "bytes": 3446,
+        "elapsed_seconds": 0.204
+      },
+      {
+        "url": "https://baike.baidu.com/item/2027%E5%B9%B4%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%8A%A1%E5%91%98%E8%80%83%E8%AF%95/69365785",
+        "role": "type_first_source",
+        "status": "blocked",
+        "error": "robots_or_host_denial",
+        "checked_at": "2026-12-01T02:12:31Z"
+      },
+      {
+        "url": "https://www.df962388.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:30Z",
+        "http_status": 200,
+        "final_url": "https://www.df962388.com/robots.txt",
+        "status": "ok",
+        "sha256": "e1b4635c2cb0129f9e4c95a4b2ef113177ce6cd1dd95267b4b2fd3769ca472e1",
+        "encoding": "utf-8",
+        "bytes": 241,
+        "elapsed_seconds": 0.266
+      },
+      {
+        "url": "https://news.qq.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:30Z",
+        "http_status": 200,
+        "final_url": "https://news.qq.com/robots.txt",
+        "status": "ok",
+        "sha256": "cb8d599ed6452078c5208e115bf2148aaec820a2f7d4c58ec06e5d2f1b859b5c",
+        "encoding": "utf-8",
+        "bytes": 208,
+        "elapsed_seconds": 0.422
+      },
+      {
+        "url": "https://news.cctv.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:31Z",
+        "status": "failed",
+        "error_type": "HTTPError",
+        "error": "HTTP Error 404: Not Found",
+        "http_status": 404,
+        "elapsed_seconds": 0.203
+      },
+      {
+        "url": "https://www.sina.cn/news/detail/5369459272581623.html",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:30Z",
+        "http_status": 200,
+        "final_url": "https://www.sina.cn/news/detail/5369459272581623.html",
+        "status": "ok",
+        "sha256": "75e4162cbbbad73eae3e30d868ba6b352c7b6ae8b4b6c83a0b1f97e461e3af39",
+        "encoding": "utf-8",
+        "bytes": 63299,
+        "elapsed_seconds": 0.781
+      },
+      {
+        "url": "https://nb.ifeng.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:31Z",
+        "http_status": 200,
+        "final_url": "https://nb.ifeng.com/robots.txt",
+        "status": "ok",
+        "sha256": "7864ef13c8db2627a2eaf29f87a956d7c52297383b90f84d9927a2d750754f10",
+        "encoding": "utf-8",
+        "bytes": 72,
+        "elapsed_seconds": 0.218
+      },
+      {
+        "url": "https://news.cctv.com/2026/09/24/ARTIeidqzSZX9vD1JXosirCB260924.shtml",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:32Z",
+        "http_status": 200,
+        "final_url": "https://news.cctv.com/2026/09/24/ARTIeidqzSZX9vD1JXosirCB260924.shtml",
+        "status": "ok",
+        "sha256": "19cdd2218ca7b37506759974e476b7d14e2435fee2a52fe0f9ca126f940d8b86",
+        "encoding": "utf-8",
+        "bytes": 40453,
+        "elapsed_seconds": 0.187
+      },
+      {
+        "url": "https://ah.huatu.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:32Z",
+        "http_status": 200,
+        "final_url": "https://ah.huatu.com/robots.txt",
+        "status": "ok",
+        "sha256": "d6c5b32f698e2616bd70e0a44d3a19e45b88c3883bafa681416c3270a6ff031e",
+        "encoding": "utf-8",
+        "bytes": 549,
+        "elapsed_seconds": 0.141
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20261126A0GE0N00",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:31Z",
+        "http_status": 200,
+        "final_url": "https://news.qq.com/rain/a/20261126A0GE0N00",
+        "status": "ok",
+        "sha256": "df2829f5a1a48ce8683f3aac93ba25a459007d741d542185f637ba917c935151",
+        "encoding": "utf-8",
+        "bytes": 381794,
+        "elapsed_seconds": 0.953
+      },
+      {
+        "url": "https://nb.ifeng.com/c/8y9IrMa3WoY",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:32Z",
+        "http_status": 200,
+        "final_url": "https://nb.ifeng.com/c/8y9IrMa3WoY",
+        "status": "ok",
+        "sha256": "345d3e75a7d54789ffd4151176b874a5aaa357a4d4c7657d283645c15cb869a7",
+        "encoding": "utf-8",
+        "bytes": 34221,
+        "elapsed_seconds": 0.265
+      },
+      {
+        "url": "https://www.df962388.com/yanchu/446707.html",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:31Z",
+        "http_status": 200,
+        "final_url": "https://www.df962388.com/yanchu/446707.html",
+        "status": "ok",
+        "sha256": "cdf079ce25e1b84f56bf807a57791449f3fe720ccf4beb396575d1f75a6d8776",
+        "encoding": "utf-8",
+        "bytes": 124223,
+        "elapsed_seconds": 1.031
+      },
+      {
+        "url": "https://www.xinruipiao.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:32Z",
+        "status": "failed",
+        "error_type": "HTTPError",
+        "error": "HTTP Error 404: Not Found",
+        "http_status": 404,
+        "elapsed_seconds": 0.375
+      },
+      {
+        "url": "https://www.df962388.com",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:32Z",
+        "http_status": 200,
+        "final_url": "https://www.df962388.com",
+        "status": "ok",
+        "sha256": "bb2d77589d7be322fbcbd358f2c5c573b855d2a45cb162a8bc8c3e4e7ebf0643",
+        "encoding": "utf-8",
+        "bytes": 97663,
+        "elapsed_seconds": 0.515
+      },
+      {
+        "url": "https://ah.huatu.com/zw/zwb",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:33Z",
+        "http_status": 200,
+        "final_url": "https://ah.huatu.com/zw/zwb/",
+        "status": "ok",
+        "sha256": "cc5992840cd7c28fc8f21bfec5c4dc698046d1a24858f5aa30da68343e571e9d",
+        "encoding": "utf-8",
+        "bytes": 36222,
+        "elapsed_seconds": 0.313
+      },
+      {
+        "url": "https://ent.sina.cn/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:33Z",
+        "status": "failed",
+        "error_type": "HTTPError",
+        "error": "HTTP Error 404: error",
+        "http_status": 404,
+        "elapsed_seconds": 0.187
+      },
+      {
+        "url": "https://nb.ifeng.com/c/8y9IrMa3WoU",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:33Z",
+        "http_status": 200,
+        "final_url": "https://nb.ifeng.com/c/8y9IrMa3WoU",
+        "status": "ok",
+        "sha256": "972c90b11b358e4c011a0b9daba80ff960b6eb54df3ba66befabccd8f3b230d8",
+        "encoding": "utf-8",
+        "bytes": 39685,
+        "elapsed_seconds": 0.312
+      },
+      {
+        "url": "https://www.xinruipiao.com/yanchanghui/38519.html",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:33Z",
+        "status": "failed",
+        "error_type": "HTTPError",
+        "error": "HTTP Error 404: Not Found",
+        "http_status": 404,
+        "elapsed_seconds": 0.235
+      },
+      {
+        "url": "https://baby.ifeng.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:33Z",
+        "http_status": 200,
+        "final_url": "https://baby.ifeng.com/robots.txt",
+        "status": "ok",
+        "sha256": "fef6721afd54c41f2a3a665ab9e0c691add9b6e0a6d92b555f0f03f367aefe14",
+        "encoding": "utf-8",
+        "bytes": 75,
+        "elapsed_seconds": 0.25
+      },
+      {
+        "url": "https://zh-hans.resemom.jp/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:33Z",
+        "http_status": 200,
+        "final_url": "https://zh-hans.resemom.jp/robots.txt",
+        "status": "ok",
+        "sha256": "a457ebf21ed79cb93e44a47d1c6ed35c9c216899f9cae329af065fb630fc79c2",
+        "encoding": "utf-8",
+        "bytes": 68,
+        "elapsed_seconds": 0.531
+      },
+      {
+        "url": "https://ent.sina.cn/2026-08-10/detail-inimwcmh6233243.d.html?vt=4",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:34Z",
+        "status": "failed",
+        "error_type": "HTTPError",
+        "error": "HTTP Error 404: error",
+        "http_status": 404,
+        "elapsed_seconds": 0.156
+      },
+      {
+        "url": "https://www.xinruipiao.com/yanchanghui/39384.html",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:34Z",
+        "status": "failed",
+        "error_type": "HTTPError",
+        "error": "HTTP Error 404: Not Found",
+        "http_status": 404,
+        "elapsed_seconds": 0.219
+      },
+      {
+        "url": "https://baby.ifeng.com/c/8yMpKYe9kP4",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:34Z",
+        "http_status": 200,
+        "final_url": "https://baby.ifeng.com/c/8yMpKYe9kP4",
+        "status": "ok",
+        "sha256": "c5de5166bc4847c87ee5cda8b4b3cdba570dc366bc925204a0522d77169879ad",
+        "encoding": "utf-8",
+        "bytes": 248810,
+        "elapsed_seconds": 0.406
+      },
+      {
+        "url": "https://zh-hans.resemom.jp/article/2026/03/09/796.html",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:34Z",
+        "http_status": 200,
+        "final_url": "https://zh-hans.resemom.jp/article/2026/03/09/796.html",
+        "status": "ok",
+        "sha256": "7e41fcdd9120a404d77b4d522244d5cfee6a0b7d1311850ce2e78ceffb24e541",
+        "encoding": "utf-8",
+        "bytes": 25073,
+        "elapsed_seconds": 0.75
+      },
+      {
+        "url": "https://www.sohu.com/a/1042156809_121106994",
+        "role": "type_first_source",
+        "status": "blocked",
+        "error": "robots_or_host_denial",
+        "checked_at": "2026-12-01T02:12:35Z"
+      },
+      {
+        "url": "https://www.peipao.org/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:35Z",
+        "status": "failed",
+        "error_type": "HTTPError",
+        "error": "HTTP Error 404: Not Found",
+        "http_status": 404,
+        "elapsed_seconds": 0.375
+      },
+      {
+        "url": "https://www.aps.edu/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:35Z",
+        "http_status": 200,
+        "final_url": "https://www.aps.edu/robots.txt",
+        "status": "ok",
+        "sha256": "5829c02c6615e05bd80a62dca1f2366033a9e71544f54b1b91b98ad8c4412d1c",
+        "encoding": "utf-8",
+        "bytes": 591,
+        "elapsed_seconds": 0.437
+      },
+      {
+        "url": "https://www.livenation.cn/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:35Z",
+        "http_status": 200,
+        "final_url": "https://www.livenation.cn/robots.txt",
+        "status": "ok",
+        "sha256": "d457d69f2e75614bcce2cc6596ff343da8679ea2c29b8c16449e7c16edb062e2",
+        "encoding": "utf-8",
+        "bytes": 215,
+        "elapsed_seconds": 1.078
+      },
+      {
+        "url": "https://www.aps.edu/schools/school-calendars-and-grading-periods/school-calendars-2026-2027-1/aps-26_27-printable-calendar_simplified-chinese-pdf",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:36Z",
+        "status": "failed",
+        "error_type": "HTTPError",
+        "error": "HTTP Error 403: Forbidden",
+        "http_status": 403,
+        "elapsed_seconds": 0.187
+      },
+      {
+        "url": "https://www.sohu.com/a/1065737089_121119258",
+        "role": "type_first_source",
+        "status": "blocked",
+        "error": "robots_or_host_denial",
+        "checked_at": "2026-12-01T02:12:36Z"
+      },
+      {
+        "url": "https://jw.beijing.gov.cn/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:36Z",
+        "status": "failed",
+        "error_type": "HTTPError",
+        "error": "HTTP Error 404: Not Found",
+        "http_status": 404,
+        "elapsed_seconds": 0.219
+      },
+      {
+        "url": "https://www.peipao.org/kaoji",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:36Z",
+        "http_status": 200,
+        "final_url": "https://www.peipao.org/kaoji",
+        "status": "ok",
+        "sha256": "67542f33bce6cb913f0a7c490696e06a11e1b720a600215bbc90ef9c34126c46",
+        "encoding": "utf-8",
+        "bytes": 344151,
+        "elapsed_seconds": 0.703
+      },
+      {
+        "url": "https://yuantuedu.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:34Z",
+        "http_status": 200,
+        "final_url": "https://yuantuedu.com/",
+        "status": "ok",
+        "sha256": "c9630c3253cc527e9cc2099b59db364697b99fbdf07fcc0699a6ff3e2b1ae358",
+        "encoding": "utf-8",
+        "bytes": 60292,
+        "elapsed_seconds": 2.75
+      },
+      {
+        "url": "https://www.gwy.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:37Z",
+        "http_status": 200,
+        "final_url": "https://www.gwy.com/robots.txt",
+        "status": "ok",
+        "sha256": "995bae7708dc27adb83e095b3b813426490d27f781e179efac41823f469ed5c9",
+        "encoding": "utf-8",
+        "bytes": 1229,
+        "elapsed_seconds": 0.344
+      },
+      {
+        "url": "https://jw.beijing.gov.cn/xxgk/2024zcwj/2024qtwj/202604/t20260417_4588623.html",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:37Z",
+        "http_status": 200,
+        "final_url": "https://jw.beijing.gov.cn/xxgk/2024zcwj/2024qtwj/202604/t20260417_4588623.html",
+        "status": "ok",
+        "sha256": "fd173b23f5e8aadb137ba10c209ed4db372b2ef038a1254a82ad3fd200efc91a",
+        "encoding": "utf-8",
+        "bytes": 45571,
+        "elapsed_seconds": 0.672
+      },
+      {
+        "url": "https://www.163.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:38Z",
+        "http_status": 200,
+        "final_url": "https://www.163.com/robots.txt",
+        "status": "ok",
+        "sha256": "f8a61c9d8c19bd1d32ca782eba7007d560b7487579d816cb0351b1945b13268e",
+        "encoding": "gb2312",
+        "bytes": 225,
+        "elapsed_seconds": 0.125
+      },
+      {
+        "url": "https://www.livenation.cn",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:36Z",
+        "http_status": 200,
+        "final_url": "https://www.livenation.cn",
+        "status": "ok",
+        "sha256": "70396840a9180180b2930f72b77c731adb0596f472b88218fedd493ef0936f9c",
+        "encoding": "utf-8",
+        "bytes": 342192,
+        "elapsed_seconds": 2.078
+      },
+      {
+        "url": "https://www.gwy.com/gjgwy/414392.html",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:38Z",
+        "http_status": 200,
+        "final_url": "https://www.gwy.com/gjgwy/414392.html",
+        "status": "ok",
+        "sha256": "8c71a343e6851c9fb2f9ba1e8b512cbabd0adb1ce57806faca510f96d0d8d218",
+        "encoding": "utf-8",
+        "bytes": 135153,
+        "elapsed_seconds": 0.375
+      },
+      {
+        "url": "https://yuantuedu.com/list_12/11789.html",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:37Z",
+        "http_status": 200,
+        "final_url": "https://yuantuedu.com/list_12/11789.html",
+        "status": "ok",
+        "sha256": "a1356cc9abbf828ee5b8158c6ca496534fcab0c230006a5478dae777b0e2c20f",
+        "encoding": "utf-8",
+        "bytes": 46107,
+        "elapsed_seconds": 1.422
+      },
+      {
+        "url": "https://www.sohu.com/a/1095477068_121124345",
+        "role": "type_first_source",
+        "status": "blocked",
+        "error": "robots_or_host_denial",
+        "checked_at": "2026-12-01T02:12:38Z"
+      },
+      {
+        "url": "https://www.sohu.com/a/1097232873_121124345",
+        "role": "type_first_source",
+        "status": "blocked",
+        "error": "robots_or_host_denial",
+        "checked_at": "2026-12-01T02:12:38Z"
+      },
+      {
+        "url": "https://www.sohu.com/a/1099965255_120872648",
+        "role": "type_first_source",
+        "status": "blocked",
+        "error": "robots_or_host_denial",
+        "checked_at": "2026-12-01T02:12:38Z"
+      },
+      {
+        "url": "https://jsnews.jschina.com.cn/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:38Z",
+        "status": "failed",
+        "error_type": "HTTPError",
+        "error": "HTTP Error 404: Not Found",
+        "http_status": 404,
+        "elapsed_seconds": 0.172
+      },
+      {
+        "url": "https://www.cnitpm.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:38Z",
+        "status": "failed",
+        "error_type": "HTTPError",
+        "error": "HTTP Error 406: Not Acceptable",
+        "http_status": 406,
+        "elapsed_seconds": 0.485
+      },
+      {
+        "url": "https://www.cnitpm.com/pm2/192823yd3wpigwds.html",
+        "role": "type_first_source",
+        "status": "blocked",
+        "error": "robots_or_host_denial",
+        "checked_at": "2026-12-01T02:12:39Z"
+      },
+      {
+        "url": "https://cq.jinbiaochi.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:39Z",
+        "http_status": 200,
+        "final_url": "https://cq.jinbiaochi.com/robots.txt",
+        "status": "ok",
+        "sha256": "194570c3bcedbe22d2ade2147b6ca1a8c678785f6877a237214be3cc7909c493",
+        "encoding": "utf-8",
+        "bytes": 740,
+        "elapsed_seconds": 0.109
+      },
+      {
+        "url": "https://www.xscxx.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:38Z",
+        "http_status": 200,
+        "final_url": "https://www.xscxx.com/robots.txt",
+        "status": "ok",
+        "sha256": "d7a3c76de511b720b9442395a4d8c8ee610c16ecc0f2397f6547d9e490eaa1ef",
+        "encoding": "utf-8",
+        "bytes": 64,
+        "elapsed_seconds": 0.641
+      },
+      {
+        "url": "https://www.163.com/dy/article/L07ABBLN0514D3UH.html",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:39Z",
+        "http_status": 200,
+        "final_url": "https://www.163.com/dy/article/L07ABBLN0514D3UH.html",
+        "status": "ok",
+        "sha256": "454fab60f033f0604092513a7ea5e5968fcd237af2e0d2b1223ff7eacad861a0",
+        "encoding": "utf-8",
+        "bytes": 188699,
+        "elapsed_seconds": 0.297
+      },
+      {
+        "url": "https://jsnews.jschina.com.cn/jsyw/202611/t20261129_s6b0c20f7e4b05291cf162d92.shtml",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:39Z",
+        "http_status": 200,
+        "final_url": "https://jsnews.jschina.com.cn/jsyw/202611/t20261129_s6b0c20f7e4b05291cf162d92.shtml",
+        "status": "ok",
+        "sha256": "264ca31e15ae64e463bcf85193b417a0e3c1d09b5c42f04ef632c9310c1237e5",
+        "encoding": "utf-8",
+        "bytes": 32468,
+        "elapsed_seconds": 0.157
+      },
+      {
+        "url": "https://m.expoci.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:39Z",
+        "http_status": 200,
+        "final_url": "https://m.expoci.com/robots.txt",
+        "status": "ok",
+        "sha256": "ad8160befc59c6a73693976d23b8e2aadbbc90eb2bbdf02470bc2fdaf18a8a6f",
+        "encoding": "utf-8",
+        "bytes": 67,
+        "elapsed_seconds": 0.531
+      },
+      {
+        "url": "https://cq.jinbiaochi.com/newstag/121798.html",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:40Z",
+        "http_status": 200,
+        "final_url": "https://cq.jinbiaochi.com/newstag/121798.html",
+        "status": "ok",
+        "sha256": "1f1150b264e5885a8feb90cb9db4d0701467051ffc7077f136ed6081455cbefb",
+        "encoding": "utf-8",
+        "bytes": 282588,
+        "elapsed_seconds": 0.406
+      },
+      {
+        "url": "https://www.xscxx.com/rdgz/zxzx/2026081914044.html",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:39Z",
+        "http_status": 200,
+        "final_url": "https://www.xscxx.com/rdgz/zxzx/2026081914044.html",
+        "status": "ok",
+        "sha256": "abd40babbd434e6a9f0320a2e96fde742592f3891c329c25894d185a8a67d32b",
+        "encoding": "utf-8",
+        "bytes": 41182,
+        "elapsed_seconds": 1.203
+      },
+      {
+        "url": "https://www.163.com/dy/article/L97DLOR9053469M5.html",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:40Z",
+        "http_status": 200,
+        "final_url": "https://www.163.com/dy/article/L97DLOR9053469M5.html",
+        "status": "ok",
+        "sha256": "7c0eabbb80ba892c4acd022500d866b24f6b0ff50bc7b68e34d8b07dc7da4db2",
+        "encoding": "utf-8",
+        "bytes": 189461,
+        "elapsed_seconds": 0.5
+      },
+      {
+        "url": "https://www.sina.cn/news/detail/5359658387899306.html",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:40Z",
+        "http_status": 200,
+        "final_url": "https://www.sina.cn/news/detail/5359658387899306.html",
+        "status": "ok",
+        "sha256": "e9f8418bea05446d616c80019ac63c645d39c7024906ec199f1e78c3e4ee970b",
+        "encoding": "utf-8",
+        "bytes": 28601,
+        "elapsed_seconds": 0.281
+      },
+      {
+        "url": "https://m.maigoo.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:41Z",
+        "http_status": 200,
+        "final_url": "https://m.maigoo.com/robots.txt",
+        "status": "ok",
+        "sha256": "1d63f0119d431800e85a88fbb29540b9ad8f9ed23aba2ae4743ed29424b4ec39",
+        "encoding": "utf-8",
+        "bytes": 47,
+        "elapsed_seconds": 0.234
+      },
+      {
+        "url": "https://www.qzts.gov.cn/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:40Z",
+        "status": "failed",
+        "error_type": "HTTPError",
+        "error": "HTTP Error 404: Not Found",
+        "http_status": 404,
+        "elapsed_seconds": 0.484
+      },
+      {
+        "url": "https://m.expoci.com/zhanhui",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:40Z",
+        "http_status": 200,
+        "final_url": "https://m.expoci.com/zhanhui/",
+        "status": "ok",
+        "sha256": "be20ccad275dcadd195b016029cbe50fb3cf944362154362f5519e2461681df4",
+        "encoding": "utf-8",
+        "bytes": 34654,
+        "elapsed_seconds": 0.922
+      },
+      {
+        "url": "https://www.qzts.gov.cn/zwgk/zfxxgkzl/bmzfxxgk/jywtlyj/zfxxgkml/202609/t20260924_3331079.htm",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:41Z",
+        "http_status": 200,
+        "final_url": "https://www.qzts.gov.cn/zwgk/zfxxgkzl/bmzfxxgk/jywtlyj/zfxxgkml/202609/t20260924_3331079.htm",
+        "status": "ok",
+        "sha256": "a089099983f5aa5eedd2c91909414983dc560d149fc067ce0ed184952bc59c66",
+        "encoding": "utf-8",
+        "bytes": 127992,
+        "elapsed_seconds": 0.468
+      },
+      {
+        "url": "https://www.hiexpo.cn/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:41Z",
+        "http_status": 200,
+        "final_url": "https://www.hiexpo.cn/robots.txt",
+        "status": "ok",
+        "sha256": "90b7c7967fe5736c42ca9ecf108718c5ea2fb05e81425935c748a16c69ae1549",
+        "encoding": "utf-8",
+        "bytes": 114,
+        "elapsed_seconds": 0.734
+      },
+      {
+        "url": "https://m.maigoo.com/news/755808.html",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:42Z",
+        "http_status": 200,
+        "final_url": "https://m.maigoo.com/news/755808.html",
+        "status": "ok",
+        "sha256": "e9e8ca20aa550eb6b8c2efda654bea4c1f16c2956381495fe50955e55ab5de6b",
+        "encoding": "utf-8",
+        "bytes": 50892,
+        "elapsed_seconds": 0.422
+      },
+      {
+        "url": "https://m.bendibao.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:42Z",
+        "http_status": 200,
+        "final_url": "https://m.bendibao.com/robots.txt",
+        "status": "ok",
+        "sha256": "be1b4fb3bdf05ef9edb93ce1e47af0de19bdbed782d8eb48ff9c148e2bbf04c4",
+        "encoding": "utf-8",
+        "bytes": 222,
+        "elapsed_seconds": 0.172
+      },
+      {
+        "url": "https://www.sina.cn/news/detail/5352385128172860.html",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:42Z",
+        "http_status": 200,
+        "final_url": "https://www.sina.cn/news/detail/5352385128172860.html",
+        "status": "ok",
+        "sha256": "02dda9994994ad730b8bb539df44d308b2dac6c1cb0125c634c57a61c52379d3",
+        "encoding": "utf-8",
+        "bytes": 30877,
+        "elapsed_seconds": 0.281
+      },
+      {
+        "url": "https://m.bendibao.com/show1009683.html",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:43Z",
+        "http_status": 200,
+        "final_url": "https://m.bendibao.com/show1009683.html",
+        "status": "ok",
+        "sha256": "fdbc7f1bb6ae5525665642b1255b780940fd7576caa91a685d6ccff9c045e68d",
+        "encoding": "UTF-8",
+        "bytes": 51881,
+        "elapsed_seconds": 0.25
+      },
+      {
+        "url": "https://www.hiexpo.cn/expo-schedule-of-ciefc",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:42Z",
+        "http_status": 200,
+        "final_url": "https://www.hiexpo.cn/expo-schedule-of-ciefc/",
+        "status": "ok",
+        "sha256": "cc231deaefd012f2e4b1613e347f7df8b851c57761771b2bd095893f604703cf",
+        "encoding": "utf-8",
+        "bytes": 66159,
+        "elapsed_seconds": 1.422
+      },
+      {
+        "url": "https://jufair.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:44Z",
+        "http_status": 200,
+        "final_url": "https://www.jufair.com/robots.txt",
+        "status": "ok",
+        "sha256": "ac347ef120b7db43f9abb72347556f7630608c06f350825497df3399d3f1d255",
+        "encoding": "utf-8",
+        "bytes": 304,
+        "elapsed_seconds": 0.406
+      },
+      {
+        "url": "https://jufair.com/exhibition-0-0-50-64-2027-6-1",
+        "role": "type_first_source",
+        "checked_at": "2026-12-01T02:12:45Z",
+        "status": "failed",
+        "error_type": "HTTPError",
+        "error": "HTTP Error 410: Gone",
+        "http_status": 410,
+        "elapsed_seconds": 0.437
+      },
+      {
+        "url": "https://www.168fair.com/robots.txt",
+        "role": "robots",
+        "checked_at": "2026-12-01T02:12:45Z",
+        "status": "failed",
+        "error_type": "HTTPError",
+        "error": "HTTP Error 406: Not Acceptable",
+        "http_status": 406,
+        "elapsed_seconds": 0.828
+      },
+      {
+        "url": "https://www.168fair.com",
+        "role": "type_first_source",
+        "status": "blocked",
+        "error": "robots_or_host_denial",
+        "checked_at": "2026-12-01T02:12:46Z"
+      }
+    ],
+    "elapsed_seconds": 24.484,
+    "raw_archives_public": false,
+    "production_mutations": false,
+    "queries": [
+      {
+        "provider": "tavily_keyless",
+        "query": "全国 巡回演唱会 2026年12月 2027年 巡演 排期 主办方",
+        "checked_at": "2026-12-01T02:12:21.835029+00:00",
+        "paid_api_calls": 0,
+        "scheduled_service": false,
+        "quality_accepted": false,
+        "status": "ok",
+        "http_status": 200,
+        "elapsed_seconds": 2.312,
+        "topic": "concert",
+        "lane": "automatic_type_first"
+      },
+      {
+        "provider": "tavily_keyless",
+        "query": "全国 演唱会 2027 官宣 城市 场次",
+        "checked_at": "2026-12-01T02:12:21.836106+00:00",
+        "paid_api_calls": 0,
+        "scheduled_service": false,
+        "quality_accepted": false,
+        "status": "ok",
+        "http_status": 200,
+        "elapsed_seconds": 1.907,
+        "topic": "concert",
+        "lane": "automatic_type_first"
+      },
+      {
+        "provider": "tavily_keyless",
+        "query": "演唱会 2026年12月 巡演 2027 大麦",
+        "checked_at": "2026-12-01T02:12:21.837172+00:00",
+        "paid_api_calls": 0,
+        "scheduled_service": false,
+        "quality_accepted": false,
+        "status": "ok",
+        "http_status": 200,
+        "elapsed_seconds": 1.938,
+        "topic": "concert",
+        "lane": "automatic_type_first"
+      },
+      {
+        "provider": "tavily_keyless",
+        "query": "2027 全国 考试 时间 2026年12月 公务员 研究生",
+        "checked_at": "2026-12-01T02:12:23.755259+00:00",
+        "paid_api_calls": 0,
+        "scheduled_service": false,
+        "quality_accepted": false,
+        "status": "ok",
+        "http_status": 200,
+        "elapsed_seconds": 2.312,
+        "topic": "exam",
+        "lane": "automatic_type_first"
+      },
+      {
+        "provider": "tavily_keyless",
+        "query": "2027年 各省 公务员 笔试 时间 招录 公告",
+        "checked_at": "2026-12-01T02:12:23.778535+00:00",
+        "paid_api_calls": 0,
+        "scheduled_service": false,
+        "quality_accepted": false,
+        "status": "ok",
+        "http_status": 200,
+        "elapsed_seconds": 1.844,
+        "topic": "exam",
+        "lane": "automatic_type_first"
+      },
+      {
+        "provider": "tavily_keyless",
+        "query": "2027年 人事 考试 年度安排 官方",
+        "checked_at": "2026-12-01T02:12:24.137154+00:00",
+        "paid_api_calls": 0,
+        "scheduled_service": false,
+        "quality_accepted": false,
+        "status": "ok",
+        "http_status": 200,
+        "elapsed_seconds": 2.203,
+        "topic": "exam",
+        "lane": "automatic_type_first"
+      },
+      {
+        "provider": "tavily_keyless",
+        "query": "2026 2027 学年 校历 寒假 全国 教育局",
+        "checked_at": "2026-12-01T02:12:25.618521+00:00",
+        "paid_api_calls": 0,
+        "scheduled_service": false,
+        "quality_accepted": false,
+        "status": "ok",
+        "http_status": 200,
+        "elapsed_seconds": 1.875,
+        "topic": "holiday",
+        "lane": "automatic_type_first"
+      },
+      {
+        "provider": "tavily_keyless",
+        "query": "2027 寒假 2026 2027 校历 教育局 发布",
+        "checked_at": "2026-12-01T02:12:26.056338+00:00",
+        "paid_api_calls": 0,
+        "scheduled_service": false,
+        "quality_accepted": false,
+        "status": "ok",
+        "http_status": 200,
+        "elapsed_seconds": 1.766,
+        "topic": "holiday",
+        "lane": "automatic_type_first"
+      },
+      {
+        "provider": "tavily_keyless",
+        "query": "2027 春假 秋假 校历 通知 教育局",
+        "checked_at": "2026-12-01T02:12:26.335531+00:00",
+        "paid_api_calls": 0,
+        "scheduled_service": false,
+        "quality_accepted": false,
+        "status": "ok",
+        "http_status": 200,
+        "elapsed_seconds": 2.032,
+        "topic": "holiday",
+        "lane": "automatic_type_first"
+      },
+      {
+        "provider": "tavily_keyless",
+        "query": "2027 全国 展会 排期 年度 会展中心",
+        "checked_at": "2026-12-01T02:12:27.505533+00:00",
+        "paid_api_calls": 0,
+        "scheduled_service": false,
+        "quality_accepted": false,
+        "status": "ok",
+        "http_status": 200,
+        "elapsed_seconds": 1.937,
+        "topic": "exhibition",
+        "lane": "automatic_type_first"
+      },
+      {
+        "provider": "tavily_keyless",
+        "query": "2027 展览 排期 主办方 振威",
+        "checked_at": "2026-12-01T02:12:27.833594+00:00",
+        "paid_api_calls": 0,
+        "scheduled_service": false,
+        "quality_accepted": false,
+        "status": "failed",
+        "http_status": 429,
+        "error_type": "HTTPError",
+        "error": "rate_limited_no_retry",
+        "elapsed_seconds": 0.828,
+        "topic": "exhibition",
+        "lane": "automatic_type_first"
+      },
+      {
+        "provider": "tavily_keyless",
+        "query": "2027 会议会展 年度计划 官方",
+        "checked_at": "2026-12-01T02:12:28.369811+00:00",
+        "paid_api_calls": 0,
+        "scheduled_service": false,
+        "quality_accepted": false,
+        "status": "failed",
+        "http_status": 429,
+        "error_type": "HTTPError",
+        "error": "rate_limited_no_retry",
+        "elapsed_seconds": 0.828,
+        "topic": "exhibition",
+        "lane": "automatic_type_first"
+      },
+      {
+        "topic": "festival",
+        "query": "2027 元宵 灯会 庙会 春节 举办 时间 官方",
+        "lane": "automatic_type_first",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "topic": "festival",
+        "query": "2026 跨年 烟花 嘉年华 文旅 时间 官方",
+        "lane": "automatic_type_first",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "topic": "festival",
+        "query": "2027 春节 文旅 节庆 旅游节 时间",
+        "lane": "automatic_type_first",
+        "status": "not_attempted_budget_stop"
+      }
+    ]
+  },
+  "directory_search": {
+    "mode": "directory",
+    "observed_at": "2026-12-01T02:12:37.341458+00:00",
+    "tasks": 145,
+    "search_calls": 3,
+    "paid_calls": 0,
+    "rate_limit_stop": true,
+    "input_rule": "city_and_source_role_only_not_event_inputs",
+    "sources": [],
+    "requests": [],
+    "elapsed_seconds": 1.0,
+    "raw_archives_public": false,
+    "production_mutations": false,
+    "queries": [
+      {
+        "provider": "tavily_keyless",
+        "query": "成都 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "checked_at": "2026-12-01T02:12:36.347857+00:00",
+        "paid_api_calls": 0,
+        "scheduled_service": false,
+        "quality_accepted": false,
+        "status": "failed",
+        "http_status": 429,
+        "error_type": "HTTPError",
+        "error": "rate_limited_no_retry",
+        "elapsed_seconds": 0.891,
+        "city": "成都市",
+        "role": "stadium",
+        "lane": "source_directory_only"
+      },
+      {
+        "provider": "tavily_keyless",
+        "query": "成都 会展中心 展会排期 展览计划 官方",
+        "checked_at": "2026-12-01T02:12:36.349233+00:00",
+        "paid_api_calls": 0,
+        "scheduled_service": false,
+        "quality_accepted": false,
+        "status": "failed",
+        "http_status": 429,
+        "error_type": "HTTPError",
+        "error": "rate_limited_no_retry",
+        "elapsed_seconds": 0.907,
+        "city": "成都市",
+        "role": "convention",
+        "lane": "source_directory_only"
+      },
+      {
+        "provider": "tavily_keyless",
+        "query": "成都 教育考试院 人事考试中心 考试安排 通知公告",
+        "checked_at": "2026-12-01T02:12:36.350242+00:00",
+        "paid_api_calls": 0,
+        "scheduled_service": false,
+        "quality_accepted": false,
+        "status": "failed",
+        "http_status": 429,
+        "error_type": "HTTPError",
+        "error": "rate_limited_no_retry",
+        "elapsed_seconds": 1.0,
+        "city": "成都市",
+        "role": "exam_education",
+        "lane": "source_directory_only"
+      },
+      {
+        "city": "成都市",
+        "role": "tourism",
+        "query": "成都 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "成都市",
+        "role": "university",
+        "query": "成都 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "南京市",
+        "role": "stadium",
+        "query": "南京 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "南京市",
+        "role": "convention",
+        "query": "南京 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "南京市",
+        "role": "exam_education",
+        "query": "南京 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "南京市",
+        "role": "tourism",
+        "query": "南京 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "南京市",
+        "role": "university",
+        "query": "南京 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "重庆市",
+        "role": "stadium",
+        "query": "重庆 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "重庆市",
+        "role": "convention",
+        "query": "重庆 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "重庆市",
+        "role": "exam_education",
+        "query": "重庆 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "重庆市",
+        "role": "tourism",
+        "query": "重庆 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "重庆市",
+        "role": "university",
+        "query": "重庆 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "杭州市",
+        "role": "stadium",
+        "query": "杭州 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "杭州市",
+        "role": "convention",
+        "query": "杭州 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "杭州市",
+        "role": "exam_education",
+        "query": "杭州 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "杭州市",
+        "role": "tourism",
+        "query": "杭州 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "杭州市",
+        "role": "university",
+        "query": "杭州 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "武汉市",
+        "role": "stadium",
+        "query": "武汉 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "武汉市",
+        "role": "convention",
+        "query": "武汉 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "武汉市",
+        "role": "exam_education",
+        "query": "武汉 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "武汉市",
+        "role": "tourism",
+        "query": "武汉 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "武汉市",
+        "role": "university",
+        "query": "武汉 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "西安市",
+        "role": "stadium",
+        "query": "西安 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "西安市",
+        "role": "convention",
+        "query": "西安 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "西安市",
+        "role": "exam_education",
+        "query": "西安 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "西安市",
+        "role": "tourism",
+        "query": "西安 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "西安市",
+        "role": "university",
+        "query": "西安 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "深圳市",
+        "role": "stadium",
+        "query": "深圳 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "深圳市",
+        "role": "convention",
+        "query": "深圳 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "深圳市",
+        "role": "exam_education",
+        "query": "深圳 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "深圳市",
+        "role": "tourism",
+        "query": "深圳 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "深圳市",
+        "role": "university",
+        "query": "深圳 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "南昌市",
+        "role": "stadium",
+        "query": "南昌 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "南昌市",
+        "role": "convention",
+        "query": "南昌 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "南昌市",
+        "role": "exam_education",
+        "query": "南昌 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "南昌市",
+        "role": "tourism",
+        "query": "南昌 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "南昌市",
+        "role": "university",
+        "query": "南昌 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "广州市",
+        "role": "stadium",
+        "query": "广州 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "广州市",
+        "role": "convention",
+        "query": "广州 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "广州市",
+        "role": "exam_education",
+        "query": "广州 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "广州市",
+        "role": "tourism",
+        "query": "广州 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "广州市",
+        "role": "university",
+        "query": "广州 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "长沙市",
+        "role": "stadium",
+        "query": "长沙 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "长沙市",
+        "role": "convention",
+        "query": "长沙 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "长沙市",
+        "role": "exam_education",
+        "query": "长沙 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "长沙市",
+        "role": "tourism",
+        "query": "长沙 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "长沙市",
+        "role": "university",
+        "query": "长沙 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "贵阳市",
+        "role": "stadium",
+        "query": "贵阳 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "贵阳市",
+        "role": "convention",
+        "query": "贵阳 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "贵阳市",
+        "role": "exam_education",
+        "query": "贵阳 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "贵阳市",
+        "role": "tourism",
+        "query": "贵阳 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "贵阳市",
+        "role": "university",
+        "query": "贵阳 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "沈阳市",
+        "role": "stadium",
+        "query": "沈阳 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "沈阳市",
+        "role": "convention",
+        "query": "沈阳 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "沈阳市",
+        "role": "exam_education",
+        "query": "沈阳 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "沈阳市",
+        "role": "tourism",
+        "query": "沈阳 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "沈阳市",
+        "role": "university",
+        "query": "沈阳 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "哈尔滨市",
+        "role": "stadium",
+        "query": "哈尔滨 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "哈尔滨市",
+        "role": "convention",
+        "query": "哈尔滨 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "哈尔滨市",
+        "role": "exam_education",
+        "query": "哈尔滨 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "哈尔滨市",
+        "role": "tourism",
+        "query": "哈尔滨 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "哈尔滨市",
+        "role": "university",
+        "query": "哈尔滨 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "洛阳市",
+        "role": "stadium",
+        "query": "洛阳 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "洛阳市",
+        "role": "convention",
+        "query": "洛阳 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "洛阳市",
+        "role": "exam_education",
+        "query": "洛阳 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "洛阳市",
+        "role": "tourism",
+        "query": "洛阳 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "洛阳市",
+        "role": "university",
+        "query": "洛阳 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "珠海市",
+        "role": "stadium",
+        "query": "珠海 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "珠海市",
+        "role": "convention",
+        "query": "珠海 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "珠海市",
+        "role": "exam_education",
+        "query": "珠海 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "珠海市",
+        "role": "tourism",
+        "query": "珠海 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "珠海市",
+        "role": "university",
+        "query": "珠海 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "昆明市",
+        "role": "stadium",
+        "query": "昆明 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "昆明市",
+        "role": "convention",
+        "query": "昆明 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "昆明市",
+        "role": "exam_education",
+        "query": "昆明 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "昆明市",
+        "role": "tourism",
+        "query": "昆明 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "昆明市",
+        "role": "university",
+        "query": "昆明 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "郑州市",
+        "role": "stadium",
+        "query": "郑州 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "郑州市",
+        "role": "convention",
+        "query": "郑州 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "郑州市",
+        "role": "exam_education",
+        "query": "郑州 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "郑州市",
+        "role": "tourism",
+        "query": "郑州 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "郑州市",
+        "role": "university",
+        "query": "郑州 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "南宁市",
+        "role": "stadium",
+        "query": "南宁 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "南宁市",
+        "role": "convention",
+        "query": "南宁 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "南宁市",
+        "role": "exam_education",
+        "query": "南宁 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "南宁市",
+        "role": "tourism",
+        "query": "南宁 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "南宁市",
+        "role": "university",
+        "query": "南宁 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "徐州市",
+        "role": "stadium",
+        "query": "徐州 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "徐州市",
+        "role": "convention",
+        "query": "徐州 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "徐州市",
+        "role": "exam_education",
+        "query": "徐州 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "徐州市",
+        "role": "tourism",
+        "query": "徐州 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "徐州市",
+        "role": "university",
+        "query": "徐州 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "合肥市",
+        "role": "stadium",
+        "query": "合肥 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "合肥市",
+        "role": "convention",
+        "query": "合肥 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "合肥市",
+        "role": "exam_education",
+        "query": "合肥 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "合肥市",
+        "role": "tourism",
+        "query": "合肥 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "合肥市",
+        "role": "university",
+        "query": "合肥 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "苏州市",
+        "role": "stadium",
+        "query": "苏州 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "苏州市",
+        "role": "convention",
+        "query": "苏州 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "苏州市",
+        "role": "exam_education",
+        "query": "苏州 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "苏州市",
+        "role": "tourism",
+        "query": "苏州 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "苏州市",
+        "role": "university",
+        "query": "苏州 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "福州市",
+        "role": "stadium",
+        "query": "福州 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "福州市",
+        "role": "convention",
+        "query": "福州 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "福州市",
+        "role": "exam_education",
+        "query": "福州 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "福州市",
+        "role": "tourism",
+        "query": "福州 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "福州市",
+        "role": "university",
+        "query": "福州 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "德阳市",
+        "role": "stadium",
+        "query": "德阳 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "德阳市",
+        "role": "convention",
+        "query": "德阳 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "德阳市",
+        "role": "exam_education",
+        "query": "德阳 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "德阳市",
+        "role": "tourism",
+        "query": "德阳 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "德阳市",
+        "role": "university",
+        "query": "德阳 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "遂宁市",
+        "role": "stadium",
+        "query": "遂宁 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "遂宁市",
+        "role": "convention",
+        "query": "遂宁 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "遂宁市",
+        "role": "exam_education",
+        "query": "遂宁 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "遂宁市",
+        "role": "tourism",
+        "query": "遂宁 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "遂宁市",
+        "role": "university",
+        "query": "遂宁 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "济南市",
+        "role": "stadium",
+        "query": "济南 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "济南市",
+        "role": "convention",
+        "query": "济南 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "济南市",
+        "role": "exam_education",
+        "query": "济南 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "济南市",
+        "role": "tourism",
+        "query": "济南 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "济南市",
+        "role": "university",
+        "query": "济南 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "厦门市",
+        "role": "stadium",
+        "query": "厦门 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "厦门市",
+        "role": "convention",
+        "query": "厦门 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "厦门市",
+        "role": "exam_education",
+        "query": "厦门 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "厦门市",
+        "role": "tourism",
+        "query": "厦门 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "厦门市",
+        "role": "university",
+        "query": "厦门 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "金华市",
+        "role": "stadium",
+        "query": "金华 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "金华市",
+        "role": "convention",
+        "query": "金华 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "金华市",
+        "role": "exam_education",
+        "query": "金华 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "金华市",
+        "role": "tourism",
+        "query": "金华 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "金华市",
+        "role": "university",
+        "query": "金华 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "天津市",
+        "role": "stadium",
+        "query": "天津 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "天津市",
+        "role": "convention",
+        "query": "天津 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "天津市",
+        "role": "exam_education",
+        "query": "天津 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "天津市",
+        "role": "tourism",
+        "query": "天津 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "天津市",
+        "role": "university",
+        "query": "天津 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "兰州市",
+        "role": "stadium",
+        "query": "兰州 主要体育场馆 演唱会 活动 赛事 排期 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "兰州市",
+        "role": "convention",
+        "query": "兰州 会展中心 展会排期 展览计划 官方",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "兰州市",
+        "role": "exam_education",
+        "query": "兰州 教育考试院 人事考试中心 考试安排 通知公告",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "兰州市",
+        "role": "tourism",
+        "query": "兰州 文化旅游局 营业性演出 审批 节庆 活动 公示",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      },
+      {
+        "city": "兰州市",
+        "role": "university",
+        "query": "兰州 大学 学术会议 会议预告 学术活动",
+        "lane": "source_directory_only",
+        "status": "not_attempted_budget_stop"
+      }
+    ]
+  }
+}

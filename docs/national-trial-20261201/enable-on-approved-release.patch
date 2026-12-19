@@ -1,0 +1,10 @@
+diff --git a/config/national-updates.json b/config/national-updates.json
+--- a/config/national-updates.json
++++ b/config/national-updates.json
+@@ -1,5 +1,5 @@
+ {
+-  "enabled": false,
++  "enabled": true,
+   "workers": 3,
+   "host_interval_seconds": 1,
+   "timeout_seconds": 10,
