@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": "business-1",
-    "generated_at": "2026-12-19T13:49:51+00:00",
+    "generated_at": "2026-12-20T03:33:23+00:00",
     "default_days": 90,
     "horizon_days": 365,
     "last_observed_at": "2026-11-27T03:16:20.004653+00:00",
@@ -16,72 +16,6 @@
     ]
   },
   "data": [
-    {
-      "event_id": "p4_laolang_tianjin",
-      "review_status": "pending",
-      "first_seen_at": "2026-11-27T02:04:26Z",
-      "event_name": "老狼纯真年代天津站及加场",
-      "event_type": "concert",
-      "city_name": "天津市",
-      "scope_level": "city",
-      "venue_name": "天津大剧院歌剧厅",
-      "start_at": "2026-12-18",
-      "end_at": "2026-12-19",
-      "last_observed_at": "2026-11-27T03:15:49Z",
-      "source_url": "https://www.sina.cn/news/detail/5363780549610334.html",
-      "short_evidence": [
-        "天津广播",
-        "在12月18日基础上，12月19日加开一场",
-        "天津大剧院·歌剧厅"
-      ],
-      "observation_type": "extra_show",
-      "signal_kind": "status_change",
-      "sessions": [
-        "2026-12-18",
-        "2026-12-19"
-      ],
-      "date_review_required": false,
-      "operating_relevance_candidate": {
-        "review_priority": "priority_review",
-        "audience_scale": null,
-        "lodging_increment_grade": "unknown",
-        "revenue_impact": null
-      },
-      "source_presence": "retained_until_explicit_change"
-    },
-    {
-      "event_id": "off_1cf212722b4c",
-      "review_status": "pending",
-      "first_seen_at": "2026-11-26T07:13:19Z",
-      "event_name": "第四届数字赋能外语教师发展研讨会",
-      "event_type": "conference",
-      "city_name": "西安市",
-      "scope_level": "organizer",
-      "start_at": "2026-12-19",
-      "end_at": "2026-12-19",
-      "sessions": [
-        {
-          "start_at": "2026-12-19",
-          "end_at": "2026-12-19"
-        }
-      ],
-      "last_observed_at": "2026-11-27T03:01:52Z",
-      "source_url": "https://sfs.xjtu.edu.cn/info/1243/9348.htm",
-      "short_evidence": [
-        "会议时间：2026年12月19日",
-        "会议地点：西安交通大学兴庆校区"
-      ],
-      "observation_type": "observed",
-      "venue_name": "西安交通大学兴庆校区",
-      "date_review_required": false,
-      "operating_relevance_candidate": {
-        "review_priority": "priority_review",
-        "audience_scale": null,
-        "lodging_increment_grade": "unknown",
-        "revenue_impact": null
-      },
-      "source_presence": "retained_until_explicit_change"
-    },
     {
       "event_id": "off_4e9ff1b2d939",
       "review_status": "pending",
@@ -133,34 +67,6 @@
       "short_evidence": [
         "2027年全国硕士研究生招生初试时间为今年12月19日至20日",
         "我市设置20个高校报考点"
-      ],
-      "observation_type": "observed",
-      "date_review_required": false,
-      "operating_relevance_candidate": {
-        "review_priority": "priority_review",
-        "audience_scale": null,
-        "lodging_increment_grade": "unknown",
-        "revenue_impact": null
-      },
-      "source_presence": "retained_until_explicit_change"
-    },
-    {
-      "event_id": "p4_huyanbin_jinan",
-      "review_status": "pending",
-      "first_seen_at": "2026-11-27T02:04:26Z",
-      "event_name": "胡彦斌济南演唱会",
-      "event_type": "concert",
-      "city_name": "济南市",
-      "scope_level": "city",
-      "venue_name": "济南奥体中心体育馆",
-      "start_at": "2026-12-19",
-      "end_at": "2026-12-19",
-      "last_observed_at": "2026-11-27T03:01:46Z",
-      "source_url": "https://www.thepaper.cn/newsDetail_forward_34402452",
-      "short_evidence": [
-        "2026-11-04",
-        "12月19日，济南奥体中心体育馆",
-        "来源：济南市文化和旅游局"
       ],
       "observation_type": "observed",
       "date_review_required": false,
