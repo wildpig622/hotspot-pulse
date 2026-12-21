@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": "business-1",
-    "generated_at": "2026-12-20T14:03:16+00:00",
+    "generated_at": "2026-12-21T03:52:29+00:00",
     "default_days": 90,
     "horizon_days": 365,
     "last_observed_at": "2026-11-27T03:16:20.004653+00:00",
@@ -16,38 +16,6 @@
     ]
   },
   "data": [
-    {
-      "event_id": "off_c920f35ea2ff",
-      "review_status": "pending",
-      "first_seen_at": "2026-11-26T07:11:04Z",
-      "event_name": "2027年全国硕士研究生招生考试天津考区",
-      "event_type": "exam",
-      "city_name": "天津市",
-      "scope_level": "city",
-      "start_at": "2026-12-19",
-      "end_at": "2026-12-20",
-      "sessions": [
-        {
-          "start_at": "2026-12-19",
-          "end_at": "2026-12-20"
-        }
-      ],
-      "last_observed_at": "2026-11-27T03:01:54Z",
-      "source_url": "https://www.tj.gov.cn/zmhd/hygqx/202610/t20261009_7390056.html",
-      "short_evidence": [
-        "2027年全国硕士研究生招生初试时间为今年12月19日至20日",
-        "我市设置20个高校报考点"
-      ],
-      "observation_type": "observed",
-      "date_review_required": false,
-      "operating_relevance_candidate": {
-        "review_priority": "priority_review",
-        "audience_scale": null,
-        "lodging_increment_grade": "unknown",
-        "revenue_impact": null
-      },
-      "source_presence": "retained_until_explicit_change"
-    },
     {
       "event_id": "p4_naying_xian",
       "review_status": "pending",
