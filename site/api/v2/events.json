@@ -2,14 +2,14 @@
   "meta": {
     "api_version": "v2",
     "schema_version": "2.0",
-    "generated_at": "2026-12-22T15:32:29Z",
+    "generated_at": "2026-12-23T04:42:04Z",
     "last_collection_at": "2026-12-22T15:32:31Z",
-    "collection_status": "healthy",
-    "using_cached_data": false,
+    "collection_status": "failed",
+    "using_cached_data": true,
     "event_count": 4597,
     "source_record_count": 4536,
     "linked_record_reduction": 11,
-    "cursor": 17215,
+    "cursor": 17227,
     "coverage_status": "partial",
     "schedule_local": [
       "08:00",
@@ -67,7 +67,7 @@
     "last_successful_collection_at": "2026-12-22T15:32:31Z",
     "expires_at": "2026-12-23T09:32:31Z",
     "is_stale": false,
-    "age_hours": 0
+    "age_hours": 13.16
   },
   "data": [
     {
@@ -245950,8 +245950,8 @@
         }
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_8c1fbcc257ca3f78",
@@ -290713,8 +290713,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_1d35eeb00a824b36",
@@ -290800,8 +290800,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_eb50c3ec2546079e",
@@ -290909,8 +290909,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_1fa62d3ce45fceaf",
@@ -291023,8 +291023,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "not_recently_observed",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_18e6368d45092518",
@@ -291099,8 +291099,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_d1cf427061a6cf79",
@@ -291208,8 +291208,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_580f664988b30efb",
@@ -291355,8 +291355,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "not_recently_observed",
-      "revision": 8
+      "availability": "expired",
+      "revision": 9
     },
     {
       "event_id": "hp_02725a39e7355438",
@@ -291491,8 +291491,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "not_recently_observed",
-      "revision": 7
+      "availability": "expired",
+      "revision": 8
     },
     {
       "event_id": "hp_c5629f4cda91bae1",
@@ -291558,8 +291558,8 @@
         }
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_6649ab136b00358f",
@@ -291667,8 +291667,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_a8a72f7251036684",
@@ -291787,8 +291787,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_56a808141eda7439",
