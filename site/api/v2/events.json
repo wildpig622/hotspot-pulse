@@ -2,14 +2,14 @@
   "meta": {
     "api_version": "v2",
     "schema_version": "2.0",
-    "generated_at": "2026-12-23T04:42:04Z",
+    "generated_at": "2026-12-26T04:30:29Z",
     "last_collection_at": "2026-12-22T15:32:31Z",
     "collection_status": "failed",
     "using_cached_data": true,
     "event_count": 4597,
     "source_record_count": 4536,
     "linked_record_reduction": 11,
-    "cursor": 17227,
+    "cursor": 17440,
     "coverage_status": "partial",
     "schedule_local": [
       "08:00",
@@ -66,8 +66,8 @@
     "configured_query_count": 406,
     "last_successful_collection_at": "2026-12-22T15:32:31Z",
     "expires_at": "2026-12-23T09:32:31Z",
-    "is_stale": false,
-    "age_hours": 13.16
+    "is_stale": true,
+    "age_hours": 84.97
   },
   "data": [
     {
@@ -291884,8 +291884,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_f9761d92f8eb701f",
@@ -291993,8 +291993,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_2ad57dbdeb3a350f",
@@ -292084,8 +292084,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_2b6abef53629a647",
@@ -292208,8 +292208,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_5c60b354636f4c04",
@@ -292316,8 +292316,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_cf90ab6f7027d5a0",
@@ -292440,8 +292440,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_0febcb152181f81b",
@@ -292542,8 +292542,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_cebf6f6842158c35",
@@ -292666,8 +292666,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_fd18ad7d7d2de950",
@@ -292785,8 +292785,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_2b05c12732168085",
@@ -292852,8 +292852,8 @@
         }
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_792376b8ba918655",
@@ -292949,8 +292949,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_226c0b0f23ef1668",
@@ -293035,8 +293035,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_6bdf4fb9e2d51ae0",
@@ -293170,8 +293170,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_8b81a0aa763a239a",
@@ -293256,8 +293256,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_bf2b1df851fd75fa",
@@ -293369,8 +293369,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_0815b3a1eb64561b",
@@ -293436,8 +293436,8 @@
         }
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_2f807e911ea76bda",
@@ -293533,8 +293533,8 @@
         }
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_997edb038a98a96d",
@@ -293640,8 +293640,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "not_recently_observed",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_ae9bb5f4f133123b",
@@ -293786,8 +293786,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 7
+      "availability": "expired",
+      "revision": 8
     },
     {
       "event_id": "hp_eda0dd9c73575fb5",
@@ -293932,8 +293932,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 7
+      "availability": "expired",
+      "revision": 8
     },
     {
       "event_id": "hp_77e22301d69acbfd",
@@ -294046,8 +294046,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_f9f52227f4ba8c2d",
@@ -294148,8 +294148,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_29023b5ebeb7d12d",
@@ -294261,8 +294261,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_e8d0442197bed8c3",
@@ -294363,8 +294363,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_4578262a77567c26",
@@ -294461,8 +294461,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_7c6bbceda6caa33e",
@@ -294536,8 +294536,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_cad4bdf896182ec6",
@@ -294611,8 +294611,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_f438fa8f660234d7",
@@ -294714,8 +294714,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "not_recently_observed",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_40ef9cd474bcb3b5",
@@ -294800,8 +294800,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_393b137404f217e9",
@@ -294935,8 +294935,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_3a45d250f6e199f4",
@@ -295021,8 +295021,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_e03a88fd630882c5",
@@ -295156,8 +295156,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_31908d5c93bd36b0",
@@ -295253,8 +295253,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_75791273ebfb88c3",
@@ -295328,8 +295328,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_769a872ce24c6d11",
@@ -295414,8 +295414,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_c4280a76c93fe1d4",
@@ -295549,8 +295549,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_93dac37bbf922385",
@@ -295652,8 +295652,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "not_recently_observed",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_cff1a5316fdecc3e",
@@ -295765,8 +295765,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_03e13530ac9bfaa5",
@@ -295852,8 +295852,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_3e80c427f9c66bdc",
@@ -295987,8 +295987,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_3f1e0dea666672ee",
@@ -296122,8 +296122,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_92244d4274275069",
@@ -296257,8 +296257,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_9b250e2e5068a785",
@@ -296392,8 +296392,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_2e760144abf40015",
@@ -296517,8 +296517,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "not_recently_observed",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_551a258f2ccc5bf4",
@@ -296663,8 +296663,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 7
+      "availability": "expired",
+      "revision": 8
     },
     {
       "event_id": "hp_86bb14be50b33ed0",
@@ -296782,8 +296782,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_d3613ed9edfd2799",
@@ -296907,8 +296907,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "not_recently_observed",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_5a0938f68f67d7e8",
@@ -296974,8 +296974,8 @@
         }
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_83b6346110de25d0",
@@ -297060,8 +297060,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_c408e420b1199b8f",
@@ -297162,8 +297162,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_d69e6d44fd33d8ca",
@@ -297229,8 +297229,8 @@
         }
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_08b239e290d9186a",
@@ -297375,8 +297375,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_151e74cc93bf0aad",
@@ -297505,8 +297505,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_28c37a2dadcb0682",
@@ -297651,8 +297651,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 7
+      "availability": "expired",
+      "revision": 8
     },
     {
       "event_id": "hp_3363a6fc028e1204",
@@ -297786,8 +297786,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_986674b2ad747880",
@@ -297861,8 +297861,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_ecb0da82b91864ad",
@@ -297991,8 +297991,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_f06236cb326ba4cb",
@@ -298126,8 +298126,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_f09ca474b2645b4b",
@@ -298272,8 +298272,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 7
+      "availability": "expired",
+      "revision": 8
     },
     {
       "event_id": "hp_ac72e8eacce8ef29",
@@ -298380,8 +298380,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_b279d87341b2587b",
@@ -298466,8 +298466,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_db0c4d691daf3ae2",
@@ -298590,8 +298590,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_69e4be751c6d7e6d",
@@ -298725,8 +298725,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_9cd45093e35d96a3",
@@ -298811,8 +298811,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_072aca8a6bb585ea",
@@ -298924,8 +298924,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_4dd0f5b62ad0c51e",
@@ -299048,8 +299048,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_bbdb0eaf737060ee",
@@ -299125,8 +299125,8 @@
         }
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_c530aeda0a65bfe9",
@@ -299194,8 +299194,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_0983871b2620ed9e",
@@ -299313,8 +299313,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_5486e5dbdafd15c5",
@@ -299443,8 +299443,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_70808991e6825455",
@@ -299529,8 +299529,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_76733be374995fdd",
@@ -299659,8 +299659,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 8
+      "availability": "expired",
+      "revision": 9
     },
     {
       "event_id": "hp_76ac94d48cdfefcf",
@@ -299789,8 +299789,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_8f2fb5b58536760a",
@@ -299908,8 +299908,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_e6d37d3728b64359",
@@ -300027,8 +300027,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_f733bbb97957dfc5",
@@ -300124,8 +300124,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_2e49cfe3452cce4d",
@@ -300210,8 +300210,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_3df7b5f727abdecf",
@@ -300296,8 +300296,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_4e8ce4ce8365b777",
@@ -300382,8 +300382,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_1b2204d2d183cd04",
@@ -300468,8 +300468,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_ae76011742fb9ab8",
@@ -300548,8 +300548,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_fc043e4ec2ed99bc",
@@ -300634,8 +300634,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_46610b8079847aef",
@@ -300732,8 +300732,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_78d966656cb8f273",
@@ -300808,8 +300808,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_ea5a2b5bbec5a8f9",
@@ -300905,8 +300905,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_37128e367a153817",
@@ -301002,8 +301002,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_893a55cd384d5e49",
@@ -301077,8 +301077,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_a013aefa69095217",
@@ -301163,8 +301163,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_ab248da89db76701",
@@ -301260,8 +301260,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_b7135cbebcd434ae",
@@ -301357,8 +301357,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_bd0e101b310a752b",
@@ -301455,8 +301455,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_dd0fdc869646cf5b",
@@ -301552,8 +301552,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_2e84262f5a96a82f",
@@ -301638,8 +301638,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_32711a2d62305064",
@@ -301724,8 +301724,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_8ecc271f97fe9541",
@@ -301826,8 +301826,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_0bdcf47612281ba7",
@@ -301924,8 +301924,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_3120b951749c58f0",
@@ -302010,8 +302010,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_7dafbf0beb252b29",
@@ -302107,8 +302107,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_c89c71206d303c2f",
@@ -302226,8 +302226,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 7
+      "availability": "expired",
+      "revision": 8
     },
     {
       "event_id": "hp_e2d6cd981b26b742",
@@ -302345,8 +302345,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 9
+      "availability": "expired",
+      "revision": 10
     },
     {
       "event_id": "hp_08a8e47883a6f090",
@@ -302442,8 +302442,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_118dc3841e9755c2",
@@ -302539,8 +302539,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_11ca340ad16a7d6e",
@@ -302647,8 +302647,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_121c6a4a1e615f05",
@@ -302755,8 +302755,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_17eedac822df4b54",
@@ -302874,8 +302874,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_1a4374e218ba9c8d",
@@ -302993,8 +302993,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_6099cb287ffb315a",
@@ -303101,8 +303101,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_771b2d68aa6aaab2",
@@ -303209,8 +303209,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_9144a39a8ba57b99",
@@ -303317,8 +303317,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_9c7ef3665d45c57e",
@@ -303425,8 +303425,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_a9497aee01d2ef4e",
@@ -303512,8 +303512,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_b5070a230d961690",
@@ -303620,8 +303620,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_db25215a188602e6",
@@ -303740,8 +303740,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_de9de47d3c58605f",
@@ -303848,8 +303848,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_dfa2dc0bb73d5bc5",
@@ -303956,8 +303956,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_f9ff8186b2d90fd0",
@@ -304064,8 +304064,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_820e6cc18b9cc3d3",
@@ -304139,8 +304139,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_0049703e87866887",
@@ -304258,8 +304258,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 7
+      "availability": "expired",
+      "revision": 8
     },
     {
       "event_id": "hp_1419e6d561f780a7",
@@ -304377,8 +304377,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 7
+      "availability": "expired",
+      "revision": 8
     },
     {
       "event_id": "hp_5e5cfea02ae43221",
@@ -304444,8 +304444,8 @@
         }
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_605f0a5686bf8097",
@@ -304563,8 +304563,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_61ec72b35a0b4712",
@@ -304682,8 +304682,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_66e3710f065db2b3",
@@ -304749,8 +304749,8 @@
         }
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_683a9ce6262e9f27",
@@ -304868,8 +304868,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 7
+      "availability": "expired",
+      "revision": 8
     },
     {
       "event_id": "hp_6b0dca74d2b5166c",
@@ -304935,8 +304935,8 @@
         }
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_6d0ce6e66d05886a",
@@ -305054,8 +305054,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 7
+      "availability": "expired",
+      "revision": 8
     },
     {
       "event_id": "hp_803d14a76c2fafc7",
@@ -305121,8 +305121,8 @@
         }
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_c34609d6d8284bf0",
@@ -305240,8 +305240,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 7
+      "availability": "expired",
+      "revision": 8
     },
     {
       "event_id": "hp_51438e0be1c4b2f1",
@@ -305315,8 +305315,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_683453b754800b20",
@@ -305390,8 +305390,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_e4d2142e95d26e07",
@@ -305477,8 +305477,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_62c3904e48c81127",
@@ -305596,8 +305596,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_62e98dc9fa6add58",
@@ -305704,8 +305704,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_66adbe1e6e07a155",
@@ -305812,8 +305812,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_865548eefa193684",
@@ -305931,8 +305931,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_8f4164dfb3e6d011",
@@ -306039,8 +306039,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_9f4da225e2573d2e",
@@ -306147,8 +306147,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_b6faacc9ee8183c9",
@@ -306255,8 +306255,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_d5896b61c60ff4f7",
@@ -306363,8 +306363,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_d69431b7cc546b5c",
@@ -306471,8 +306471,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_2544db3cdb2157cb",
@@ -306568,8 +306568,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_3d07e34c56b73deb",
@@ -306654,8 +306654,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_50e8f81f4923013a",
@@ -306784,8 +306784,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_6066b877ecea3442",
@@ -306914,8 +306914,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_6f112d1cee777cf6",
@@ -307044,8 +307044,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 7
+      "availability": "expired",
+      "revision": 8
     },
     {
       "event_id": "hp_84b1909ef1e31160",
@@ -307163,8 +307163,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_8909009cf1e13a43",
@@ -307293,8 +307293,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_8940c70aed5ca614",
@@ -307412,8 +307412,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_9d8861b8dac631d9",
@@ -307486,8 +307486,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_e5bc84095d34fd74",
@@ -307583,8 +307583,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_646a13b72927b7b6",
@@ -307669,8 +307669,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_6a62c7ba176b06c9",
@@ -307755,8 +307755,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_75c6faee7f244799",
@@ -307868,8 +307868,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_776f0e89a31b4cb6",
@@ -307981,8 +307981,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_b5711a293c885c77",
@@ -308090,8 +308090,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_c560fe529f2503c4",
@@ -308187,8 +308187,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_2f4a6669baafdb6a",
@@ -308274,8 +308274,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_3077b72bad9e3bfa",
@@ -308372,8 +308372,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_a202a05af176d490",
@@ -308458,8 +308458,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_0ab185fd8bc2e45b",
@@ -308577,8 +308577,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_1212fb9254bbe708",
@@ -308696,8 +308696,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 7
+      "availability": "expired",
+      "revision": 8
     },
     {
       "event_id": "hp_263a6e78de8c8e20",
@@ -308793,8 +308793,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_2ee6a78f15f95b99",
@@ -308912,8 +308912,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_36f98a9c881ba32b",
@@ -309031,8 +309031,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_538c04912b188d80",
@@ -309150,8 +309150,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_55eae61910e412af",
@@ -309336,8 +309336,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_a12eb3bc6cd7972d",
@@ -309433,8 +309433,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_ba313b8b6c6a0716",
@@ -309530,8 +309530,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_d2781be022d0e748",
@@ -309597,8 +309597,8 @@
         }
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_d2a4125e36625f90",
@@ -309716,8 +309716,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 7
+      "availability": "expired",
+      "revision": 8
     },
     {
       "event_id": "hp_d7996354770bd63c",
@@ -309835,8 +309835,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 7
+      "availability": "expired",
+      "revision": 8
     },
     {
       "event_id": "hp_db6521bb0e08b2a7",
@@ -309954,8 +309954,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_dcfc60ac99871418",
@@ -310062,8 +310062,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_4a442f62cd10994c",
@@ -310148,8 +310148,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_98a2773d15408796",
@@ -310223,8 +310223,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_edd13e61d0a84277",
@@ -310310,8 +310310,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_58e1d1864b3b7234",
@@ -310397,8 +310397,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_6e7c2f92058c294b",
@@ -310494,8 +310494,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_9ae3037aab3e6f58",
@@ -310591,8 +310591,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_3a2ce64c746c9585",
@@ -310689,8 +310689,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_5139eed50a2b5d59",
@@ -310797,8 +310797,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_870fa2ab83cdc7ff",
@@ -310873,8 +310873,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_97ab316f8dccd4c7",
@@ -310981,8 +310981,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_aefd15f3166cef6e",
@@ -311078,8 +311078,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_d634c570eedf0135",
@@ -311175,8 +311175,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_0e50389b3df580c3",
@@ -311294,8 +311294,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_28bb0b7bf0e68d73",
@@ -311413,8 +311413,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_34cdeb3f13cabdef",
@@ -311511,8 +311511,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_3bdeee5ed7734f43",
@@ -311641,8 +311641,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 8
+      "availability": "expired",
+      "revision": 9
     },
     {
       "event_id": "hp_77d19e2ea850f743",
@@ -311738,8 +311738,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_8722131d8dfb4401",
@@ -311868,8 +311868,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_9d6bf76f6489af89",
@@ -311998,8 +311998,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 6
+      "availability": "expired",
+      "revision": 7
     },
     {
       "event_id": "hp_b720a890d9e6b138",
@@ -312084,8 +312084,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_12516be2050e8206",
@@ -312181,8 +312181,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_176fd7a1d167c73f",
@@ -312289,8 +312289,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_9374e21b88d99699",
@@ -312375,8 +312375,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_bdfaee00ff310de9",
@@ -312494,8 +312494,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_cb43910a062a6e01",
@@ -312602,8 +312602,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_eb05380902ecaaa0",
@@ -312710,8 +312710,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_19fd42e64bba612e",
@@ -312829,8 +312829,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_296b6022dd5ed9b5",
@@ -312948,8 +312948,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_32f13fd270c612f8",
@@ -313067,8 +313067,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_4147e2f2eb7e53c1",
@@ -313214,8 +313214,8 @@
       "evidence_levels": [
         "ticketing_listing"
       ],
-      "availability": "candidate",
-      "revision": 7
+      "availability": "expired",
+      "revision": 8
     },
     {
       "event_id": "hp_48ae09b43faf3e1a",
@@ -313311,8 +313311,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_63558259888bb919",
@@ -313408,8 +313408,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_b49b2d0211a4138b",
@@ -313494,8 +313494,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_d076238ac2badde0",
@@ -313613,8 +313613,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 5
+      "availability": "expired",
+      "revision": 6
     },
     {
       "event_id": "hp_42fd029742d4e2ad",
@@ -313710,8 +313710,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_a1293dd90615b34c",
@@ -313785,8 +313785,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_f32088c859047c24",
@@ -313893,8 +313893,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_f986b61e5bfe0b2a",
@@ -314001,8 +314001,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_fb1891e80fa8d14d",
@@ -314088,8 +314088,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "not_recently_observed",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_fd8637ebfe515bc9",
@@ -314196,8 +314196,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_144897757c8eeb2c",
