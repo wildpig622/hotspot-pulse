@@ -1,0 +1,1295 @@
+[
+  {
+    "event_id": "p4_naying_xian",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-27T02:04:24Z",
+    "event_name": "那英我来因为你在西安站",
+    "event_type": "concert",
+    "city_name": "西安市",
+    "scope_level": "city",
+    "venue_name": "西安奥体中心体育馆",
+    "start_at": "2026-12-26",
+    "end_at": "2026-12-26",
+    "last_observed_at": "2026-11-27T03:01:45Z",
+    "source_url": "https://sina.cn/news/detail/5367995331510509.html",
+    "short_evidence": [
+      "2026年12月26日19:00",
+      "西安奥体中心体育馆"
+    ],
+    "observation_type": "observed",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "p4_xuliang_jinan",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-27T02:04:24Z",
+    "event_name": "徐良时间折叠济南站",
+    "event_type": "concert",
+    "city_name": "济南市",
+    "scope_level": "city",
+    "venue_name": "济南奥林匹克体育中心体育馆",
+    "start_at": "2026-12-04",
+    "end_at": "2026-12-06",
+    "last_observed_at": "2026-11-27T03:01:45Z",
+    "source_url": "https://www.thepaper.cn/newsDetail_forward_34452838",
+    "short_evidence": [
+      "徐良2026“时间折叠”巡回演唱会",
+      "12月4日、5日、6日连续三晚",
+      "济南奥林匹克体育中心体育馆"
+    ],
+    "observation_type": "observed",
+    "sessions": [
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "p4_laolang_tianjin",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-27T02:04:26Z",
+    "event_name": "老狼纯真年代天津站及加场",
+    "event_type": "concert",
+    "city_name": "天津市",
+    "scope_level": "city",
+    "venue_name": "天津大剧院歌剧厅",
+    "start_at": "2026-12-18",
+    "end_at": "2026-12-19",
+    "last_observed_at": "2026-11-27T03:15:49Z",
+    "source_url": "https://www.sina.cn/news/detail/5363780549610334.html",
+    "short_evidence": [
+      "天津广播",
+      "在12月18日基础上，12月19日加开一场",
+      "天津大剧院·歌剧厅"
+    ],
+    "observation_type": "extra_show",
+    "signal_kind": "status_change",
+    "sessions": [
+      "2026-12-18",
+      "2026-12-19"
+    ],
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "p4_huyanbin_jinan",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-27T02:04:26Z",
+    "event_name": "胡彦斌济南演唱会",
+    "event_type": "concert",
+    "city_name": "济南市",
+    "scope_level": "city",
+    "venue_name": "济南奥体中心体育馆",
+    "start_at": "2026-12-19",
+    "end_at": "2026-12-19",
+    "last_observed_at": "2026-11-27T03:01:46Z",
+    "source_url": "https://www.thepaper.cn/newsDetail_forward_34402452",
+    "short_evidence": [
+      "2026-11-04",
+      "12月19日，济南奥体中心体育馆",
+      "来源：济南市文化和旅游局"
+    ],
+    "observation_type": "observed",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "p4_linzhixuan_tianjin",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-27T02:04:27Z",
+    "event_name": "林志炫天津跨年演唱会",
+    "event_type": "concert",
+    "city_name": "天津市",
+    "scope_level": "city",
+    "venue_name": "天津奥林匹克体育中心体育馆",
+    "start_at": "2026-12-31",
+    "end_at": "2027-01-01",
+    "date_review_required": false,
+    "last_observed_at": "2026-11-27T03:01:48Z",
+    "source_url": "https://news.enorth.com.cn/system/2026/09/03/059725246.shtml",
+    "short_evidence": [
+      "2026年12月31日-2027年1月1日",
+      "天津奥林匹克体育中心体育馆"
+    ],
+    "observation_type": "observed",
+    "sessions": [
+      {
+        "start_at": "2026-12-31",
+        "end_at": "2027-01-01"
+      }
+    ],
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "p4_nj_tianjin",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-27T02:04:29Z",
+    "event_name": "天津NJ动漫游戏狂欢节",
+    "event_type": "exhibition",
+    "city_name": "天津市",
+    "scope_level": "city",
+    "venue_name": "国家会展中心天津",
+    "start_at": "2027-01-30",
+    "end_at": "2027-01-31",
+    "last_observed_at": "2026-11-27T03:16:20.003649+00:00",
+    "source_url": "https://www.ncectj.com/",
+    "short_evidence": [
+      "2027-01-30",
+      "2027-01-31"
+    ],
+    "observation_type": "observed",
+    "date_review_required": true,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "p4_industry_jinan",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-27T02:04:29Z",
+    "event_name": "济南国际工业智能及动力传动与自动化展览会",
+    "event_type": "exhibition",
+    "city_name": "济南市",
+    "scope_level": "city",
+    "venue_name": "山东国际会展中心",
+    "start_at": "2027-02-26",
+    "end_at": "2027-03-01",
+    "last_observed_at": "2026-11-27T03:16:20.003649+00:00",
+    "source_url": "https://www.cmeshow.cn/",
+    "short_evidence": [
+      "2027.02.26",
+      "03.01"
+    ],
+    "observation_type": "observed",
+    "date_review_required": true,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "p4_medical_jinan",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-27T02:04:30Z",
+    "event_name": "第56届中国国际医疗器械山东博览会",
+    "event_type": "exhibition",
+    "city_name": "济南市",
+    "scope_level": "city",
+    "venue_name": "山东国际会展中心",
+    "start_at": "2027-03-12",
+    "end_at": "2027-03-14",
+    "last_observed_at": "2026-11-27T03:01:49Z",
+    "source_url": "https://www.chenghuaex.com/index.php",
+    "short_evidence": [
+      "2027第56届中国国际医疗器械（山东）博览会",
+      "2027.03.12 - 03.14",
+      "地点： 山东国际会展中心"
+    ],
+    "observation_type": "observed",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "p4_solar_jinan",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-27T02:04:30Z",
+    "event_name": "第二十二届中国济南国际光储利用大会",
+    "event_type": "conference",
+    "city_name": "济南市",
+    "scope_level": "city",
+    "venue_name": "山东国际会展中心",
+    "start_at": "2027-04-16",
+    "end_at": "2027-04-18",
+    "last_observed_at": "2026-11-27T03:01:49Z",
+    "source_url": "https://www.chenghuaex.com/index.php",
+    "short_evidence": [
+      "2027第二十二届中国（济南）国际光储利用大会",
+      "2027.04.16 - 04.18",
+      "地点： 山东国际会展中心"
+    ],
+    "observation_type": "observed",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "p4_jinan_civil_public",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-27T02:04:30Z",
+    "event_name": "济南2027年度公务员公共科目笔试",
+    "event_type": "exam",
+    "city_name": "济南市",
+    "scope_level": "city",
+    "venue_name": "济南考区，具体考场见准考证",
+    "start_at": "2026-12-06",
+    "end_at": "2026-12-06",
+    "last_observed_at": "2026-11-27T03:01:49Z",
+    "source_url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_c9023da22f034149aa512e23fd1fc7ec.html",
+    "short_evidence": [
+      "2027年度济南市各级机关考试录用公务员公告发布",
+      "12月6日上午",
+      "12月6日下午"
+    ],
+    "observation_type": "observed",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "p4_xidian_exam",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-27T02:04:30Z",
+    "event_name": "2027研考西电6113报考点范围线索",
+    "event_type": "exam",
+    "city_name": "西安市",
+    "scope_level": "test_center",
+    "venue_name": "西电6113报考点，最终考场待准考证",
+    "last_observed_at": "2026-11-27T03:16:20.004653+00:00",
+    "source_url": "https://gr.xidian.edu.cn/info/1074/20864.htm",
+    "short_evidence": [
+      "报考点6113"
+    ],
+    "observation_type": "observed",
+    "date_review_required": true,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "p4_iccll_regression",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-27T02:09:35Z",
+    "event_name": "ICCLL2027西安国际会议",
+    "event_type": "conference",
+    "city_name": "西安市",
+    "scope_level": "organizer",
+    "start_at": "2027-05-21",
+    "end_at": "2027-05-23",
+    "last_observed_at": "2026-11-27T03:01:51Z",
+    "source_url": "https://www.iccll.org/",
+    "short_evidence": [
+      "ICCLL 2027 | Xi'an, China",
+      "from May 21 to 23, 2027"
+    ],
+    "observation_type": "observed",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "p4_yeshirong_extra",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-27T02:11:55Z",
+    "event_name": "叶世荣天津站1月17日加场",
+    "event_type": "concert",
+    "city_name": "天津市",
+    "scope_level": "city",
+    "venue_name": "天津奥林匹克中心体育馆",
+    "start_at": "2027-01-17",
+    "end_at": "2027-01-17",
+    "last_observed_at": "2026-11-27T03:01:50Z",
+    "source_url": "https://www.sina.cn/news/detail/5368771845818684.html",
+    "short_evidence": [
+      "天津广播",
+      "演出时间增加2027年1月17日"
+    ],
+    "observation_type": "extra_show",
+    "signal_kind": "status_change",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_1cf212722b4c",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-26T07:13:19Z",
+    "event_name": "第四届数字赋能外语教师发展研讨会",
+    "event_type": "conference",
+    "city_name": "西安市",
+    "scope_level": "organizer",
+    "start_at": "2026-12-19",
+    "end_at": "2026-12-19",
+    "sessions": [
+      {
+        "start_at": "2026-12-19",
+        "end_at": "2026-12-19"
+      }
+    ],
+    "last_observed_at": "2026-11-27T03:01:52Z",
+    "source_url": "https://sfs.xjtu.edu.cn/info/1243/9348.htm",
+    "short_evidence": [
+      "会议时间：2026年12月19日",
+      "会议地点：西安交通大学兴庆校区"
+    ],
+    "observation_type": "observed",
+    "venue_name": "西安交通大学兴庆校区",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_95ad746a19c1",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-26T07:13:19Z",
+    "event_name": "第四届智能控制测量与信号系统国际会议FICMSS2027",
+    "event_type": "conference",
+    "city_name": "西安市",
+    "scope_level": "organizer",
+    "start_at": "2027-01-08",
+    "end_at": "2027-01-10",
+    "sessions": [
+      {
+        "start_at": "2027-01-08",
+        "end_at": "2027-01-10"
+      }
+    ],
+    "last_observed_at": "2026-11-27T03:01:52Z",
+    "source_url": "https://cmcs.chd.edu.cn/2026/1010/c8633a262954/page.htm",
+    "short_evidence": [
+      "FICMSS 2027将于2027年1月8日至10日在西安举行"
+    ],
+    "observation_type": "observed",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_4e9ff1b2d939",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-26T07:11:03Z",
+    "event_name": "教育部部署2027年全国硕士研究生考试招生工作",
+    "event_type": "exam",
+    "scope_level": "national",
+    "start_at": "2026-12-19",
+    "end_at": "2026-12-20",
+    "sessions": [
+      {
+        "start_at": "2026-12-19",
+        "end_at": "2026-12-20"
+      }
+    ],
+    "last_observed_at": "2026-12-01T01:50:33.655888+00:00",
+    "source_url": "https://yz.chsi.com.cn/kyzx/jybzc/202609/20260924/2293971512.html",
+    "short_evidence": [
+      "《规定》明确，2027年全国硕士研究生招生初试时间为2026年12月19日至20日。报名时间为2026年10月15日至10月24日（预报名时间为2026年10月9日至10月12日，相关工作安排由各省级教育招生考试机构确定并公布），每日9:00—22:00。“中国研究生招生信"
+    ],
+    "observation_type": "observed",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "scope_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_4e8264020730",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-26T07:11:03Z",
+    "event_name": "2027年度国考公共科目笔试",
+    "event_type": "exam",
+    "scope_level": "national",
+    "start_at": "2026-11-29",
+    "end_at": "2026-11-29",
+    "sessions": [
+      {
+        "start_at": "2026-11-29",
+        "end_at": "2026-11-29"
+      }
+    ],
+    "last_observed_at": "2026-11-27T03:01:53Z",
+    "source_url": "https://www.beijing.gov.cn/cs/gncs/csbmts/202611/t20261116_4948266.html",
+    "short_evidence": [
+      "中央机关及其直属机构2027年度考试录用公务员",
+      "公共科目笔试将于11月29日"
+    ],
+    "observation_type": "observed",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "scope_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_29537fcfce98",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-26T07:11:04Z",
+    "event_name": "济南义务教育2027寒假",
+    "event_type": "holiday",
+    "city_name": "济南市",
+    "scope_level": "city",
+    "start_at": "2027-01-23",
+    "end_at": "2027-02-21",
+    "sessions": [
+      {
+        "start_at": "2027-01-23",
+        "end_at": "2027-02-21"
+      }
+    ],
+    "last_observed_at": "2026-11-27T03:01:53Z",
+    "source_url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_2535c06993fc499b856e136e646c243a.html",
+    "short_evidence": [
+      "义务教育阶段寒假开始时间为 2027年1 月23 日",
+      "寒假结束时间为 2 月 21 日"
+    ],
+    "observation_type": "observed",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "origin_market_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_43270b95cd9c",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-26T07:11:04Z",
+    "event_name": "济南高中2027寒假",
+    "event_type": "holiday",
+    "city_name": "济南市",
+    "scope_level": "city",
+    "start_at": "2027-01-30",
+    "end_at": "2027-02-21",
+    "sessions": [
+      {
+        "start_at": "2027-01-30",
+        "end_at": "2027-02-21"
+      }
+    ],
+    "last_observed_at": "2026-11-27T03:01:53Z",
+    "source_url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_2535c06993fc499b856e136e646c243a.html",
+    "short_evidence": [
+      "高中阶段学校寒假开始时间为 2027年 1 月 30 日",
+      "寒假结束时间为2月21日"
+    ],
+    "observation_type": "observed",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "origin_market_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_fc5e0551c22b",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-26T07:11:04Z",
+    "event_name": "济南义务教育2027暑假",
+    "event_type": "holiday",
+    "city_name": "济南市",
+    "scope_level": "city",
+    "start_at": "2027-07-07",
+    "end_at": "2027-08-31",
+    "sessions": [
+      {
+        "start_at": "2027-07-07",
+        "end_at": "2027-08-31"
+      }
+    ],
+    "last_observed_at": "2026-11-27T03:01:53Z",
+    "source_url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_2535c06993fc499b856e136e646c243a.html",
+    "short_evidence": [
+      "义务教育阶段学校暑假开始时间为2027 年7 月7 日",
+      "暑假结束时间为 8 月 31 日"
+    ],
+    "observation_type": "observed",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "origin_market_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_daef9e3fbe9f",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-26T07:11:04Z",
+    "event_name": "济南高中2027暑假",
+    "event_type": "holiday",
+    "city_name": "济南市",
+    "scope_level": "city",
+    "start_at": "2027-07-14",
+    "end_at": "2027-08-31",
+    "sessions": [
+      {
+        "start_at": "2027-07-14",
+        "end_at": "2027-08-31"
+      }
+    ],
+    "last_observed_at": "2026-11-27T03:01:53Z",
+    "source_url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_2535c06993fc499b856e136e646c243a.html",
+    "short_evidence": [
+      "高中阶段学校暑假开始时间为2027年7月 14 日",
+      "暑假结束时间为 8 月31 日"
+    ],
+    "observation_type": "observed",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "origin_market_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_230eef02680c",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-26T07:13:19Z",
+    "event_name": "区域国别研究与国家语言能力建设学术研讨会二号通知-山东大学外国语学院",
+    "event_type": "conference",
+    "city_name": "济南市",
+    "scope_level": "organizer",
+    "start_at": "2026-12-11",
+    "end_at": "2026-12-13",
+    "sessions": [
+      {
+        "start_at": "2026-12-11",
+        "end_at": "2026-12-13"
+      }
+    ],
+    "last_observed_at": "2026-12-01T01:50:33.655888+00:00",
+    "source_url": "https://www.flc.sdu.edu.cn/info/1150/23932.htm",
+    "short_evidence": [
+      "为深化区域国别研究与国家语言能力建设的交叉对话，推动新时代语言文字事业高质量发展，山东大学联合中国传媒大学拟于2026年12月11日至13日在山东济南举办“区域国别研究与国家语言能力建设”学术研讨会。"
+    ],
+    "observation_type": "observed",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_c920f35ea2ff",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-26T07:11:04Z",
+    "event_name": "2027年全国硕士研究生招生考试天津考区",
+    "event_type": "exam",
+    "city_name": "天津市",
+    "scope_level": "city",
+    "start_at": "2026-12-19",
+    "end_at": "2026-12-20",
+    "sessions": [
+      {
+        "start_at": "2026-12-19",
+        "end_at": "2026-12-20"
+      }
+    ],
+    "last_observed_at": "2026-11-27T03:01:54Z",
+    "source_url": "https://www.tj.gov.cn/zmhd/hygqx/202610/t20261009_7390056.html",
+    "short_evidence": [
+      "2027年全国硕士研究生招生初试时间为今年12月19日至20日",
+      "我市设置20个高校报考点"
+    ],
+    "observation_type": "observed",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_04f5d5bcf753",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-26T07:11:04Z",
+    "event_name": "天津市2027年度公务员公共科目笔试",
+    "event_type": "exam",
+    "city_name": "天津市",
+    "scope_level": "city",
+    "start_at": "2026-12-06",
+    "end_at": "2026-12-06",
+    "sessions": [
+      {
+        "start_at": "2026-12-06",
+        "end_at": "2026-12-06"
+      }
+    ],
+    "last_observed_at": "2026-11-27T03:01:55Z",
+    "source_url": "https://www.tj.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zkly/zk/202611/t20261103_7649185.html",
+    "short_evidence": [
+      "天津市2027年度考试录用公务员公告",
+      "12月6日上午：09:00—11:00",
+      "12月6日下午：14:00—16:30"
+    ],
+    "observation_type": "observed",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_7a191ac7f8bf",
+    "review_status": "pending",
+    "first_seen_at": "2026-11-26T07:11:04Z",
+    "event_name": "天津市2027年度公务员专业科目笔试",
+    "event_type": "exam",
+    "city_name": "天津市",
+    "scope_level": "city",
+    "start_at": "2026-12-05",
+    "end_at": "2026-12-05",
+    "sessions": [
+      {
+        "start_at": "2026-12-05",
+        "end_at": "2026-12-05"
+      }
+    ],
+    "last_observed_at": "2026-11-27T03:01:55Z",
+    "source_url": "https://www.tj.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zkly/zk/202611/t20261103_7649185.html",
+    "short_evidence": [
+      "天津市2027年度考试录用公务员公告",
+      "12月5日下午：14:30—16:30"
+    ],
+    "observation_type": "observed",
+    "date_review_required": false,
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_33d2d25d001c",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T01:50:33.655888+00:00",
+    "event_name": "广东省教育考试院关于广东省2027年普通高校招生艺术类专业省统考考试时间安排的通知 广东省教育考试院",
+    "event_type": "exam",
+    "scope_level": "province",
+    "start_at": "2026-12-02",
+    "end_at": "2026-12-08",
+    "sessions": [
+      {
+        "start_at": "2026-12-02",
+        "end_at": "2026-12-08"
+      }
+    ],
+    "last_observed_at": "2026-12-01T01:50:33.655888+00:00",
+    "source_url": "https://eea.gd.gov.cn/tzgg/content/post_4982050.html",
+    "short_evidence": [
+      "根据我省2027年普通高考考生报名实际，经研究，我省2027年播音与主持类专业省统考考试时间安排在2026年12月2日至8日。"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "scope_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_b47878b2359d",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T01:50:33.655888+00:00",
+    "event_name": "广西2027年普通高校招生艺术类专业全区统一考试温馨提示",
+    "event_type": "exam",
+    "scope_level": "province",
+    "start_at": "2026-11-28",
+    "end_at": "2026-12-11",
+    "sessions": [
+      {
+        "start_at": "2026-11-28",
+        "end_at": "2026-12-11"
+      }
+    ],
+    "last_observed_at": "2026-12-01T01:50:33.655888+00:00",
+    "source_url": "https://www.gxeea.cn/view/content_1013_33514.htm",
+    "short_evidence": [
+      "我区2027年普通高校招生艺术类专业全区统一考试（以下简称全区艺术统考）将于2026年11月28日至12月11日举行，自治区招生考试院提醒各位考生："
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "scope_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_fd89bfbcdb5f",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T01:50:33.655888+00:00",
+    "event_name": "安徽省2027年普通高中学业水平合格性考试开考日",
+    "event_type": "exam",
+    "scope_level": "province",
+    "start_at": "2027-01-08",
+    "end_at": "2027-01-08",
+    "sessions": [
+      {
+        "start_at": "2027-01-08",
+        "end_at": "2027-01-08"
+      }
+    ],
+    "last_observed_at": "2026-12-01T01:50:33.655888+00:00",
+    "source_url": "https://www.ahzsks.cn/xysp/9197.htm",
+    "short_evidence": [
+      "我省2027年普通高中学业水平合格性考试（以下简称“合格性考试”）将于2027年1月8日开考，一起来看看报名和考试安排吧！"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "scope_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "national_holiday_2027_newyear",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T02:00:33.499413+00:00",
+    "event_name": "2027年元旦全国放假安排",
+    "event_type": "holiday",
+    "scope_level": "national",
+    "start_at": "2027-01-01",
+    "end_at": "2027-01-03",
+    "last_observed_at": "2026-12-01T02:00:33.499413+00:00",
+    "source_url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml",
+    "short_evidence": [
+      "元旦：1月1日（周五）至3日（周日）放假"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "origin_market_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "national_holiday_2027_spring",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T02:00:33.499413+00:00",
+    "event_name": "2027年春节全国放假安排",
+    "event_type": "holiday",
+    "scope_level": "national",
+    "start_at": "2027-02-05",
+    "end_at": "2027-02-13",
+    "last_observed_at": "2026-12-01T02:00:33.499413+00:00",
+    "source_url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml",
+    "short_evidence": [
+      "春节：2月5日（农历除夕、周五）至13日（农历正月初八、周六）"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "origin_market_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "national_holiday_2027_qingming",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T02:00:33.499413+00:00",
+    "event_name": "2027年清明节全国放假安排",
+    "event_type": "holiday",
+    "scope_level": "national",
+    "start_at": "2027-04-03",
+    "end_at": "2027-04-05",
+    "last_observed_at": "2026-12-01T02:00:33.499413+00:00",
+    "source_url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml",
+    "short_evidence": [
+      "清明节：4月3日（周六）至5日（周一）放假"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "origin_market_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "national_holiday_2027_labour",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T02:00:33.499413+00:00",
+    "event_name": "2027年劳动节全国放假安排",
+    "event_type": "holiday",
+    "scope_level": "national",
+    "start_at": "2027-05-01",
+    "end_at": "2027-05-05",
+    "last_observed_at": "2026-12-01T02:00:33.499413+00:00",
+    "source_url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml",
+    "short_evidence": [
+      "劳动节：5月1日（周六）至5日（周三）放假"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "origin_market_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "national_holiday_2027_dragon",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T02:00:33.499413+00:00",
+    "event_name": "2027年端午节全国放假安排",
+    "event_type": "holiday",
+    "scope_level": "national",
+    "start_at": "2027-06-09",
+    "end_at": "2027-06-09",
+    "last_observed_at": "2026-12-01T02:00:33.499413+00:00",
+    "source_url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml",
+    "short_evidence": [
+      "端午节：6月9日（周三）放假"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "origin_market_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "national_holiday_2027_midautumn",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T02:00:33.499413+00:00",
+    "event_name": "2027年中秋节全国放假安排",
+    "event_type": "holiday",
+    "scope_level": "national",
+    "start_at": "2027-09-15",
+    "end_at": "2027-09-15",
+    "last_observed_at": "2026-12-01T02:00:33.499413+00:00",
+    "source_url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml",
+    "short_evidence": [
+      "中秋节：9月15日（周三）放假"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "origin_market_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "national_holiday_2027_nationalday",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T02:00:33.499413+00:00",
+    "event_name": "2027年国庆节全国放假安排",
+    "event_type": "holiday",
+    "scope_level": "national",
+    "start_at": "2027-10-01",
+    "end_at": "2027-10-07",
+    "last_observed_at": "2026-12-01T02:00:33.499413+00:00",
+    "source_url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml",
+    "short_evidence": [
+      "国庆节：10月1日（周五）至7日（周四）放假"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "origin_market_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "reg_oner_xian_20261212",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T02:00:33.499413+00:00",
+    "event_name": "ONER极尽声色巡回演唱会西安站",
+    "event_type": "concert",
+    "city_name": "西安市",
+    "scope_level": "city",
+    "venue_name": "西安奥体中心体育馆",
+    "start_at": "2026-12-12",
+    "end_at": "2026-12-12",
+    "last_observed_at": "2026-12-01T02:00:33.499413+00:00",
+    "source_url": "https://www.motianlun.cn/show-detail/show-detail/6afe90e0a9ee1c00010d7b8d",
+    "short_evidence": [
+      "时间：2026.12.12 19:00",
+      "场馆：西安奥体中心体育馆"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "reg_capper_xian_20261212",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T02:00:33.499413+00:00",
+    "event_name": "Capper GAG Lounge GAG会客厅演唱会西安站",
+    "event_type": "concert",
+    "city_name": "西安市",
+    "scope_level": "city",
+    "venue_name": "曲江竞技中心",
+    "start_at": "2026-12-12",
+    "end_at": "2026-12-12",
+    "last_observed_at": "2026-12-01T02:00:33.499413+00:00",
+    "source_url": "https://xa.bendibao.com/xiuxian/20261019/154650.shtm",
+    "short_evidence": [
+      "演出地点：西安市曲江竞技中心",
+      "演出时间：2026-12-12(1场)"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "unknown",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_170cfa306332",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T02:00:33.499413+00:00",
+    "event_name": "蔡琴不要告别巡回演唱会苏州站",
+    "event_type": "concert",
+    "city_name": "苏州市",
+    "scope_level": "city",
+    "venue_name": "苏州奥林匹克体育中心",
+    "start_at": "2027-03-27",
+    "end_at": "2027-03-27",
+    "last_observed_at": "2026-12-01T02:00:33.499413+00:00",
+    "source_url": "https://feng.ifeng.com/c/8xKUQoMcHdG",
+    "short_evidence": [
+      "蔡琴“不要告别”巡回演唱会苏州站",
+      "演出时间：2027年3月27日"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "unknown",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "agent_suzhou_chenxiaochun_20261212",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T02:00:33.499413+00:00",
+    "event_name": "陈小春BIG MAN巡回演唱会苏州站",
+    "event_type": "concert",
+    "city_name": "苏州市",
+    "scope_level": "city",
+    "venue_name": "苏州奥林匹克体育中心体育馆",
+    "start_at": "2026-12-12",
+    "end_at": "2026-12-12",
+    "last_observed_at": "2026-12-01T02:00:33.499413+00:00",
+    "source_url": "https://feng.ifeng.com/c/8xKUQoMcHdG",
+    "short_evidence": [
+      "2026年12月12日",
+      "陈小春BIGMAN人一個 巡回演唱会-苏州站"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "agent_suzhou_jackson_20270109",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T02:00:33.499413+00:00",
+    "event_name": "王嘉尔MAGIC MAN 2演唱会苏州站",
+    "event_type": "concert",
+    "city_name": "苏州市",
+    "scope_level": "city",
+    "venue_name": "苏州奥体中心体育馆",
+    "start_at": "2027-01-09",
+    "end_at": "2027-01-10",
+    "last_observed_at": "2026-12-01T02:00:33.499413+00:00",
+    "source_url": "https://feng.ifeng.com/c/8xKUQoMcHdG",
+    "short_evidence": [
+      "2027年1月9日至1月10日",
+      "王嘉尔JACKSON WANG MAGICMAN 2 WORLD TOUR 2025-2027苏州站"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_993027990338",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T02:00:33.499413+00:00",
+    "event_name": "张韶涵2026玩家巡回演唱会福州站",
+    "event_type": "concert",
+    "city_name": "福州市",
+    "scope_level": "city",
+    "venue_name": "福州海峡奥体中心体育场中心赛场",
+    "start_at": "2026-12-12",
+    "end_at": "2026-12-12",
+    "last_observed_at": "2026-12-01T02:00:33.499413+00:00",
+    "source_url": "https://view.inews.qq.com/a/20260716A095ZU00",
+    "short_evidence": [
+      "张韶涵2026“玩家”",
+      "定档2026年12月12日"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "off_6bfcc4e4bcdf",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T02:00:33.499413+00:00",
+    "event_name": "薛之谦昆明演唱会场次冲突待复核",
+    "event_type": "concert",
+    "city_name": "昆明市",
+    "scope_level": "city",
+    "venue_name": "昆明拓东体育中心",
+    "date_review_required": true,
+    "last_observed_at": "2026-12-01T02:00:33.499413+00:00",
+    "source_url": "https://m.km.bendibao.com/news/108528.shtm?src=amap",
+    "short_evidence": [
+      "2026年薛之谦昆明演唱会官宣了4场！",
+      "薛之谦“万兽之王”演唱会将在昆明拓东体育中心连开7场。"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "unknown",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "hp_99a9f825d63f7232",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T01:59:04Z",
+    "event_name": "2026-2027赛季 全国男子篮球联赛(NBL)重庆巴南赛区（票务所列开始日，结束日期待复核）",
+    "event_type": "sports",
+    "city_name": "重庆市",
+    "scope_level": "city",
+    "venue_name": "华熙LIVE·鱼洞·篮球馆",
+    "start_at": "2026-12-04",
+    "end_at": "2026-12-04",
+    "sessions": [
+      {
+        "start_at": "2026-12-04",
+        "end_at": "2026-12-04"
+      }
+    ],
+    "last_observed_at": "2026-12-01T01:59:04Z",
+    "source_url": "https://www.showstart.com/event/list?cityCode=23&pageNo=1&pageSize=20",
+    "short_evidence": [
+      "时间：2026/12/04 20:00",
+      "[重庆]华熙LIVE·鱼洞·篮球馆"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "hp_02e965d6373da09b",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T01:59:10Z",
+    "event_name": "广州星幻动漫节2026第十届【广州漫展】（票务所列开始日，结束日期待复核）",
+    "event_type": "exhibition",
+    "city_name": "广州市",
+    "scope_level": "city",
+    "venue_name": "广州时尚天河MSH沉浸式音乐馆",
+    "start_at": "2026-12-05",
+    "end_at": "2026-12-05",
+    "sessions": [
+      {
+        "start_at": "2026-12-05",
+        "end_at": "2026-12-05"
+      }
+    ],
+    "last_observed_at": "2026-12-01T01:59:10Z",
+    "source_url": "https://www.showstart.com/event/list?cityCode=20&pageNo=1&pageSize=20",
+    "short_evidence": [
+      "时间：2026/12/05 10:00",
+      "[广州]广州时尚天河MSH沉浸式音乐馆"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "hp_69c67b8693850085",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T01:59:12Z",
+    "event_name": "【长沙】2026长沙国际车展（票务所列开始日，结束日期待复核）",
+    "event_type": "exhibition",
+    "city_name": "长沙市",
+    "scope_level": "city",
+    "venue_name": "长沙 国际会展中心",
+    "start_at": "2026-12-09",
+    "end_at": "2026-12-09",
+    "sessions": [
+      {
+        "start_at": "2026-12-09",
+        "end_at": "2026-12-09"
+      }
+    ],
+    "last_observed_at": "2026-12-01T01:59:12Z",
+    "source_url": "https://www.showstart.com/event/list?cityCode=731&pageNo=1&pageSize=20",
+    "short_evidence": [
+      "时间：2026/12/09 09:00",
+      "[长沙]长沙 国际会展中心"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "hp_97ec3a95b9a83c86",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T01:59:21Z",
+    "event_name": "郑州·「时光·哲旅」六哲2026巡回演唱会-郑州站",
+    "event_type": "concert",
+    "city_name": "郑州市",
+    "scope_level": "city",
+    "venue_name": "郑州国际会展中心(2A)",
+    "start_at": "2026-12-12",
+    "end_at": "2026-12-12",
+    "sessions": [
+      {
+        "start_at": "2026-12-12",
+        "end_at": "2026-12-12"
+      }
+    ],
+    "last_observed_at": "2026-12-01T01:59:21Z",
+    "source_url": "https://www.showstart.com/event/list?cityCode=371&pageNo=1&pageSize=20",
+    "short_evidence": [
+      "时间：2026/12/12 19:00",
+      "[郑州]郑州国际会展中心(2A)"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "unknown",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  },
+  {
+    "event_id": "hp_bd5f073587379ff5",
+    "review_status": "pending",
+    "first_seen_at": "2026-12-01T01:59:21Z",
+    "event_name": "南青+贊詩「会当临绝顶」2026 郑州演唱会",
+    "event_type": "concert",
+    "city_name": "郑州市",
+    "scope_level": "city",
+    "venue_name": "郑州奥林匹克体育中心体育馆",
+    "start_at": "2026-12-12",
+    "end_at": "2026-12-12",
+    "sessions": [
+      {
+        "start_at": "2026-12-12",
+        "end_at": "2026-12-12"
+      }
+    ],
+    "last_observed_at": "2026-12-01T01:59:21Z",
+    "source_url": "https://www.showstart.com/event/list?cityCode=371&pageNo=1&pageSize=20",
+    "short_evidence": [
+      "时间：2026/12/12 19:00",
+      "[郑州]郑州奥林匹克体育中心体育馆"
+    ],
+    "observation_type": "observed",
+    "operating_relevance_candidate": {
+      "review_priority": "priority_review",
+      "audience_scale": null,
+      "lodging_increment_grade": "unknown",
+      "revenue_impact": null
+    }
+  }
+]

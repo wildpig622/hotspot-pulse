@@ -1,0 +1,1375 @@
+{
+  "scope": "existing_88_candidates_future90",
+  "events_checked": 57,
+  "checks": [
+    {
+      "url": "https://sina.cn/news/detail/5367995331510509.html",
+      "event_ids": [
+        "p4_naying_xian"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "p4_naying_xian",
+          "start_at": "2026-12-26",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.thepaper.cn/newsDetail_forward_34452838",
+      "event_ids": [
+        "p4_xuliang_jinan"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "p4_xuliang_jinan",
+          "start_at": "2026-12-04",
+          "explicit_start_date_text_found": false,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5363780549610334.html",
+      "event_ids": [
+        "p4_laolang_tianjin"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "p4_laolang_tianjin",
+          "start_at": "2026-12-18",
+          "explicit_start_date_text_found": false,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.thepaper.cn/newsDetail_forward_34402452",
+      "event_ids": [
+        "p4_huyanbin_jinan"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "p4_huyanbin_jinan",
+          "start_at": "2026-12-19",
+          "explicit_start_date_text_found": false,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://news.enorth.com.cn/system/2026/09/03/059725246.shtml",
+      "event_ids": [
+        "p4_linzhixuan_tianjin"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "p4_linzhixuan_tianjin",
+          "start_at": "2026-12-31",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.ncectj.com/",
+      "event_ids": [
+        "p4_nj_tianjin"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "p4_nj_tianjin",
+          "start_at": "2027-01-30",
+          "explicit_start_date_text_found": false,
+          "date_conflict_previously_held": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.cmeshow.cn/",
+      "event_ids": [
+        "p4_industry_jinan"
+      ],
+      "status": "failed",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "error_type": "ValueError",
+      "reason": "robots_or_host_unavailable"
+    },
+    {
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_c9023da22f034149aa512e23fd1fc7ec.html",
+      "event_ids": [
+        "p4_jinan_civil_public"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "p4_jinan_civil_public",
+          "start_at": "2026-12-06",
+          "explicit_start_date_text_found": false,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5368771845818684.html",
+      "event_ids": [
+        "p4_yeshirong_extra"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "p4_yeshirong_extra",
+          "start_at": "2027-01-17",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://sfs.xjtu.edu.cn/info/1243/9348.htm",
+      "event_ids": [
+        "off_1cf212722b4c"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "off_1cf212722b4c",
+          "start_at": "2026-12-19",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://cmcs.chd.edu.cn/2026/1010/c8633a262954/page.htm",
+      "event_ids": [
+        "off_95ad746a19c1"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "off_95ad746a19c1",
+          "start_at": "2027-01-08",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202609/20260924/2293971512.html",
+      "event_ids": [
+        "off_4e9ff1b2d939"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "off_4e9ff1b2d939",
+          "start_at": "2026-12-19",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_2535c06993fc499b856e136e646c243a.html",
+      "event_ids": [
+        "off_29537fcfce98",
+        "off_43270b95cd9c"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "off_29537fcfce98",
+          "start_at": "2027-01-23",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "off_43270b95cd9c",
+          "start_at": "2027-01-30",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.flc.sdu.edu.cn/info/1150/23932.htm",
+      "event_ids": [
+        "off_230eef02680c"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "off_230eef02680c",
+          "start_at": "2026-12-11",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.tj.gov.cn/zmhd/hygqx/202610/t20261009_7390056.html",
+      "event_ids": [
+        "off_c920f35ea2ff"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "off_c920f35ea2ff",
+          "start_at": "2026-12-19",
+          "explicit_start_date_text_found": false,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.tj.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zkly/zk/202611/t20261103_7649185.html",
+      "event_ids": [
+        "off_04f5d5bcf753",
+        "off_7a191ac7f8bf"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "off_04f5d5bcf753",
+          "start_at": "2026-12-06",
+          "explicit_start_date_text_found": false,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "off_7a191ac7f8bf",
+          "start_at": "2026-12-05",
+          "explicit_start_date_text_found": false,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://eea.gd.gov.cn/tzgg/content/post_4982050.html",
+      "event_ids": [
+        "off_33d2d25d001c"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "off_33d2d25d001c",
+          "start_at": "2026-12-02",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.gxeea.cn/view/content_1013_33514.htm",
+      "event_ids": [
+        "off_b47878b2359d"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "off_b47878b2359d",
+          "start_at": "2026-11-28",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.ahzsks.cn/xysp/9197.htm",
+      "event_ids": [
+        "off_fd89bfbcdb5f"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "off_fd89bfbcdb5f",
+          "start_at": "2027-01-08",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml",
+      "event_ids": [
+        "national_holiday_2027_newyear",
+        "national_holiday_2027_spring"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "national_holiday_2027_newyear",
+          "start_at": "2027-01-01",
+          "explicit_start_date_text_found": false,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "national_holiday_2027_spring",
+          "start_at": "2027-02-05",
+          "explicit_start_date_text_found": false,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.motianlun.cn/show-detail/show-detail/6afe90e0a9ee1c00010d7b8d",
+      "event_ids": [
+        "reg_oner_xian_20261212"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "reg_oner_xian_20261212",
+          "start_at": "2026-12-12",
+          "explicit_start_date_text_found": false,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://xa.bendibao.com/xiuxian/20261019/154650.shtm",
+      "event_ids": [
+        "reg_capper_xian_20261212"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "reg_capper_xian_20261212",
+          "start_at": "2026-12-12",
+          "explicit_start_date_text_found": false,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://feng.ifeng.com/c/8xKUQoMcHdG",
+      "event_ids": [
+        "agent_suzhou_chenxiaochun_20261212",
+        "agent_suzhou_jackson_20270109"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "agent_suzhou_chenxiaochun_20261212",
+          "start_at": "2026-12-12",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "agent_suzhou_jackson_20270109",
+          "start_at": "2027-01-09",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://view.inews.qq.com/a/20260716A095ZU00",
+      "event_ids": [
+        "off_993027990338"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "off_993027990338",
+          "start_at": "2026-12-12",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=23&pageNo=1&pageSize=20",
+      "event_ids": [
+        "hp_99a9f825d63f7232"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "hp_99a9f825d63f7232",
+          "start_at": "2026-12-04",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=20&pageNo=1&pageSize=20",
+      "event_ids": [
+        "hp_02e965d6373da09b"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "hp_02e965d6373da09b",
+          "start_at": "2026-12-05",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=731&pageNo=1&pageSize=20",
+      "event_ids": [
+        "hp_69c67b8693850085"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "hp_69c67b8693850085",
+          "start_at": "2026-12-09",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=371&pageNo=1&pageSize=20",
+      "event_ids": [
+        "hp_97ec3a95b9a83c86",
+        "hp_bd5f073587379ff5"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "hp_97ec3a95b9a83c86",
+          "start_at": "2026-12-12",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "hp_bd5f073587379ff5",
+          "start_at": "2026-12-12",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.thepaper.cn/newsDetail_forward_34368865?commTag=true",
+      "event_ids": [
+        "spec_ac705bf337eb6f97",
+        "spec_f57d45cd3b68893a",
+        "spec_8b6939a39aba66ea",
+        "spec_7dcfb14451ec69fc",
+        "spec_881e6ff146b4add6",
+        "spec_59ac318ad1f5b48e",
+        "spec_f636944b7bf5c9eb",
+        "spec_dc8bb0c23faebcbc",
+        "spec_88c071ef21683114",
+        "spec_702573c1875b0975",
+        "spec_596adbfd25f59a40",
+        "spec_562cdb07455b6a31"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "spec_ac705bf337eb6f97",
+          "start_at": "2026-12-04",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "spec_f57d45cd3b68893a",
+          "start_at": "2026-12-11",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "spec_8b6939a39aba66ea",
+          "start_at": "2026-12-19",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "spec_7dcfb14451ec69fc",
+          "start_at": "2027-01-16",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "spec_881e6ff146b4add6",
+          "start_at": "2026-12-31",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "spec_59ac318ad1f5b48e",
+          "start_at": "2026-12-19",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "spec_f636944b7bf5c9eb",
+          "start_at": "2026-12-12",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "spec_dc8bb0c23faebcbc",
+          "start_at": "2026-12-04",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "spec_88c071ef21683114",
+          "start_at": "2026-12-19",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "spec_702573c1875b0975",
+          "start_at": "2026-12-31",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "spec_596adbfd25f59a40",
+          "start_at": "2027-01-23",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "spec_562cdb07455b6a31",
+          "start_at": "2026-12-11",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5369459272581623.html",
+      "event_ids": [
+        "spec_80c1dd4e409ddea5"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "spec_80c1dd4e409ddea5",
+          "start_at": "2026-12-31",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://news.chengdu.cn/2026/0922/6ab287d544deea573f279fb2.shtml",
+      "event_ids": [
+        "spec_48d929dd435d13ff"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "spec_48d929dd435d13ff",
+          "start_at": "2026-09-25",
+          "explicit_start_date_text_found": false,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://jshrss.jiangsu.gov.cn/art/2026/11/23/art_57266_11863579.html",
+      "event_ids": [
+        "spec_b2cc72abe7457ce2"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "spec_b2cc72abe7457ce2",
+          "start_at": "2026-12-05",
+          "explicit_start_date_text_found": false,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://news.chengdu.cn/2026/0625/6a3c855927964c1b4e1e472f.shtml",
+      "event_ids": [
+        "spec_929d9185e2b7e12b"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "spec_929d9185e2b7e12b",
+          "start_at": "2027-01-23",
+          "explicit_start_date_text_found": false,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.wuhan.gov.cn/hdjl/rdhy/202611/t20261118_2881739.shtml",
+      "event_ids": [
+        "spec_682aadcfcabbb108",
+        "spec_64e4d9a20f06b797"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "spec_682aadcfcabbb108",
+          "start_at": "2027-01-23",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "spec_64e4d9a20f06b797",
+          "start_at": "2027-01-30",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://jyj.shenyang.gov.cn/tzgg/202608/t20260828_5079694.html",
+      "event_ids": [
+        "spec_6e3a505d69a50572",
+        "spec_34458ff4f83288d2"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "spec_6e3a505d69a50572",
+          "start_at": "2027-01-15",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "spec_34458ff4f83288d2",
+          "start_at": "2027-01-22",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://jyj.fuzhou.gov.cn/zwgk/gzdt/202606/t20260626_5338548.htm",
+      "event_ids": [
+        "spec_2689fd716c6ecb94",
+        "spec_96686541e8134483"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "spec_2689fd716c6ecb94",
+          "start_at": "2027-01-28",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        },
+        {
+          "event_id": "spec_96686541e8134483",
+          "start_at": "2027-01-30",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://ori.hangzhou.com.cn/ornews/content/2026-09/03/content_9297510.htm",
+      "event_ids": [
+        "spec_3dcda7307c212ae4"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "spec_3dcda7307c212ae4",
+          "start_at": "2027-01-30",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.qhyyw.com/News/show.asp?id=77009",
+      "event_ids": [
+        "spec_4096a45b5cfc82b4"
+      ],
+      "status": "body_read",
+      "claims": "body_date_presence_check_only_not_manual_verification",
+      "events": [
+        {
+          "event_id": "spec_4096a45b5cfc82b4",
+          "start_at": "2027-01-20",
+          "explicit_start_date_text_found": true,
+          "date_conflict_previously_held": true
+        }
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "url": "https://sina.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:46.161183+00:00",
+      "role": "robots",
+      "http_status": 200,
+      "sha256": "aaff720e3d66244c0e66f69c2df72fcc4d34e1f2071f2fe59713056f526d9bfd",
+      "bytes": 341,
+      "status": "ok",
+      "decoded_bytes": 341
+    },
+    {
+      "url": "https://www.sina.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:46.162183+00:00",
+      "role": "robots",
+      "http_status": 200,
+      "sha256": "77206b3c0e43813b5a062cf9acd69898663a794082239fd61579280c921ac10a",
+      "bytes": 345,
+      "status": "ok",
+      "decoded_bytes": 345
+    },
+    {
+      "url": "https://www.thepaper.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:46.162183+00:00",
+      "role": "robots",
+      "http_status": 200,
+      "sha256": "a6b7b7f73db876183f9fa9d7bc0d02c06a9ccfa972bedc1163586a2bd76394cf",
+      "bytes": 56865,
+      "status": "ok",
+      "decoded_bytes": 56865
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5363780549610334.html",
+      "checked_at": "2026-12-01T02:42:47.162036+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "fdbd1ec10221ba670e792d0088820903dd7dff25b85ffb1f3a27c5cc98844ec3",
+      "bytes": 27277,
+      "status": "ok",
+      "decoded_bytes": 27277
+    },
+    {
+      "url": "https://sina.cn/news/detail/5367995331510509.html",
+      "checked_at": "2026-12-01T02:42:47.155742+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "ffb76089688ddce1e235cd7cddfdfdf6f87a350427a1ff187f62be8966af2488",
+      "bytes": 27865,
+      "status": "ok",
+      "decoded_bytes": 27865
+    },
+    {
+      "url": "https://www.thepaper.cn/newsDetail_forward_34452838",
+      "checked_at": "2026-12-01T02:42:47.162545+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "25ba39ab5a1cc8b2aed3aa115dbb14d7d080914316de2f7b933ce4f6669eed30",
+      "bytes": 45279,
+      "status": "ok",
+      "decoded_bytes": 45279
+    },
+    {
+      "url": "https://news.enorth.com.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:47.416913+00:00",
+      "role": "robots",
+      "http_status": 200,
+      "sha256": "2c0f76ae2d26f13dbdfc883e6814ac8b7d67f808fd3ab15f182b33327f72427f",
+      "bytes": 24,
+      "status": "ok",
+      "decoded_bytes": 24
+    },
+    {
+      "url": "https://www.cmeshow.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:47.673036+00:00",
+      "role": "robots",
+      "status": "failed",
+      "error_type": "URLError",
+      "http_status": null
+    },
+    {
+      "url": "https://jnhrss.jinan.gov.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:47.856732+00:00",
+      "role": "robots",
+      "http_status": 200,
+      "sha256": "2c002e5061a17b30c73a229becab2db766dcb359ce8fbccfff977bfc1358fb45",
+      "bytes": 76998,
+      "status": "ok",
+      "decoded_bytes": 76998
+    },
+    {
+      "url": "https://www.ncectj.com/robots.txt",
+      "checked_at": "2026-12-01T02:42:47.421782+00:00",
+      "role": "robots",
+      "http_status": 200,
+      "sha256": "adbd2ec356965f7e93329fdef92be705849451fbde82a7707c425ee8c336938d",
+      "bytes": 61888,
+      "status": "ok",
+      "decoded_bytes": 61888
+    },
+    {
+      "url": "https://www.thepaper.cn/newsDetail_forward_34402452",
+      "checked_at": "2026-12-01T02:42:48.158598+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "290d8f15b3824fb299b40d41f96343cd15047aee325404c9a18ec488bf0b95cb",
+      "bytes": 28497,
+      "status": "ok",
+      "decoded_bytes": 28497
+    },
+    {
+      "url": "https://news.enorth.com.cn/system/2026/09/03/059725246.shtml",
+      "checked_at": "2026-12-01T02:42:48.426808+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "e1a9af121a9a89e4d731af5d56d1b639615222a83649acb68ecff3a67b12e233",
+      "bytes": 45120,
+      "status": "ok",
+      "decoded_bytes": 45120
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5368771845818684.html",
+      "checked_at": "2026-12-01T02:42:48.673527+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "d3f74687b9a1ac37da705792da6162afb9ff2e5dff30924050bf20c6b8d4be91",
+      "bytes": 27406,
+      "status": "ok",
+      "decoded_bytes": 27406
+    },
+    {
+      "url": "https://sfs.xjtu.edu.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:48.877600+00:00",
+      "role": "robots",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404
+    },
+    {
+      "url": "https://cmcs.chd.edu.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:48.947297+00:00",
+      "role": "robots",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404
+    },
+    {
+      "url": "https://www.ncectj.com/",
+      "checked_at": "2026-12-01T02:42:48.419052+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "adbd2ec356965f7e93329fdef92be705849451fbde82a7707c425ee8c336938d",
+      "bytes": 61888,
+      "status": "ok",
+      "decoded_bytes": 61888
+    },
+    {
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_c9023da22f034149aa512e23fd1fc7ec.html",
+      "checked_at": "2026-12-01T02:42:48.865101+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "c00b5ca76d3c6590c4e341d21be5799041b1d23e7be04311e09406477cbd8bda",
+      "bytes": 29603,
+      "status": "ok",
+      "decoded_bytes": 29603
+    },
+    {
+      "url": "https://yz.chsi.com.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:49.148688+00:00",
+      "role": "robots",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404
+    },
+    {
+      "url": "https://www.jinan.gov.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:49.180968+00:00",
+      "role": "robots",
+      "http_status": 200,
+      "sha256": "fc14f6bebb16bf10e9d2df17e3be236194c17d9b648d470e6346232b0275447e",
+      "bytes": 227693,
+      "status": "ok",
+      "decoded_bytes": 227693
+    },
+    {
+      "url": "https://sfs.xjtu.edu.cn/info/1243/9348.htm",
+      "checked_at": "2026-12-01T02:42:49.874430+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "a418c6c08cb9c101ebd024f603c0e22e51e4ad63d94c23e1ce883015ee4ce5f0",
+      "bytes": 49066,
+      "status": "ok",
+      "decoded_bytes": 49066
+    },
+    {
+      "url": "https://cmcs.chd.edu.cn/2026/1010/c8633a262954/page.htm",
+      "checked_at": "2026-12-01T02:42:49.953875+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "6bbeccff4614a794ce39e70bc809be827deb9e4b86978687bd016304ac318588",
+      "bytes": 50977,
+      "status": "ok",
+      "decoded_bytes": 50977
+    },
+    {
+      "url": "https://www.flc.sdu.edu.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:49.972077+00:00",
+      "role": "robots",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404
+    },
+    {
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202609/20260924/2293971512.html",
+      "checked_at": "2026-12-01T02:42:50.162596+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "d7bb1e5942bccdc28ab9c8367ecf581777910927b2710adf9af65eb6c5e3f227",
+      "bytes": 32789,
+      "status": "ok",
+      "decoded_bytes": 32789
+    },
+    {
+      "url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_2535c06993fc499b856e136e646c243a.html",
+      "checked_at": "2026-12-01T02:42:50.183195+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "aa4a3b6112a06e848dd406e3e83ced32ddb5116cf9a3539b1509a3680ba7f0a1",
+      "bytes": 9723,
+      "status": "ok",
+      "decoded_bytes": 9723
+    },
+    {
+      "url": "https://www.tj.gov.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:50.095490+00:00",
+      "role": "robots",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404
+    },
+    {
+      "url": "https://eea.gd.gov.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:50.457688+00:00",
+      "role": "robots",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404
+    },
+    {
+      "url": "https://www.flc.sdu.edu.cn/info/1150/23932.htm",
+      "checked_at": "2026-12-01T02:42:50.973053+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "7f6e9f2d2b39b731a85322090eb0035998c130d43b5f7b17c4b070bbde3b3624",
+      "bytes": 27139,
+      "status": "ok",
+      "decoded_bytes": 27139
+    },
+    {
+      "url": "https://www.gxeea.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:51.216468+00:00",
+      "role": "robots",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404
+    },
+    {
+      "url": "https://www.tj.gov.cn/zmhd/hygqx/202610/t20261009_7390056.html",
+      "checked_at": "2026-12-01T02:42:51.099048+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "e2409b38eb07e5d38f40360bed7a6ddce05cf303dbd66edc8e154eda806a6fb1",
+      "bytes": 145225,
+      "status": "ok",
+      "decoded_bytes": 145225
+    },
+    {
+      "url": "https://eea.gd.gov.cn/tzgg/content/post_4982050.html",
+      "checked_at": "2026-12-01T02:42:51.457329+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "5daccaeb06d62214e296ae059f922a718ee60b55cda663c90edb20bec39d61d1",
+      "bytes": 12932,
+      "status": "ok",
+      "decoded_bytes": 12932
+    },
+    {
+      "url": "https://chinajob.mohrss.gov.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:51.769435+00:00",
+      "role": "robots",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404
+    },
+    {
+      "url": "https://www.ahzsks.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:51.742173+00:00",
+      "role": "robots",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404
+    },
+    {
+      "url": "https://www.gxeea.cn/view/content_1013_33514.htm",
+      "checked_at": "2026-12-01T02:42:52.222717+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "01b5d68b897b597f69e20239e294599cc723b803f7fe79c28517a14eaff1cb28",
+      "bytes": 30437,
+      "status": "ok",
+      "decoded_bytes": 30437
+    },
+    {
+      "url": "https://www.motianlun.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:52.393874+00:00",
+      "role": "robots",
+      "http_status": 200,
+      "sha256": "258e48f3c22795756b5c4616be3dd8071b1ca8b8f5970ad240e4443300744cdf",
+      "bytes": 107,
+      "status": "ok",
+      "decoded_bytes": 107
+    },
+    {
+      "url": "https://www.tj.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zkly/zk/202611/t20261103_7649185.html",
+      "checked_at": "2026-12-01T02:42:52.086657+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "a0eca577fbc80ff135cb0924a45a411a8c485861d3de339daf0d78f17034622b",
+      "bytes": 167206,
+      "status": "ok",
+      "decoded_bytes": 167206
+    },
+    {
+      "url": "https://xa.bendibao.com/robots.txt",
+      "checked_at": "2026-12-01T02:42:52.782027+00:00",
+      "role": "robots",
+      "http_status": 202,
+      "sha256": "dda5befaa387dad01c8901c8f05a2879cb77a395abab8719a844ea57ca2f5c33",
+      "bytes": 815,
+      "status": "ok",
+      "decoded_bytes": 815
+    },
+    {
+      "url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml",
+      "checked_at": "2026-12-01T02:42:52.761287+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "a971098b8dee28252556ae82b95b6ef7825c1e9380108d5139ecdf66071a938e",
+      "bytes": 26004,
+      "status": "ok",
+      "decoded_bytes": 26004
+    },
+    {
+      "url": "https://feng.ifeng.com/robots.txt",
+      "checked_at": "2026-12-01T02:42:52.926161+00:00",
+      "role": "robots",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404
+    },
+    {
+      "url": "https://www.ahzsks.cn/xysp/9197.htm",
+      "checked_at": "2026-12-01T02:42:52.752014+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "4d80fa2b550e5554ef80fb15f52378e263b1f5992dafcd92c4b10698aacb46dd",
+      "bytes": 57557,
+      "status": "ok",
+      "decoded_bytes": 57557
+    },
+    {
+      "url": "https://www.motianlun.cn/show-detail/show-detail/6afe90e0a9ee1c00010d7b8d",
+      "checked_at": "2026-12-01T02:42:53.391863+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "69fb09c6bd6b82b639474077521fc2681b79b2b900a5a0ec66345cdce8b5eb92",
+      "bytes": 5546,
+      "status": "ok",
+      "decoded_bytes": 5546
+    },
+    {
+      "url": "https://view.inews.qq.com/robots.txt",
+      "checked_at": "2026-12-01T02:42:53.425781+00:00",
+      "role": "robots",
+      "http_status": 200,
+      "sha256": "4280a366845638ee53dca7ad054477f806e06652dcc7f2ddc7051175e1dcb96a",
+      "bytes": 349,
+      "status": "ok",
+      "decoded_bytes": 349
+    },
+    {
+      "url": "https://www.showstart.com/robots.txt",
+      "checked_at": "2026-12-01T02:42:53.547319+00:00",
+      "role": "robots",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404
+    },
+    {
+      "url": "https://xa.bendibao.com/xiuxian/20261019/154650.shtm",
+      "checked_at": "2026-12-01T02:42:53.780341+00:00",
+      "role": "source",
+      "http_status": 202,
+      "sha256": "664fbdf4d889151cd49112ac6fa041071b97830d19f2d32c6970f95b8cb538b5",
+      "bytes": 815,
+      "status": "ok",
+      "decoded_bytes": 815
+    },
+    {
+      "url": "https://feng.ifeng.com/c/8xKUQoMcHdG",
+      "checked_at": "2026-12-01T02:42:53.917388+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "6a85be356442e4d440fc7d6c6a4242f90754172b9d2aafc001231c1bd8ebd4a1",
+      "bytes": 50466,
+      "status": "ok",
+      "decoded_bytes": 50466
+    },
+    {
+      "url": "https://view.inews.qq.com/a/20260716A095ZU00",
+      "checked_at": "2026-12-01T02:42:54.429593+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "4fb1c4cb99ea7247d3b8c4915a1fc0e47fa929979b1f9584668813b350173884",
+      "bytes": 447383,
+      "status": "ok",
+      "decoded_bytes": 447383
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=23&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:54.548872+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "73c45ba847286d7f313ed8fb6972758738d1448a6f3a2dbd8d3d1e12c8d1ff25",
+      "bytes": 96535,
+      "status": "ok",
+      "decoded_bytes": 96535
+    },
+    {
+      "url": "https://www.thepaper.cn/newsDetail_forward_34368865?commTag=true",
+      "checked_at": "2026-12-01T02:42:55.919538+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "f69dfbc758a0a84d0751fcb858c61f2905b5e7dd5112374e21ba8732b4022111",
+      "bytes": 76955,
+      "status": "ok",
+      "decoded_bytes": 76955
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5369459272581623.html",
+      "checked_at": "2026-12-01T02:42:56.225268+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "aa640f5ee6bb42e3016b56a57dbcd91a7e49c05759eea72fee0739b91c573322",
+      "bytes": 47095,
+      "status": "ok",
+      "decoded_bytes": 47095
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=20&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:55.919538+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "ff18731dcad12584f4be33d90bce065b54dde7473c611b8421c5b01cf3972e33",
+      "bytes": 98980,
+      "status": "ok",
+      "decoded_bytes": 98980
+    },
+    {
+      "url": "https://news.chengdu.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:56.508740+00:00",
+      "role": "robots",
+      "http_status": 200,
+      "sha256": "3c83b9b02b1943d9547d9362274c415a818bde7aca05b6edcf25ff63ccc374a9",
+      "bytes": 4702,
+      "status": "ok",
+      "decoded_bytes": 4702
+    },
+    {
+      "url": "https://jshrss.jiangsu.gov.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:56.736696+00:00",
+      "role": "robots",
+      "http_status": 200,
+      "sha256": "2c3c9b849f899bcbe64632374d81d10c2cb4076347ee809254915c67e27699e4",
+      "bytes": 544,
+      "status": "ok",
+      "decoded_bytes": 544
+    },
+    {
+      "url": "https://news.chengdu.cn/2026/0922/6ab287d544deea573f279fb2.shtml",
+      "checked_at": "2026-12-01T02:42:57.517204+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "507fbd915d75007c89041992c70894aabff33937b1ace32d1f9733c4ac12865f",
+      "bytes": 17416,
+      "status": "ok",
+      "decoded_bytes": 17416
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=731&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:56.925345+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "40e17ddc399ca82988cc1cea6c287fdd2eb09796bdeb5e575045a2b58cfa00a9",
+      "bytes": 96275,
+      "status": "ok",
+      "decoded_bytes": 96275
+    },
+    {
+      "url": "https://jshrss.jiangsu.gov.cn/art/2026/11/23/art_57266_11863579.html",
+      "checked_at": "2026-12-01T02:42:57.728619+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "441365f93d30d91fb5c0fd835a96c4b7173fe3f1210f05e98169783106d91fbf",
+      "bytes": 27487,
+      "status": "ok",
+      "decoded_bytes": 27487
+    },
+    {
+      "url": "https://jyj.shenyang.gov.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:58.028494+00:00",
+      "role": "robots",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404
+    },
+    {
+      "url": "https://www.wuhan.gov.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:57.978779+00:00",
+      "role": "robots",
+      "http_status": 200,
+      "sha256": "fc2ac7240157edd84bdedff7484d05ede7b6e3d386c1081c83b2665a91d58aea",
+      "bytes": 204561,
+      "status": "ok",
+      "decoded_bytes": 204561
+    },
+    {
+      "url": "https://news.chengdu.cn/2026/0625/6a3c855927964c1b4e1e472f.shtml",
+      "checked_at": "2026-12-01T02:42:58.512032+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "34b7f155a8fa5a0be4824d4cc7308f9b382e39b68a2a83f776f4517b93d0b15b",
+      "bytes": 15690,
+      "status": "ok",
+      "decoded_bytes": 15690
+    },
+    {
+      "url": "https://jyj.fuzhou.gov.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:58.846441+00:00",
+      "role": "robots",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404
+    },
+    {
+      "url": "https://www.wuhan.gov.cn/hdjl/rdhy/202611/t20261118_2881739.shtml",
+      "checked_at": "2026-12-01T02:42:58.987740+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "378065207b8088940c68176a83606b712d56e834a8688c22518fcf61657114b2",
+      "bytes": 109566,
+      "status": "ok",
+      "decoded_bytes": 109566
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=371&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:57.978779+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "6eba422692cb9afc44d15aa6f1b2248a6a79e6ecbd468a783477a7788bc592f6",
+      "bytes": 96995,
+      "status": "ok",
+      "decoded_bytes": 96995
+    },
+    {
+      "url": "https://ori.hangzhou.com.cn/robots.txt",
+      "checked_at": "2026-12-01T02:42:59.175243+00:00",
+      "role": "robots",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404
+    },
+    {
+      "url": "https://jyj.shenyang.gov.cn/tzgg/202608/t20260828_5079694.html",
+      "checked_at": "2026-12-01T02:42:59.037528+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "0cbdadf1b9ead8f5042b0c36249da4a35aba33bff23772f47d5c45d2a561f6a0",
+      "bytes": 18213,
+      "status": "ok",
+      "decoded_bytes": 18213
+    },
+    {
+      "url": "https://www.qhyyw.com/robots.txt",
+      "checked_at": "2026-12-01T02:42:59.250276+00:00",
+      "role": "robots",
+      "http_status": 200,
+      "sha256": "c76f43981e6e90634aa5896f7feaffddb103ab0347ec06c9652b86d2fd5cc778",
+      "bytes": 340,
+      "status": "ok",
+      "decoded_bytes": 340
+    },
+    {
+      "url": "https://jyj.fuzhou.gov.cn/zwgk/gzdt/202606/t20260626_5338548.htm",
+      "checked_at": "2026-12-01T02:42:59.848468+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "a1980e1d8f6945c285be23a607662f8631fce288f78888089f120faaab97cb31",
+      "bytes": 35602,
+      "status": "ok",
+      "decoded_bytes": 35602
+    },
+    {
+      "url": "https://ori.hangzhou.com.cn/ornews/content/2026-09/03/content_9297510.htm",
+      "checked_at": "2026-12-01T02:43:00.171057+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "bd2b5c174e65b30223ff14178c050d32216b5f0e14e4060b61ec76fa43503e96",
+      "bytes": 41601,
+      "status": "ok",
+      "decoded_bytes": 41601
+    },
+    {
+      "url": "https://www.qhyyw.com/News/show.asp?id=77009",
+      "checked_at": "2026-12-01T02:43:00.250646+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "ca69e235a0c768ebc01bd5991e4c31b6fde9e2f7f565c9173706b1a6c2a5130f",
+      "bytes": 25621,
+      "status": "ok",
+      "decoded_bytes": 25621
+    }
+  ],
+  "review_status_changes": 0,
+  "missing_text_does_not_cancel": true
+}

@@ -1,0 +1,82 @@
+{
+  "observed_at": "2026-12-01T02:59:01.224818+00:00",
+  "baseline": {
+    "identities": 88,
+    "observations": 117
+  },
+  "final": {
+    "identities": 106,
+    "observations": 177,
+    "review_statuses": {
+      "pending": 106
+    },
+    "future90_events": 66,
+    "future90_priority": 59,
+    "future365_calendar": 99,
+    "intelligence": 6,
+    "cities_with_local_dated90": 22,
+    "cities_with_destination_dated90": 19
+  },
+  "increment": {
+    "automatically_discovered_new_identities": 14,
+    "targeted_supplements": 4,
+    "observations_added": 60
+  },
+  "preservation": {
+    "all_88_ids": true,
+    "all_117_observation_ids": true,
+    "all_prior_review_statuses": true,
+    "v1_v2_byte_exact": true
+  },
+  "live_rounds": [
+    {
+      "at": "2026-12-01T02:41:27.412382+00:00",
+      "candidates": 28,
+      "new": 14,
+      "reobserved": 14,
+      "seconds": 68.312,
+      "requests": 63,
+      "source_http_requests": 59,
+      "download_bytes": 5330564,
+      "all_configured_sources_ok": true
+    },
+    {
+      "at": "2026-12-01T02:43:12.326363+00:00",
+      "candidates": 28,
+      "new": 0,
+      "reobserved": 28,
+      "seconds": 68.219,
+      "requests": 63,
+      "source_http_requests": 59,
+      "download_bytes": 5277926,
+      "all_configured_sources_ok": true
+    }
+  ],
+  "stability": "two_runs_only_not_long_term_SLA",
+  "lifecycle_evidence": {
+    "new_and_repeat": "actual_live_runs",
+    "status_change": "controlled_regression_only_no_real_change_observed",
+    "expiry": "controlled_clock_advance_not_wall_clock_claim",
+    "failure_retention": "controlled_timeout_and_real_recheck_failure",
+    "not_seen": "retained_no_cancellation_inference"
+  },
+  "cost": {
+    "paid_calls": 0,
+    "automatic_search_calls": 0,
+    "search_provider_retry_after_prior_429": 0,
+    "external_model_calls": 0,
+    "currency_spend": 0,
+    "session_assisted_search": "separate_not_unattended_adapter",
+    "scheduler_current": "08:00,16:00 Asia/Shanghai",
+    "approx_adapter_daily_seconds_at_two_runs": 136.531
+  },
+  "payload_bytes": {
+    "calendar.json": 100174,
+    "changes.json": 88080,
+    "focus.json": 91731,
+    "intelligence.json": 6647,
+    "national-status.json": 39149,
+    "state.json": 252994,
+    "status.json": 944
+  }
+}

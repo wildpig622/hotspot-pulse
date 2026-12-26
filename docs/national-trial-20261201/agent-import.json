@@ -1,0 +1,81 @@
+{
+  "schema_version": "agent-import-1",
+  "data": [
+    {
+      "event_id": "trial_guiyang_huangxiaoyun_20261231",
+      "event_name": "黄霄雲2026宇宙无敌号2.0贵阳演唱会",
+      "event_type": "concert",
+      "city_name": "贵阳市",
+      "scope_level": "city",
+      "venue_name": "贵阳体育馆",
+      "start_at": "2026-12-31",
+      "end_at": "2027-01-01",
+      "source_url": "https://www.sina.cn/news/detail/5367666694160978.html",
+      "short_evidence": [
+        "演出时间：2026/12/31 20:00-2027/1/1 00:00",
+        "演出场馆：贵阳体育馆"
+      ],
+      "observed_at": "2026-12-01T02:51:36.372369+00:00",
+      "source_published_at": "2026-11-21",
+      "observation_type": "announced",
+      "discovery_lane": "targeted_supplement"
+    },
+    {
+      "event_id": "trial_haerbin_powerstation_20261205",
+      "event_name": "2026动力火车一路向前哈尔滨演唱会",
+      "event_type": "concert",
+      "city_name": "哈尔滨市",
+      "scope_level": "city",
+      "venue_name": "哈尔滨国际会展中心亚冬馆(BC厅)",
+      "start_at": "2026-12-05",
+      "end_at": "2026-12-05",
+      "source_url": "https://www.dahepiao.com/news1/yanchu/20261119551970.html",
+      "short_evidence": [
+        "时间：2026-12-05 周六 19:30",
+        "地点：哈尔滨国际会展中心亚冬馆(BC厅)"
+      ],
+      "observed_at": "2026-12-01T02:51:36.372369+00:00",
+      "source_published_at": "2026-11-19",
+      "observation_type": "announced",
+      "discovery_lane": "targeted_supplement"
+    },
+    {
+      "event_id": "trial_nanchang_perfectworld_20261212",
+      "event_name": "完美世界·IN NC南昌演唱会",
+      "event_type": "concert",
+      "city_name": "南昌市",
+      "scope_level": "city",
+      "venue_name": "南昌国际体育中心体育场",
+      "start_at": "2026-12-12",
+      "end_at": "2026-12-12",
+      "source_url": "https://feng.ifeng.com/c/8y9rnIiO327",
+      "short_evidence": [
+        "2026年12月12日（周六）19:30",
+        "南昌市 | 南昌国际体育中心体育场"
+      ],
+      "observed_at": "2026-12-01T02:51:36.372369+00:00",
+      "source_published_at": "2026-11-18",
+      "observation_type": "announced",
+      "discovery_lane": "targeted_supplement"
+    },
+    {
+      "event_id": "trial_hefei_oner_20261226",
+      "event_name": "ONER极尽声色巡回演唱会合肥站",
+      "event_type": "concert",
+      "city_name": "合肥市",
+      "scope_level": "city",
+      "venue_name": "合肥少荃体育中心体育馆",
+      "start_at": "2026-12-26",
+      "end_at": "2026-12-26",
+      "source_url": "https://www.dahepiao.com/news1/yanchu/20261130552395.html",
+      "short_evidence": [
+        "时间：2026-12-26 周六 19:00",
+        "地点：合肥少荃体育中心体育馆"
+      ],
+      "observed_at": "2026-12-01T02:51:36.372369+00:00",
+      "source_published_at": "2026-11-30",
+      "observation_type": "announced",
+      "discovery_lane": "targeted_supplement"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "base_commit": "b88fd77ce2a7d7ccaf6c242021cc847f5eead049",
+  "previous_identities": 47,
+  "preserved_identities": 47,
+  "previous_observations": 76,
+  "all_old_observations_preserved": true,
+  "new_identities": 41,
+  "total_identities": 88,
+  "calendar": 81,
+  "intelligence": 6,
+  "observations": 117,
+  "import_rows": 41,
+  "contributions_by_lane": {
+    "automatic": 9,
+    "human_assisted": 31,
+    "targeted_supplement": 1
+  },
+  "old_cities_with_dated": 9,
+  "new_cities_with_dated": 18,
+  "new_cities_with_destination_dated": 17,
+  "previous_zero_cities_filled": [
+    "成都市",
+    "南京市",
+    "杭州市",
+    "武汉市",
+    "深圳市",
+    "沈阳市",
+    "南宁市",
+    "厦门市",
+    "金华市"
+  ],
+  "remaining_zero_cities": [
+    "南昌市",
+    "贵阳市",
+    "哈尔滨市",
+    "洛阳市",
+    "珠海市",
+    "昆明市",
+    "徐州市",
+    "合肥市",
+    "德阳市",
+    "遂宁市",
+    "兰州市"
+  ],
+  "column_slots": 145,
+  "verified_specific_column_slots": 8,
+  "search_calls": 15,
+  "free_search_rate_limited": true,
+  "paid_services": 0,
+  "production_modified": false,
+  "review_status_promotions": 0,
+  "v1_v2_exact_bytes_preserved": true,
+  "assembly_seconds": 0.375,
+  "discovery_rate": "NOT_ACCEPTED_NO_BLIND_DENOMINATOR",
+  "release_recommendation": "NO_GO_FOR_COMPLETE_NATIONAL_COVERAGE",
+  "duplicates": [],
+  "source_roles": {
+    "stadium": {
+      "slots": 29,
+      "specific_columns": 1
+    },
+    "convention": {
+      "slots": 29,
+      "specific_columns": 0
+    },
+    "exam_education": {
+      "slots": 29,
+      "specific_columns": 5
+    },
+    "tourism": {
+      "slots": 29,
+      "specific_columns": 0
+    },
+    "university": {
+      "slots": 29,
+      "specific_columns": 2
+    }
+  },
+  "source_directory_status_counts": {
+    "unresolved": 33,
+    "specific_column_not_verified": 100,
+    "specific_column_content_read": 8,
+    "document_only_column_not_confirmed": 4
+  },
+  "source_stability": "single_run_availability_only_not_long_term_stability",
+  "tests": {
+    "python_full_before_added_evidence_assertions": 184,
+    "specialist_tests_after_evidence_assertions": 6,
+    "node": 36,
+    "result": "PASS"
+  }
+}

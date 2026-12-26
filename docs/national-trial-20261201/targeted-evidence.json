@@ -1,0 +1,35 @@
+{
+  "lane": "targeted_supplement",
+  "automatic_success_credit": false,
+  "verification": "public_body_evidence_review_not_verified_status",
+  "items": [
+    {
+      "event_id": "trial_guiyang_huangxiaoyun_20261231",
+      "primary_url": "https://www.sina.cn/news/detail/5367666694160978.html",
+      "secondary_url": "https://www.motianlun.cn/show-detail/show-detail/6b012a07c9256d00015c90e7?showId=6b012a07c9256d00015c90e7",
+      "scope": "cross_midnight_explicit",
+      "body_read": true
+    },
+    {
+      "event_id": "trial_haerbin_powerstation_20261205",
+      "primary_url": "https://www.dahepiao.com/news1/yanchu/20261119551970.html",
+      "secondary_url": "https://www.dahepiao.com/yanchupiaowu1/ych/20261023550830.html",
+      "body_read": true,
+      "authority": "ticketing_reporting_not_organizer"
+    },
+    {
+      "event_id": "trial_nanchang_perfectworld_20261212",
+      "primary_url": "https://feng.ifeng.com/c/8y9rnIiO327",
+      "body_read": true,
+      "independent_primary_confirmation": "not_completed"
+    },
+    {
+      "event_id": "trial_hefei_oner_20261226",
+      "primary_url": "https://www.sina.cn/news/detail/5369491921043809.html",
+      "secondary_url": "https://www.dahepiao.com/news1/yanchu/20261130552395.html",
+      "body_read": true,
+      "year_crosscheck": "secondary_explicit_2026_12_26",
+      "secondary_access": "search_service_full_text_available_direct_open_cache_miss"
+    }
+  ]
+}
