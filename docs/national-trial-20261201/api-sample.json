@@ -1,0 +1,198 @@
+{
+  "calendar": {
+    "meta": {
+      "schema_version": "business-1",
+      "generated_at": "2026-12-01T02:58:57.126563+00:00",
+      "default_days": 90,
+      "horizon_days": 365,
+      "last_observed_at": "2026-12-01T02:51:36.372369+00:00",
+      "collection_ok": true,
+      "search_mode": "manual_agent_import",
+      "official_rows_not_adapted": 0,
+      "bootstrap_applied_this_build": false,
+      "gaps": [
+        "搜索尚非无人值守服务；需人工触发检索并导入",
+        "经营城市和类别覆盖不完整；全国考试不代表当地考点",
+        "日期冲突不进入日历；候选未经人工核验"
+      ],
+      "national_updates": {
+        "attempted_at": "2026-12-01T02:43:12.326363+00:00",
+        "all_sources_ok": true,
+        "candidate_rows": 28,
+        "new_identities": 0,
+        "reobserved_identities": 28,
+        "failure_policy": "retain_previous_state"
+      }
+    },
+    "data": [
+      {
+        "event_id": "spec_48d929dd435d13ff",
+        "review_status": "pending",
+        "first_seen_at": "2026-12-01T02:21:13.211670+00:00",
+        "event_name": "成都非遗灯会2026至2027",
+        "event_type": "festival",
+        "city_name": "成都市",
+        "scope_level": "city",
+        "venue_name": "成都国际非遗博览园",
+        "start_at": "2026-09-25",
+        "end_at": "2027-02-25",
+        "last_observed_at": "2026-12-01T02:21:13.211670+00:00",
+        "source_url": "https://news.chengdu.cn/2026/0922/6ab287d544deea573f279fb2.shtml",
+        "short_evidence": [
+          "灯会将持续至2027年2月25日"
+        ],
+        "observation_type": "observed",
+        "operating_relevance_candidate": {
+          "review_priority": "unknown",
+          "audience_scale": null,
+          "lodging_increment_grade": "unknown",
+          "revenue_impact": null
+        },
+        "source_presence": "retained_until_explicit_change"
+      },
+      {
+        "event_id": "off_b47878b2359d",
+        "review_status": "pending",
+        "first_seen_at": "2026-12-01T01:50:33.655888+00:00",
+        "event_name": "广西2027年普通高校招生艺术类专业全区统一考试温馨提示",
+        "event_type": "exam",
+        "scope_level": "province",
+        "start_at": "2026-11-28",
+        "end_at": "2026-12-11",
+        "sessions": [
+          {
+            "start_at": "2026-11-28",
+            "end_at": "2026-12-11"
+          }
+        ],
+        "last_observed_at": "2026-12-01T01:50:33.655888+00:00",
+        "source_url": "https://www.gxeea.cn/view/content_1013_33514.htm",
+        "short_evidence": [
+          "我区2027年普通高校招生艺术类专业全区统一考试（以下简称全区艺术统考）将于2026年11月28日至12月11日举行，自治区招生考试院提醒各位考生："
+        ],
+        "observation_type": "observed",
+        "operating_relevance_candidate": {
+          "review_priority": "scope_review",
+          "audience_scale": null,
+          "lodging_increment_grade": "unknown",
+          "revenue_impact": null
+        },
+        "source_presence": "retained_until_explicit_change"
+      }
+    ]
+  },
+  "focus": {
+    "meta": {
+      "schema_version": "business-1",
+      "generated_at": "2026-12-01T02:58:57.126563+00:00",
+      "default_days": 90,
+      "horizon_days": 365,
+      "last_observed_at": "2026-12-01T02:51:36.372369+00:00",
+      "collection_ok": true,
+      "search_mode": "manual_agent_import",
+      "official_rows_not_adapted": 0,
+      "bootstrap_applied_this_build": false,
+      "gaps": [
+        "搜索尚非无人值守服务；需人工触发检索并导入",
+        "经营城市和类别覆盖不完整；全国考试不代表当地考点",
+        "日期冲突不进入日历；候选未经人工核验"
+      ],
+      "national_updates": {
+        "attempted_at": "2026-12-01T02:43:12.326363+00:00",
+        "all_sources_ok": true,
+        "candidate_rows": 28,
+        "new_identities": 0,
+        "reobserved_identities": 28,
+        "failure_policy": "retain_previous_state"
+      }
+    },
+    "data": [
+      {
+        "event_id": "hp_99a9f825d63f7232",
+        "review_status": "pending",
+        "first_seen_at": "2026-12-01T01:59:04Z",
+        "event_name": "2026-2027赛季 全国男子篮球联赛(NBL)重庆巴南赛区（票务所列开始日，结束日期待复核）",
+        "event_type": "sports",
+        "city_name": "重庆市",
+        "scope_level": "city",
+        "venue_name": "华熙LIVE·鱼洞·篮球馆",
+        "start_at": "2026-12-04",
+        "end_at": "2026-12-04",
+        "sessions": [
+          {
+            "start_at": "2026-12-04",
+            "end_at": "2026-12-04"
+          }
+        ],
+        "last_observed_at": "2026-12-01T01:59:04Z",
+        "source_url": "https://www.showstart.com/event/list?cityCode=23&pageNo=1&pageSize=20",
+        "short_evidence": [
+          "时间：2026/12/04 20:00",
+          "[重庆]华熙LIVE·鱼洞·篮球馆"
+        ],
+        "observation_type": "observed",
+        "operating_relevance_candidate": {
+          "review_priority": "priority_review",
+          "audience_scale": null,
+          "lodging_increment_grade": "unknown",
+          "revenue_impact": null
+        },
+        "source_presence": "retained_until_explicit_change"
+      },
+      {
+        "event_id": "p4_xuliang_jinan",
+        "review_status": "pending",
+        "first_seen_at": "2026-11-27T02:04:24Z",
+        "event_name": "徐良时间折叠济南站",
+        "event_type": "concert",
+        "city_name": "济南市",
+        "scope_level": "city",
+        "venue_name": "济南奥林匹克体育中心体育馆",
+        "start_at": "2026-12-04",
+        "end_at": "2026-12-06",
+        "last_observed_at": "2026-11-27T03:01:45Z",
+        "source_url": "https://www.thepaper.cn/newsDetail_forward_34452838",
+        "short_evidence": [
+          "徐良2026“时间折叠”巡回演唱会",
+          "12月4日、5日、6日连续三晚",
+          "济南奥林匹克体育中心体育馆"
+        ],
+        "observation_type": "observed",
+        "sessions": [
+          "2026-12-04",
+          "2026-12-05",
+          "2026-12-06"
+        ],
+        "date_review_required": false,
+        "operating_relevance_candidate": {
+          "review_priority": "priority_review",
+          "audience_scale": null,
+          "lodging_increment_grade": "unknown",
+          "revenue_impact": null
+        },
+        "source_presence": "retained_until_explicit_change"
+      }
+    ]
+  },
+  "national_status_sample": {
+    "attempted_at": "2026-12-01T02:43:12.326363+00:00",
+    "candidate_rows": 28,
+    "rejected_rows": 0,
+    "paid_calls": 0,
+    "search_calls": 0,
+    "all_sources_ok": true,
+    "failure_policy": "retain_previous_state",
+    "long_term_stability": "not_claimed",
+    "enabled": true,
+    "attempted": true,
+    "new_identities": 0,
+    "reobserved_identities": 28,
+    "event_count": 102,
+    "round": 5,
+    "elapsed_seconds": 68.219,
+    "real_network": true,
+    "independent_reader": true,
+    "isolation_round_label": 5,
+    "final_version_round": 2
+  }
+}

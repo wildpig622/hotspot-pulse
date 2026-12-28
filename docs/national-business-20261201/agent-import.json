@@ -1,0 +1,451 @@
+{
+  "schema_version": "agent-import-1",
+  "data": [
+    {
+      "event_id": "off_4e9ff1b2d939",
+      "event_name": "教育部部署2027年全国硕士研究生考试招生工作",
+      "event_type": "exam",
+      "scope_level": "national",
+      "sessions": [
+        {
+          "start_at": "2026-12-19",
+          "end_at": "2026-12-20"
+        }
+      ],
+      "start_at": "2026-12-19",
+      "end_at": "2026-12-20",
+      "source_url": "https://yz.chsi.com.cn/kyzx/jybzc/202609/20260924/2293971512.html",
+      "observed_at": "2026-12-01T01:50:33.655888+00:00",
+      "observation_type": "observed",
+      "short_evidence": [
+        "《规定》明确，2027年全国硕士研究生招生初试时间为2026年12月19日至20日。报名时间为2026年10月15日至10月24日（预报名时间为2026年10月9日至10月12日，相关工作安排由各省级教育招生考试机构确定并公布），每日9:00—22:00。“中国研究生招生信"
+      ]
+    },
+    {
+      "event_id": "off_230eef02680c",
+      "event_name": "区域国别研究与国家语言能力建设学术研讨会二号通知-山东大学外国语学院",
+      "event_type": "conference",
+      "city_name": "济南市",
+      "scope_level": "organizer",
+      "sessions": [
+        {
+          "start_at": "2026-12-11",
+          "end_at": "2026-12-13"
+        }
+      ],
+      "start_at": "2026-12-11",
+      "end_at": "2026-12-13",
+      "source_url": "https://www.flc.sdu.edu.cn/info/1150/23932.htm",
+      "observed_at": "2026-12-01T01:50:33.655888+00:00",
+      "observation_type": "observed",
+      "short_evidence": [
+        "为深化区域国别研究与国家语言能力建设的交叉对话，推动新时代语言文字事业高质量发展，山东大学联合中国传媒大学拟于2026年12月11日至13日在山东济南举办“区域国别研究与国家语言能力建设”学术研讨会。"
+      ]
+    },
+    {
+      "event_id": "off_33d2d25d001c",
+      "event_name": "广东省教育考试院关于广东省2027年普通高校招生艺术类专业省统考考试时间安排的通知 广东省教育考试院",
+      "event_type": "exam",
+      "scope_level": "province",
+      "sessions": [
+        {
+          "start_at": "2026-12-02",
+          "end_at": "2026-12-08"
+        }
+      ],
+      "start_at": "2026-12-02",
+      "end_at": "2026-12-08",
+      "source_url": "https://eea.gd.gov.cn/tzgg/content/post_4982050.html",
+      "observed_at": "2026-12-01T01:50:33.655888+00:00",
+      "observation_type": "observed",
+      "short_evidence": [
+        "根据我省2027年普通高考考生报名实际，经研究，我省2027年播音与主持类专业省统考考试时间安排在2026年12月2日至8日。"
+      ]
+    },
+    {
+      "event_id": "off_b47878b2359d",
+      "event_name": "广西2027年普通高校招生艺术类专业全区统一考试温馨提示",
+      "event_type": "exam",
+      "scope_level": "province",
+      "sessions": [
+        {
+          "start_at": "2026-11-28",
+          "end_at": "2026-12-11"
+        }
+      ],
+      "start_at": "2026-11-28",
+      "end_at": "2026-12-11",
+      "source_url": "https://www.gxeea.cn/view/content_1013_33514.htm",
+      "observed_at": "2026-12-01T01:50:33.655888+00:00",
+      "observation_type": "observed",
+      "short_evidence": [
+        "我区2027年普通高校招生艺术类专业全区统一考试（以下简称全区艺术统考）将于2026年11月28日至12月11日举行，自治区招生考试院提醒各位考生："
+      ]
+    },
+    {
+      "event_id": "off_fd89bfbcdb5f",
+      "event_name": "安徽省2027年普通高中学业水平合格性考试开考日",
+      "event_type": "exam",
+      "scope_level": "province",
+      "sessions": [
+        {
+          "start_at": "2027-01-08",
+          "end_at": "2027-01-08"
+        }
+      ],
+      "start_at": "2027-01-08",
+      "end_at": "2027-01-08",
+      "source_url": "https://www.ahzsks.cn/xysp/9197.htm",
+      "observed_at": "2026-12-01T01:50:33.655888+00:00",
+      "observation_type": "observed",
+      "short_evidence": [
+        "我省2027年普通高中学业水平合格性考试（以下简称“合格性考试”）将于2027年1月8日开考，一起来看看报名和考试安排吧！"
+      ]
+    },
+    {
+      "event_id": "national_holiday_2027_newyear",
+      "event_name": "2027年元旦全国放假安排",
+      "event_type": "holiday",
+      "scope_level": "national",
+      "source_url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml",
+      "short_evidence": [
+        "元旦：1月1日（周五）至3日（周日）放假"
+      ],
+      "observed_at": "2026-12-01T02:00:33.499413+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "assisted_authoritative",
+      "start_at": "2027-01-01",
+      "end_at": "2027-01-03"
+    },
+    {
+      "event_id": "national_holiday_2027_spring",
+      "event_name": "2027年春节全国放假安排",
+      "event_type": "holiday",
+      "scope_level": "national",
+      "source_url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml",
+      "short_evidence": [
+        "春节：2月5日（农历除夕、周五）至13日（农历正月初八、周六）"
+      ],
+      "observed_at": "2026-12-01T02:00:33.499413+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "assisted_authoritative",
+      "start_at": "2027-02-05",
+      "end_at": "2027-02-13"
+    },
+    {
+      "event_id": "national_holiday_2027_qingming",
+      "event_name": "2027年清明节全国放假安排",
+      "event_type": "holiday",
+      "scope_level": "national",
+      "source_url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml",
+      "short_evidence": [
+        "清明节：4月3日（周六）至5日（周一）放假"
+      ],
+      "observed_at": "2026-12-01T02:00:33.499413+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "assisted_authoritative",
+      "start_at": "2027-04-03",
+      "end_at": "2027-04-05"
+    },
+    {
+      "event_id": "national_holiday_2027_labour",
+      "event_name": "2027年劳动节全国放假安排",
+      "event_type": "holiday",
+      "scope_level": "national",
+      "source_url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml",
+      "short_evidence": [
+        "劳动节：5月1日（周六）至5日（周三）放假"
+      ],
+      "observed_at": "2026-12-01T02:00:33.499413+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "assisted_authoritative",
+      "start_at": "2027-05-01",
+      "end_at": "2027-05-05"
+    },
+    {
+      "event_id": "national_holiday_2027_dragon",
+      "event_name": "2027年端午节全国放假安排",
+      "event_type": "holiday",
+      "scope_level": "national",
+      "source_url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml",
+      "short_evidence": [
+        "端午节：6月9日（周三）放假"
+      ],
+      "observed_at": "2026-12-01T02:00:33.499413+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "assisted_authoritative",
+      "start_at": "2027-06-09",
+      "end_at": "2027-06-09"
+    },
+    {
+      "event_id": "national_holiday_2027_midautumn",
+      "event_name": "2027年中秋节全国放假安排",
+      "event_type": "holiday",
+      "scope_level": "national",
+      "source_url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml",
+      "short_evidence": [
+        "中秋节：9月15日（周三）放假"
+      ],
+      "observed_at": "2026-12-01T02:00:33.499413+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "assisted_authoritative",
+      "start_at": "2027-09-15",
+      "end_at": "2027-09-15"
+    },
+    {
+      "event_id": "national_holiday_2027_nationalday",
+      "event_name": "2027年国庆节全国放假安排",
+      "event_type": "holiday",
+      "scope_level": "national",
+      "source_url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml",
+      "short_evidence": [
+        "国庆节：10月1日（周五）至7日（周四）放假"
+      ],
+      "observed_at": "2026-12-01T02:00:33.499413+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "assisted_authoritative",
+      "start_at": "2027-10-01",
+      "end_at": "2027-10-07"
+    },
+    {
+      "event_id": "reg_oner_xian_20261212",
+      "event_name": "ONER极尽声色巡回演唱会西安站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://www.motianlun.cn/show-detail/show-detail/6afe90e0a9ee1c00010d7b8d",
+      "short_evidence": [
+        "时间：2026.12.12 19:00",
+        "场馆：西安奥体中心体育馆"
+      ],
+      "observed_at": "2026-12-01T02:00:33.499413+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "targeted_regression",
+      "city_name": "西安市",
+      "venue_name": "西安奥体中心体育馆",
+      "start_at": "2026-12-12",
+      "end_at": "2026-12-12"
+    },
+    {
+      "event_id": "reg_capper_xian_20261212",
+      "event_name": "Capper GAG Lounge GAG会客厅演唱会西安站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://xa.bendibao.com/xiuxian/20261019/154650.shtm",
+      "short_evidence": [
+        "演出地点：西安市曲江竞技中心",
+        "演出时间：2026-12-12(1场)"
+      ],
+      "observed_at": "2026-12-01T02:00:33.499413+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "targeted_regression",
+      "city_name": "西安市",
+      "venue_name": "曲江竞技中心",
+      "start_at": "2026-12-12",
+      "end_at": "2026-12-12"
+    },
+    {
+      "event_id": "off_170cfa306332",
+      "event_name": "蔡琴不要告别巡回演唱会苏州站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://feng.ifeng.com/c/8xKUQoMcHdG",
+      "short_evidence": [
+        "蔡琴“不要告别”巡回演唱会苏州站",
+        "演出时间：2027年3月27日"
+      ],
+      "observed_at": "2026-12-01T02:00:33.499413+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "autonomous_url_manual_structure",
+      "city_name": "苏州市",
+      "venue_name": "苏州奥林匹克体育中心",
+      "start_at": "2027-03-27",
+      "end_at": "2027-03-27"
+    },
+    {
+      "event_id": "agent_suzhou_chenxiaochun_20261212",
+      "event_name": "陈小春BIG MAN巡回演唱会苏州站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://feng.ifeng.com/c/8xKUQoMcHdG",
+      "short_evidence": [
+        "2026年12月12日",
+        "陈小春BIGMAN人一個 巡回演唱会-苏州站"
+      ],
+      "observed_at": "2026-12-01T02:00:33.499413+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "autonomous_url_manual_structure",
+      "city_name": "苏州市",
+      "venue_name": "苏州奥林匹克体育中心体育馆",
+      "start_at": "2026-12-12",
+      "end_at": "2026-12-12"
+    },
+    {
+      "event_id": "agent_suzhou_jackson_20270109",
+      "event_name": "王嘉尔MAGIC MAN 2演唱会苏州站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://feng.ifeng.com/c/8xKUQoMcHdG",
+      "short_evidence": [
+        "2027年1月9日至1月10日",
+        "王嘉尔JACKSON WANG MAGICMAN 2 WORLD TOUR 2025-2027苏州站"
+      ],
+      "observed_at": "2026-12-01T02:00:33.499413+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "autonomous_url_manual_structure",
+      "city_name": "苏州市",
+      "venue_name": "苏州奥体中心体育馆",
+      "start_at": "2027-01-09",
+      "end_at": "2027-01-10"
+    },
+    {
+      "event_id": "off_993027990338",
+      "event_name": "张韶涵2026玩家巡回演唱会福州站",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://view.inews.qq.com/a/20260716A095ZU00",
+      "short_evidence": [
+        "张韶涵2026“玩家”",
+        "定档2026年12月12日"
+      ],
+      "observed_at": "2026-12-01T02:00:33.499413+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "autonomous_url_manual_structure",
+      "city_name": "福州市",
+      "venue_name": "福州海峡奥体中心体育场中心赛场",
+      "start_at": "2026-12-12",
+      "end_at": "2026-12-12"
+    },
+    {
+      "event_id": "off_6bfcc4e4bcdf",
+      "event_name": "薛之谦昆明演唱会场次冲突待复核",
+      "event_type": "concert",
+      "scope_level": "city",
+      "source_url": "https://m.km.bendibao.com/news/108528.shtm?src=amap",
+      "short_evidence": [
+        "2026年薛之谦昆明演唱会官宣了4场！",
+        "薛之谦“万兽之王”演唱会将在昆明拓东体育中心连开7场。"
+      ],
+      "observed_at": "2026-12-01T02:00:33.499413+00:00",
+      "observation_type": "observed",
+      "discovery_lane": "autonomous_url_manual_structure",
+      "city_name": "昆明市",
+      "venue_name": "昆明拓东体育中心",
+      "date_review_required": true
+    },
+    {
+      "event_id": "src_083969877777",
+      "event_name": "2026-2027赛季 全国男子篮球联赛(NBL)重庆巴南赛区（票务所列开始日，结束日期待复核）",
+      "event_type": "sports",
+      "city_name": "重庆市",
+      "venue_name": "华熙LIVE·鱼洞·篮球馆",
+      "start_at": "2026-12-04",
+      "end_at": "2026-12-04",
+      "sessions": [
+        {
+          "start_at": "2026-12-04",
+          "end_at": "2026-12-04"
+        }
+      ],
+      "scope_level": "city",
+      "source_url": "https://www.showstart.com/event/list?cityCode=23&pageNo=1&pageSize=20",
+      "observed_at": "2026-12-01T01:59:04Z",
+      "short_evidence": [
+        "时间：2026/12/04 20:00",
+        "[重庆]华熙LIVE·鱼洞·篮球馆"
+      ],
+      "discovery_lane": "ticketing_city_card"
+    },
+    {
+      "event_id": "src_7918f7a92376",
+      "event_name": "广州星幻动漫节2026第十届【广州漫展】（票务所列开始日，结束日期待复核）",
+      "event_type": "exhibition",
+      "city_name": "广州市",
+      "venue_name": "广州时尚天河MSH沉浸式音乐馆",
+      "start_at": "2026-12-05",
+      "end_at": "2026-12-05",
+      "sessions": [
+        {
+          "start_at": "2026-12-05",
+          "end_at": "2026-12-05"
+        }
+      ],
+      "scope_level": "city",
+      "source_url": "https://www.showstart.com/event/list?cityCode=20&pageNo=1&pageSize=20",
+      "observed_at": "2026-12-01T01:59:10Z",
+      "short_evidence": [
+        "时间：2026/12/05 10:00",
+        "[广州]广州时尚天河MSH沉浸式音乐馆"
+      ],
+      "discovery_lane": "ticketing_city_card"
+    },
+    {
+      "event_id": "src_eff9256252f9",
+      "event_name": "【长沙】2026长沙国际车展（票务所列开始日，结束日期待复核）",
+      "event_type": "exhibition",
+      "city_name": "长沙市",
+      "venue_name": "长沙 国际会展中心",
+      "start_at": "2026-12-09",
+      "end_at": "2026-12-09",
+      "sessions": [
+        {
+          "start_at": "2026-12-09",
+          "end_at": "2026-12-09"
+        }
+      ],
+      "scope_level": "city",
+      "source_url": "https://www.showstart.com/event/list?cityCode=731&pageNo=1&pageSize=20",
+      "observed_at": "2026-12-01T01:59:12Z",
+      "short_evidence": [
+        "时间：2026/12/09 09:00",
+        "[长沙]长沙 国际会展中心"
+      ],
+      "discovery_lane": "ticketing_city_card"
+    },
+    {
+      "event_id": "src_8a4bd747197a",
+      "event_name": "郑州·「时光·哲旅」六哲2026巡回演唱会-郑州站",
+      "event_type": "concert",
+      "city_name": "郑州市",
+      "venue_name": "郑州国际会展中心(2A)",
+      "start_at": "2026-12-12",
+      "end_at": "2026-12-12",
+      "sessions": [
+        {
+          "start_at": "2026-12-12",
+          "end_at": "2026-12-12"
+        }
+      ],
+      "scope_level": "city",
+      "source_url": "https://www.showstart.com/event/list?cityCode=371&pageNo=1&pageSize=20",
+      "observed_at": "2026-12-01T01:59:21Z",
+      "short_evidence": [
+        "时间：2026/12/12 19:00",
+        "[郑州]郑州国际会展中心(2A)"
+      ],
+      "discovery_lane": "ticketing_city_card"
+    },
+    {
+      "event_id": "src_edd7a6f47664",
+      "event_name": "南青+贊詩「会当临绝顶」2026 郑州演唱会",
+      "event_type": "concert",
+      "city_name": "郑州市",
+      "venue_name": "郑州奥林匹克体育中心体育馆",
+      "start_at": "2026-12-12",
+      "end_at": "2026-12-12",
+      "sessions": [
+        {
+          "start_at": "2026-12-12",
+          "end_at": "2026-12-12"
+        }
+      ],
+      "scope_level": "city",
+      "source_url": "https://www.showstart.com/event/list?cityCode=371&pageNo=1&pageSize=20",
+      "observed_at": "2026-12-01T01:59:21Z",
+      "short_evidence": [
+        "时间：2026/12/12 19:00",
+        "[郑州]郑州奥林匹克体育中心体育馆"
+      ],
+      "discovery_lane": "ticketing_city_card"
+    }
+  ]
+}

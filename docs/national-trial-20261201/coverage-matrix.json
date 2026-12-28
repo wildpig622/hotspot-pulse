@@ -1,0 +1,824 @@
+{
+  "observed_at": "2026-12-01T02:59:01.224818+00:00",
+  "window": {
+    "from": "2026-12-01",
+    "through": "2027-03-01"
+  },
+  "type_keys": [
+    "concert",
+    "exhibition",
+    "sports",
+    "festival",
+    "holiday",
+    "conference",
+    "exam"
+  ],
+  "data": [
+    {
+      "city": "成都市",
+      "old_future90": 4,
+      "future90": 5,
+      "new_identities_future90": 1,
+      "destination_future90": 4,
+      "origin_holiday_future90": 1,
+      "priority_future90": 4,
+      "types": {
+        "concert": 3,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 1,
+        "holiday": 1,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "exhibition",
+        "sports",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "南京市",
+      "old_future90": 1,
+      "future90": 1,
+      "new_identities_future90": 0,
+      "destination_future90": 1,
+      "origin_holiday_future90": 0,
+      "priority_future90": 1,
+      "types": {
+        "concert": 1,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "重庆市",
+      "old_future90": 1,
+      "future90": 1,
+      "new_identities_future90": 0,
+      "destination_future90": 1,
+      "origin_holiday_future90": 0,
+      "priority_future90": 1,
+      "types": {
+        "concert": 0,
+        "exhibition": 0,
+        "sports": 1,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "concert",
+        "exhibition",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "杭州市",
+      "old_future90": 1,
+      "future90": 1,
+      "new_identities_future90": 0,
+      "destination_future90": 0,
+      "origin_holiday_future90": 1,
+      "priority_future90": 1,
+      "types": {
+        "concert": 0,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 1,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "concert",
+        "exhibition",
+        "sports",
+        "festival",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "武汉市",
+      "old_future90": 3,
+      "future90": 3,
+      "new_identities_future90": 0,
+      "destination_future90": 1,
+      "origin_holiday_future90": 2,
+      "priority_future90": 2,
+      "types": {
+        "concert": 1,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 2,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "exhibition",
+        "sports",
+        "festival",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "西安市",
+      "old_future90": 5,
+      "future90": 5,
+      "new_identities_future90": 0,
+      "destination_future90": 5,
+      "origin_holiday_future90": 0,
+      "priority_future90": 5,
+      "types": {
+        "concert": 3,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 2,
+        "exam": 0
+      },
+      "missing_types": [
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "深圳市",
+      "old_future90": 2,
+      "future90": 4,
+      "new_identities_future90": 2,
+      "destination_future90": 2,
+      "origin_holiday_future90": 2,
+      "priority_future90": 4,
+      "types": {
+        "concert": 2,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 2,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "exhibition",
+        "sports",
+        "festival",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "南昌市",
+      "old_future90": 0,
+      "future90": 1,
+      "new_identities_future90": 1,
+      "destination_future90": 1,
+      "origin_holiday_future90": 0,
+      "priority_future90": 1,
+      "types": {
+        "concert": 1,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "广州市",
+      "old_future90": 4,
+      "future90": 6,
+      "new_identities_future90": 2,
+      "destination_future90": 4,
+      "origin_holiday_future90": 2,
+      "priority_future90": 6,
+      "types": {
+        "concert": 3,
+        "exhibition": 1,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 2,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "sports",
+        "festival",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "长沙市",
+      "old_future90": 2,
+      "future90": 2,
+      "new_identities_future90": 0,
+      "destination_future90": 2,
+      "origin_holiday_future90": 0,
+      "priority_future90": 2,
+      "types": {
+        "concert": 1,
+        "exhibition": 1,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "sports",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "贵阳市",
+      "old_future90": 0,
+      "future90": 1,
+      "new_identities_future90": 1,
+      "destination_future90": 1,
+      "origin_holiday_future90": 0,
+      "priority_future90": 1,
+      "types": {
+        "concert": 1,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "沈阳市",
+      "old_future90": 2,
+      "future90": 2,
+      "new_identities_future90": 0,
+      "destination_future90": 0,
+      "origin_holiday_future90": 2,
+      "priority_future90": 2,
+      "types": {
+        "concert": 0,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 2,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "concert",
+        "exhibition",
+        "sports",
+        "festival",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "哈尔滨市",
+      "old_future90": 0,
+      "future90": 1,
+      "new_identities_future90": 1,
+      "destination_future90": 1,
+      "origin_holiday_future90": 0,
+      "priority_future90": 1,
+      "types": {
+        "concert": 1,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "洛阳市",
+      "old_future90": 0,
+      "future90": 0,
+      "new_identities_future90": 0,
+      "destination_future90": 0,
+      "origin_holiday_future90": 0,
+      "priority_future90": 0,
+      "types": {
+        "concert": 0,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "concert",
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "珠海市",
+      "old_future90": 0,
+      "future90": 2,
+      "new_identities_future90": 2,
+      "destination_future90": 0,
+      "origin_holiday_future90": 2,
+      "priority_future90": 2,
+      "types": {
+        "concert": 0,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 2,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "concert",
+        "exhibition",
+        "sports",
+        "festival",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "昆明市",
+      "old_future90": 0,
+      "future90": 0,
+      "new_identities_future90": 0,
+      "destination_future90": 0,
+      "origin_holiday_future90": 0,
+      "priority_future90": 0,
+      "types": {
+        "concert": 0,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "concert",
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "郑州市",
+      "old_future90": 2,
+      "future90": 2,
+      "new_identities_future90": 0,
+      "destination_future90": 2,
+      "origin_holiday_future90": 0,
+      "priority_future90": 2,
+      "types": {
+        "concert": 2,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "南宁市",
+      "old_future90": 2,
+      "future90": 2,
+      "new_identities_future90": 0,
+      "destination_future90": 2,
+      "origin_holiday_future90": 0,
+      "priority_future90": 2,
+      "types": {
+        "concert": 2,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "徐州市",
+      "old_future90": 0,
+      "future90": 0,
+      "new_identities_future90": 0,
+      "destination_future90": 0,
+      "origin_holiday_future90": 0,
+      "priority_future90": 0,
+      "types": {
+        "concert": 0,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "concert",
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "合肥市",
+      "old_future90": 0,
+      "future90": 1,
+      "new_identities_future90": 1,
+      "destination_future90": 1,
+      "origin_holiday_future90": 0,
+      "priority_future90": 1,
+      "types": {
+        "concert": 1,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "苏州市",
+      "old_future90": 2,
+      "future90": 3,
+      "new_identities_future90": 1,
+      "destination_future90": 3,
+      "origin_holiday_future90": 0,
+      "priority_future90": 3,
+      "types": {
+        "concert": 3,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "福州市",
+      "old_future90": 3,
+      "future90": 3,
+      "new_identities_future90": 0,
+      "destination_future90": 1,
+      "origin_holiday_future90": 2,
+      "priority_future90": 3,
+      "types": {
+        "concert": 1,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 2,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "exhibition",
+        "sports",
+        "festival",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "德阳市",
+      "old_future90": 0,
+      "future90": 0,
+      "new_identities_future90": 0,
+      "destination_future90": 0,
+      "origin_holiday_future90": 0,
+      "priority_future90": 0,
+      "types": {
+        "concert": 0,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "concert",
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "遂宁市",
+      "old_future90": 0,
+      "future90": 0,
+      "new_identities_future90": 0,
+      "destination_future90": 0,
+      "origin_holiday_future90": 0,
+      "priority_future90": 0,
+      "types": {
+        "concert": 0,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "concert",
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "济南市",
+      "old_future90": 6,
+      "future90": 6,
+      "new_identities_future90": 0,
+      "destination_future90": 6,
+      "origin_holiday_future90": 0,
+      "priority_future90": 6,
+      "types": {
+        "concert": 2,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 2,
+        "conference": 1,
+        "exam": 1
+      },
+      "missing_types": [
+        "exhibition",
+        "sports",
+        "festival"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "厦门市",
+      "old_future90": 1,
+      "future90": 1,
+      "new_identities_future90": 0,
+      "destination_future90": 1,
+      "origin_holiday_future90": 0,
+      "priority_future90": 1,
+      "types": {
+        "concert": 1,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "金华市",
+      "old_future90": 0,
+      "future90": 0,
+      "new_identities_future90": 0,
+      "destination_future90": 0,
+      "origin_holiday_future90": 0,
+      "priority_future90": 0,
+      "types": {
+        "concert": 0,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "concert",
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "天津市",
+      "old_future90": 6,
+      "future90": 6,
+      "new_identities_future90": 0,
+      "destination_future90": 6,
+      "origin_holiday_future90": 0,
+      "priority_future90": 6,
+      "types": {
+        "concert": 3,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 3
+      },
+      "missing_types": [
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "conference"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    },
+    {
+      "city": "兰州市",
+      "old_future90": 0,
+      "future90": 0,
+      "new_identities_future90": 0,
+      "destination_future90": 0,
+      "origin_holiday_future90": 0,
+      "priority_future90": 0,
+      "types": {
+        "concert": 0,
+        "exhibition": 0,
+        "sports": 0,
+        "festival": 0,
+        "holiday": 0,
+        "conference": 0,
+        "exam": 0
+      },
+      "missing_types": [
+        "concert",
+        "exhibition",
+        "sports",
+        "festival",
+        "holiday",
+        "conference",
+        "exam"
+      ],
+      "update_attempt": "two_real_bounded_ticketing_scans",
+      "interpretation": "zero_is_no_qualifying_evidence_not_no_activity"
+    }
+  ]
+}

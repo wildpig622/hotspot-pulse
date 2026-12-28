@@ -1,0 +1,517 @@
+[
+  {
+    "city": "成都市",
+    "old_local_dated": 0,
+    "new_local_dated": 8,
+    "added_local_dated": 8,
+    "old_destination_dated": 0,
+    "new_destination_dated": 5,
+    "missing_types": [
+      "sports",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "南京市",
+    "old_local_dated": 0,
+    "new_local_dated": 1,
+    "added_local_dated": 1,
+    "old_destination_dated": 0,
+    "new_destination_dated": 1,
+    "missing_types": [
+      "exhibition",
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "重庆市",
+    "old_local_dated": 1,
+    "new_local_dated": 1,
+    "added_local_dated": 0,
+    "old_destination_dated": 1,
+    "new_destination_dated": 1,
+    "missing_types": [
+      "concert",
+      "exhibition",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "杭州市",
+    "old_local_dated": 0,
+    "new_local_dated": 2,
+    "added_local_dated": 2,
+    "old_destination_dated": 0,
+    "new_destination_dated": 1,
+    "missing_types": [
+      "concert",
+      "sports",
+      "festival",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "武汉市",
+    "old_local_dated": 0,
+    "new_local_dated": 6,
+    "added_local_dated": 6,
+    "old_destination_dated": 0,
+    "new_destination_dated": 2,
+    "missing_types": [
+      "sports",
+      "festival",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "西安市",
+    "old_local_dated": 6,
+    "new_local_dated": 6,
+    "added_local_dated": 0,
+    "old_destination_dated": 6,
+    "new_destination_dated": 6,
+    "missing_types": [
+      "exhibition",
+      "sports",
+      "festival",
+      "holiday",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "深圳市",
+    "old_local_dated": 0,
+    "new_local_dated": 4,
+    "added_local_dated": 4,
+    "old_destination_dated": 0,
+    "new_destination_dated": 4,
+    "missing_types": [
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "南昌市",
+    "old_local_dated": 0,
+    "new_local_dated": 0,
+    "added_local_dated": 0,
+    "old_destination_dated": 0,
+    "new_destination_dated": 0,
+    "missing_types": [
+      "concert",
+      "exhibition",
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "广州市",
+    "old_local_dated": 1,
+    "new_local_dated": 6,
+    "added_local_dated": 5,
+    "old_destination_dated": 1,
+    "new_destination_dated": 6,
+    "missing_types": [
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "长沙市",
+    "old_local_dated": 1,
+    "new_local_dated": 2,
+    "added_local_dated": 1,
+    "old_destination_dated": 1,
+    "new_destination_dated": 2,
+    "missing_types": [
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "贵阳市",
+    "old_local_dated": 0,
+    "new_local_dated": 0,
+    "added_local_dated": 0,
+    "old_destination_dated": 0,
+    "new_destination_dated": 0,
+    "missing_types": [
+      "concert",
+      "exhibition",
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "沈阳市",
+    "old_local_dated": 0,
+    "new_local_dated": 2,
+    "added_local_dated": 2,
+    "old_destination_dated": 0,
+    "new_destination_dated": 0,
+    "missing_types": [
+      "concert",
+      "exhibition",
+      "sports",
+      "festival",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "哈尔滨市",
+    "old_local_dated": 0,
+    "new_local_dated": 0,
+    "added_local_dated": 0,
+    "old_destination_dated": 0,
+    "new_destination_dated": 0,
+    "missing_types": [
+      "concert",
+      "exhibition",
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "洛阳市",
+    "old_local_dated": 0,
+    "new_local_dated": 0,
+    "added_local_dated": 0,
+    "old_destination_dated": 0,
+    "new_destination_dated": 0,
+    "missing_types": [
+      "concert",
+      "exhibition",
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "珠海市",
+    "old_local_dated": 0,
+    "new_local_dated": 0,
+    "added_local_dated": 0,
+    "old_destination_dated": 0,
+    "new_destination_dated": 0,
+    "missing_types": [
+      "concert",
+      "exhibition",
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "昆明市",
+    "old_local_dated": 0,
+    "new_local_dated": 0,
+    "added_local_dated": 0,
+    "old_destination_dated": 0,
+    "new_destination_dated": 0,
+    "missing_types": [
+      "concert",
+      "exhibition",
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "郑州市",
+    "old_local_dated": 2,
+    "new_local_dated": 3,
+    "added_local_dated": 1,
+    "old_destination_dated": 2,
+    "new_destination_dated": 3,
+    "missing_types": [
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "南宁市",
+    "old_local_dated": 0,
+    "new_local_dated": 3,
+    "added_local_dated": 3,
+    "old_destination_dated": 0,
+    "new_destination_dated": 3,
+    "missing_types": [
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "徐州市",
+    "old_local_dated": 0,
+    "new_local_dated": 0,
+    "added_local_dated": 0,
+    "old_destination_dated": 0,
+    "new_destination_dated": 0,
+    "missing_types": [
+      "concert",
+      "exhibition",
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "合肥市",
+    "old_local_dated": 0,
+    "new_local_dated": 0,
+    "added_local_dated": 0,
+    "old_destination_dated": 0,
+    "new_destination_dated": 0,
+    "missing_types": [
+      "concert",
+      "exhibition",
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "苏州市",
+    "old_local_dated": 3,
+    "new_local_dated": 3,
+    "added_local_dated": 0,
+    "old_destination_dated": 3,
+    "new_destination_dated": 3,
+    "missing_types": [
+      "exhibition",
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "福州市",
+    "old_local_dated": 1,
+    "new_local_dated": 4,
+    "added_local_dated": 3,
+    "old_destination_dated": 1,
+    "new_destination_dated": 1,
+    "missing_types": [
+      "exhibition",
+      "sports",
+      "festival",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "德阳市",
+    "old_local_dated": 0,
+    "new_local_dated": 0,
+    "added_local_dated": 0,
+    "old_destination_dated": 0,
+    "new_destination_dated": 0,
+    "missing_types": [
+      "concert",
+      "exhibition",
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "遂宁市",
+    "old_local_dated": 0,
+    "new_local_dated": 0,
+    "added_local_dated": 0,
+    "old_destination_dated": 0,
+    "new_destination_dated": 0,
+    "missing_types": [
+      "concert",
+      "exhibition",
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "济南市",
+    "old_local_dated": 10,
+    "new_local_dated": 10,
+    "added_local_dated": 0,
+    "old_destination_dated": 5,
+    "new_destination_dated": 5,
+    "missing_types": [
+      "sports",
+      "festival",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "厦门市",
+    "old_local_dated": 0,
+    "new_local_dated": 1,
+    "added_local_dated": 1,
+    "old_destination_dated": 0,
+    "new_destination_dated": 1,
+    "missing_types": [
+      "exhibition",
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "金华市",
+    "old_local_dated": 0,
+    "new_local_dated": 1,
+    "added_local_dated": 1,
+    "old_destination_dated": 0,
+    "new_destination_dated": 1,
+    "missing_types": [
+      "concert",
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "天津市",
+    "old_local_dated": 6,
+    "new_local_dated": 6,
+    "added_local_dated": 0,
+    "old_destination_dated": 3,
+    "new_destination_dated": 3,
+    "missing_types": [
+      "exhibition",
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  },
+  {
+    "city": "兰州市",
+    "old_local_dated": 0,
+    "new_local_dated": 0,
+    "added_local_dated": 0,
+    "old_destination_dated": 0,
+    "new_destination_dated": 0,
+    "missing_types": [
+      "concert",
+      "exhibition",
+      "sports",
+      "festival",
+      "holiday",
+      "conference",
+      "exam",
+      "market_signal"
+    ],
+    "zero_means": "no_eligible_candidate_in_this_run_not_no_events"
+  }
+]

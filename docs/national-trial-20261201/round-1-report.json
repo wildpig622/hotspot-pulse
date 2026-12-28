@@ -1,0 +1,1184 @@
+{
+  "attempted_at": "2026-12-01T02:41:27.412382+00:00",
+  "sources": [
+    {
+      "source": "shared_exhibition_plan",
+      "url": "https://m.expoci.com/zhanhui",
+      "status": "ok",
+      "rows": 9,
+      "scope": "listed_cards_only_no_pagination_claim"
+    },
+    {
+      "source": "national_exam_assertion",
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202609/20260924/2293971512.html",
+      "status": "ok",
+      "rows": 1,
+      "capability": "existing_announcement_recheck_not_next_year_document_discovery"
+    },
+    {
+      "source": "shared_education_calendar",
+      "url": "https://static.nfnews.com/content/202608/17/c12730124.html",
+      "status": "ok",
+      "rows": 12,
+      "capability": "existing_announcement_recheck_not_next_year_document_discovery"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "成都市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=28&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=28&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "南京市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=25&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=25&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "重庆市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=23&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=23&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "杭州市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=571&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 19
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=571&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "武汉市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=27&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 19
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=27&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "西安市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=29&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=29&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "深圳市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=755&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=755&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "南昌市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=791&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=791&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "广州市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=20&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=20&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "长沙市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=731&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=731&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "贵阳市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=851&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=851&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 4
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "沈阳市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=24&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=24&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "哈尔滨市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=451&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=451&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 12
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "洛阳市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=379&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 0
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "珠海市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=756&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=756&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 5
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "昆明市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=871&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=871&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 13
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "郑州市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=371&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=371&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "南宁市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=771&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=771&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 19
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "徐州市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=516&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 11
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=516&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 0
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "合肥市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=551&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=551&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "苏州市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=512&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=512&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "福州市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=591&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=591&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 19
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "德阳市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=838&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 0
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "遂宁市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=825&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 1
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=825&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 0
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "济南市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=531&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=531&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "厦门市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=592&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=592&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "金华市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=579&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 2
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=579&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 0
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "天津市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=22&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=22&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 20
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    },
+    {
+      "source": "shared_ticketing",
+      "city": "兰州市",
+      "status": "ok",
+      "pages": [
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=931&pageNo=1&pageSize=20",
+          "status": "ok",
+          "dated_cards": 11
+        },
+        {
+          "url": "https://www.showstart.com/event/list?cityCode=931&pageNo=2&pageSize=20",
+          "status": "ok",
+          "dated_cards": 0
+        }
+      ],
+      "coverage": "bounded_pages_not_complete"
+    }
+  ],
+  "requests": [
+    {
+      "url": "https://m.expoci.com/robots.txt",
+      "checked_at": "2026-12-01T02:41:27.415380+00:00",
+      "role": "robots",
+      "http_status": 200,
+      "sha256": "ad8160befc59c6a73693976d23b8e2aadbbc90eb2bbdf02470bc2fdaf18a8a6f",
+      "bytes": 67,
+      "status": "ok",
+      "decoded_bytes": 67
+    },
+    {
+      "url": "https://m.expoci.com/zhanhui",
+      "checked_at": "2026-12-01T02:41:28.424092+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "be20ccad275dcadd195b016029cbe50fb3cf944362154362f5519e2461681df4",
+      "bytes": 34654,
+      "status": "ok",
+      "decoded_bytes": 34654
+    },
+    {
+      "url": "https://yz.chsi.com.cn/robots.txt",
+      "checked_at": "2026-12-01T02:41:29.324186+00:00",
+      "role": "robots",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404
+    },
+    {
+      "url": "https://yz.chsi.com.cn/kyzx/jybzc/202609/20260924/2293971512.html",
+      "checked_at": "2026-12-01T02:41:30.325451+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "d7bb1e5942bccdc28ab9c8367ecf581777910927b2710adf9af65eb6c5e3f227",
+      "bytes": 32789,
+      "status": "ok",
+      "decoded_bytes": 32789
+    },
+    {
+      "url": "https://static.nfnews.com/robots.txt",
+      "checked_at": "2026-12-01T02:41:30.596115+00:00",
+      "role": "robots",
+      "http_status": 200,
+      "sha256": "6642e304070e6cc64433b419edce0201751c4acda834cf0ce32af47e518fbe48",
+      "bytes": 153,
+      "status": "ok",
+      "decoded_bytes": 153
+    },
+    {
+      "url": "https://static.nfnews.com/content/202608/17/c12730124.html",
+      "checked_at": "2026-12-01T02:41:31.597928+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "10de6c9bcad9c3aa80d57dedec88bdc87b07d8b0dd37eaabbf00706b2ed49969",
+      "bytes": 60805,
+      "status": "ok",
+      "decoded_bytes": 60805
+    },
+    {
+      "url": "https://www.showstart.com/robots.txt",
+      "checked_at": "2026-12-01T02:41:31.849331+00:00",
+      "role": "robots",
+      "status": "failed",
+      "error_type": "HTTPError",
+      "http_status": 404
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=28&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:41:32.843167+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "8ec02047623239fedc8251bb4df5ddecaf7685e7b5f400cad5db07a176b936cf",
+      "bytes": 97302,
+      "status": "ok",
+      "decoded_bytes": 97302
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=25&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:41:33.886517+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "f55d03b43f57e841ced65c3293ab680522b343b94bba915c05549cfe466450d6",
+      "bytes": 97807,
+      "status": "ok",
+      "decoded_bytes": 97807
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=23&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:41:34.892969+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "0d2f97d04a3e3ad331c409934e97fd09e96cac622dbdb2b3387ca875b954b901",
+      "bytes": 96536,
+      "status": "ok",
+      "decoded_bytes": 96536
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=28&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:41:35.887946+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "2bd1472c6494e221431cbfbbdf0c30f32e88cf4080013317ed9d146d732ba401",
+      "bytes": 98332,
+      "status": "ok",
+      "decoded_bytes": 98332
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=25&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:41:37.118642+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "5b89e38ed04776ae135acd86583e1c34cf75c243ea06ba1549e9e455d8ff0824",
+      "bytes": 97170,
+      "status": "ok",
+      "decoded_bytes": 97170
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=23&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:41:38.119437+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "01bb7c8c11205b816b4ecdc8979da85a9ffd027cd540fb0f5fa8cf91c829a842",
+      "bytes": 96340,
+      "status": "ok",
+      "decoded_bytes": 96340
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=571&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:41:39.312152+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "cf0fb2975d0c65a6f191f93f722107a0a06a3379fd82c67f088cec8ed33d0a54",
+      "bytes": 98229,
+      "status": "ok",
+      "decoded_bytes": 98229
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=27&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:41:40.775012+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "723c36f6e8d43d06d285e7675003036c38076a1652c86632f28a05cbeb6bf581",
+      "bytes": 96577,
+      "status": "ok",
+      "decoded_bytes": 96577
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=29&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:41:42.087341+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "e42955f99d3801066b6591b38b5cdf75e0c23923fecb004eec86dab3cb16b54f",
+      "bytes": 97792,
+      "status": "ok",
+      "decoded_bytes": 97792
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=571&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:41:43.130299+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "892185650d5a1c30dc0bd6fce0bccde9258819303c5c513ade3920c68486732a",
+      "bytes": 98117,
+      "status": "ok",
+      "decoded_bytes": 98117
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=27&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:41:44.130733+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "59da4917a12a96618dba369dc10bb173ef78f161f78b59d5b28ffdbb4e6e82d3",
+      "bytes": 97130,
+      "status": "ok",
+      "decoded_bytes": 97130
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=29&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:41:45.597766+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "0b272e75b35661679437f3b981fb1d5220eb0d2dc42d0efc98937fc65c2c3011",
+      "bytes": 96620,
+      "status": "ok",
+      "decoded_bytes": 96620
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=755&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:41:46.593980+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "e33b3174db3a8be6fa7aef2a443dfdbcd1fa4b55be77d7b39c596f49bfd6a3a5",
+      "bytes": 99435,
+      "status": "ok",
+      "decoded_bytes": 99435
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=791&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:41:47.589608+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "4afe7d85d18607a8acc9df6b2f52e989efab850b214e550342a1afbc6f8ad3d3",
+      "bytes": 95667,
+      "status": "ok",
+      "decoded_bytes": 95667
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=20&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:41:48.913016+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "a6686a3067e536157afc2fd20a7de2a721b8f9d4e9e1960491aa141f8e3be684",
+      "bytes": 98982,
+      "status": "ok",
+      "decoded_bytes": 98982
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=755&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:41:49.903090+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "c0d6d194239a858937d131b60127d195ef4218a721a0ace3aa58d779bd190438",
+      "bytes": 98774,
+      "status": "ok",
+      "decoded_bytes": 98774
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=791&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:41:50.903824+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "0c37452b58128257a523015503e9787763ca3511e42255780b7d24aa1e4dcad8",
+      "bytes": 95671,
+      "status": "ok",
+      "decoded_bytes": 95671
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=20&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:41:51.984395+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "aebcf8595300211bea512bde59e281a9324c3ab1680d9979dc135899c7410ded",
+      "bytes": 99766,
+      "status": "ok",
+      "decoded_bytes": 99766
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=731&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:41:52.987439+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "a1577485ef585c818aac4e86a305a5d71e2f68d10fac2a8d4a810b1acade0967",
+      "bytes": 96274,
+      "status": "ok",
+      "decoded_bytes": 96274
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=851&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:41:53.984624+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "3cede4e2dd0bfa4d2799d87860b47e2d95db16fe4f4bf5924180c6a7e07c2a8c",
+      "bytes": 95074,
+      "status": "ok",
+      "decoded_bytes": 95074
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=24&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:41:54.978979+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "f0fa58db87661ef404a448cd4e7165dd03a8ecc01e4a922c093889bd71af5d62",
+      "bytes": 96126,
+      "status": "ok",
+      "decoded_bytes": 96126
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=731&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:41:55.976240+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "21e296a75f9feaf7b5909a39d0ca7bd661292117c20d4fa65715fda22541c282",
+      "bytes": 95835,
+      "status": "ok",
+      "decoded_bytes": 95835
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=851&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:41:57.237959+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "07b9789f7a6bb6db88d717ae9f507b385d9f09b7196e13c60948b2042c9649c1",
+      "bytes": 81488,
+      "status": "ok",
+      "decoded_bytes": 81488
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=24&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:41:58.257060+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "a294510e76d316c6397e05ecf899307c5f54ba85b23eebb9f63792ccbe57b17b",
+      "bytes": 96412,
+      "status": "ok",
+      "decoded_bytes": 96412
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=451&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:41:59.258694+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "be72a3066b4ede723b65bfecaf84c4a1978c3b3f25e2b8bd8bad3062dcd5a29f",
+      "bytes": 95343,
+      "status": "ok",
+      "decoded_bytes": 95343
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=379&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:00.435450+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "e820dc4f42d31cce0aa12366cbd4851c2ebf263a6add6cd09ade06dfeaaef81a",
+      "bytes": 77018,
+      "status": "ok",
+      "decoded_bytes": 77018
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=756&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:01.442665+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "7f8df8b50309cf2f7e179cef2c261a103cdc00e6b025cdace13fc537579a55e1",
+      "bytes": 95743,
+      "status": "ok",
+      "decoded_bytes": 95743
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=451&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:42:02.435826+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "3720430be4aca97347a78efe4120edfe181412a3f542e85a9cfc099ef80fe0c2",
+      "bytes": 88618,
+      "status": "ok",
+      "decoded_bytes": 88618
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=871&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:03.558989+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "0aa25eede80b8ad6af3b6f21e349870b85a417ffc5fcd51781a0b96085b60914",
+      "bytes": 95206,
+      "status": "ok",
+      "decoded_bytes": 95206
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=756&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:42:04.555369+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "22fe38284ae9929e48c379dfb63c9f08b619f9cefe71d7e3d564f2e775041204",
+      "bytes": 82539,
+      "status": "ok",
+      "decoded_bytes": 82539
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=371&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:05.554694+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "954344217e54ca232600a6f08d1370e1ceafde7b19460e61e5fae43b9b893112",
+      "bytes": 96995,
+      "status": "ok",
+      "decoded_bytes": 96995
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=871&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:42:06.929964+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "2e9921a96745770ed3bebb86969e01faa842b1a751aa7be1166a14011f99f285",
+      "bytes": 89707,
+      "status": "ok",
+      "decoded_bytes": 89707
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=771&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:08.219013+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "f8e8104458963e595b6df5f34146c785da8251e2228c2f0e21fcd5b5f46e2427",
+      "bytes": 96424,
+      "status": "ok",
+      "decoded_bytes": 96424
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=371&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:42:09.499966+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "4eb9c00e9e5a3dca030f9642f087235645b8affdaf6f827fc1dde60f955955e4",
+      "bytes": 96702,
+      "status": "ok",
+      "decoded_bytes": 96702
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=516&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:10.493618+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "311714df44a7e47bc300dd52d294d9705a0488c17804d9de821831c86d74856d",
+      "bytes": 87152,
+      "status": "ok",
+      "decoded_bytes": 87152
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=771&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:42:11.504938+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "3d0f39b5bb8ee6d62d8d59958c4764419ada9c37094d5a7c6b0cf24b75190198",
+      "bytes": 96217,
+      "status": "ok",
+      "decoded_bytes": 96217
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=551&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:12.496518+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "d56261b168b71ee138223d78c20e1cc6569bbe8161208217c0ea366d2f9e5d43",
+      "bytes": 96319,
+      "status": "ok",
+      "decoded_bytes": 96319
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=516&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:42:13.708013+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "bfaa2c0309957a893fae658831f08f48240cfbb89d4a71f764d407c133eb0204",
+      "bytes": 77470,
+      "status": "ok",
+      "decoded_bytes": 77470
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=512&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:15.034989+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "0a37f6212a4bd38979e0a704cfb30a1f234db7f43536ca315deb0e4b20ff6444",
+      "bytes": 96082,
+      "status": "ok",
+      "decoded_bytes": 96082
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=551&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:42:16.059858+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "00846a1dfc1e9c5d2edfce1c63d207d6a8dcb678a788a5bddd6a14993159261b",
+      "bytes": 95850,
+      "status": "ok",
+      "decoded_bytes": 95850
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=591&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:17.182638+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "0c7debbfefbdafb8173f08b745908b769c08b73a448f88bda20c8e9b13fa0866",
+      "bytes": 95788,
+      "status": "ok",
+      "decoded_bytes": 95788
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=512&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:42:18.424487+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "5976d3dda14a3973d0e5b5b13cc966e27b3f627e0fb5a97f8f8aa23bbc537406",
+      "bytes": 96452,
+      "status": "ok",
+      "decoded_bytes": 96452
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=838&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:19.785912+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "9ca8ea19d22d5c1237b1816d9482242b7efc040d96c76b48330b066d409d99aa",
+      "bytes": 77018,
+      "status": "ok",
+      "decoded_bytes": 77018
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=591&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:42:20.980079+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "ae61a746ed248702aef07d77e99d110094d7c055c34e9adfa196f6bf436ca5b9",
+      "bytes": 95598,
+      "status": "ok",
+      "decoded_bytes": 95598
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=825&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:22.139994+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "afdde09e149c1b937ebdba5ffbdbbdfa902aad73ebdbc707202099d755a774af",
+      "bytes": 78406,
+      "status": "ok",
+      "decoded_bytes": 78406
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=531&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:23.226737+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "c7df95197ea9ed8e5b62eb8d994b49701f1f87cfa1d2f42a7b76927bfb75251c",
+      "bytes": 95793,
+      "status": "ok",
+      "decoded_bytes": 95793
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=592&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:24.646326+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "c0ca542f045613312be42dfc7bc777279f19ed8c15f6c90e027cde7c5b820e4f",
+      "bytes": 95198,
+      "status": "ok",
+      "decoded_bytes": 95198
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=825&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:42:25.638591+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "4c4918d73ecedd0fd818b1ddac811b26dfedb040789c5cde89d0f81b46e61166",
+      "bytes": 77352,
+      "status": "ok",
+      "decoded_bytes": 77352
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=531&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:42:26.639454+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "882201806be55131692f58f93e93895f23ab2baa1fa3d67bd193bae3c87b54cc",
+      "bytes": 95839,
+      "status": "ok",
+      "decoded_bytes": 95839
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=592&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:42:27.674183+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "7066a6697a5dc2bd44a31d9a162b3230e40afdcd5a79daf73c886356a08e0b18",
+      "bytes": 95275,
+      "status": "ok",
+      "decoded_bytes": 95275
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=579&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:28.735112+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "42c19260cdaf994fc9673763349201245fa672f696837dff27b3f3bdf3f51094",
+      "bytes": 79315,
+      "status": "ok",
+      "decoded_bytes": 79315
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=22&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:29.732255+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "d8cd36a68a63e45ddaf686ea88eaa787e2b720031f653ac7fcd56cb49a37e3f6",
+      "bytes": 98436,
+      "status": "ok",
+      "decoded_bytes": 98436
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=931&pageNo=1&pageSize=20",
+      "checked_at": "2026-12-01T02:42:30.816169+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "0c1005e849c7f2d1d7578253b427f9e234c7eb13a9c9772c0cc075a4a946fe5e",
+      "bytes": 87240,
+      "status": "ok",
+      "decoded_bytes": 87240
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=579&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:42:31.821402+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "4904bcb53ef1d956d2d719649d26e3246d85ba8daf435a639061028929d988e3",
+      "bytes": 77339,
+      "status": "ok",
+      "decoded_bytes": 77339
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=22&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:42:33.044021+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "a8860707317b95b797ba0e88a4cc55156e6befafe8def51e4897f74c8abd6ca8",
+      "bytes": 98535,
+      "status": "ok",
+      "decoded_bytes": 98535
+    },
+    {
+      "url": "https://www.showstart.com/event/list?cityCode=931&pageNo=2&pageSize=20",
+      "checked_at": "2026-12-01T02:42:34.043165+00:00",
+      "role": "source",
+      "http_status": 200,
+      "sha256": "53ac10e3ffd222f3522e2150d3823dba62bcf5c525f844252aa0454964e3091f",
+      "bytes": 77671,
+      "status": "ok",
+      "decoded_bytes": 77671
+    }
+  ],
+  "candidate_rows": 28,
+  "rejected_rows": 0,
+  "paid_calls": 0,
+  "search_calls": 0,
+  "all_sources_ok": true,
+  "failure_policy": "retain_previous_state",
+  "long_term_stability": "not_claimed",
+  "enabled": true,
+  "attempted": true,
+  "new_identities": 14,
+  "reobserved_identities": 14,
+  "event_count": 102,
+  "round": 4,
+  "elapsed_seconds": 68.312,
+  "real_network": true,
+  "independent_reader": true,
+  "isolation_round_label": 4,
+  "final_version_round": 1
+}

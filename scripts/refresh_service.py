@@ -9,9 +9,10 @@ from .check_snapshot_quality import check_snapshot
 from .event_feed import build_files
 from .validate_event_feed import validate
 from .business_service import build as build_business
+from .national_updates import refresh as refresh_national
 
 
-def run(api, collector=None, checker=None, now=None):
+def run(api, collector=None, checker=None, now=None, national_config=None, national_collector=None):
     collector=collector or collect.run_collection
     checker=checker or check_snapshot
     now=now or collect.now_utc()
@@ -46,7 +47,11 @@ def run(api, collector=None, checker=None, now=None):
                     collect.write_json(target/'health.json',attempt_health)
                     built=build_files(target,now)
                     errors.extend(validate(built['events'],built['changes'])['errors'])
-                    if not errors:build_business(target,now,bootstrap=True)
+                    if not errors:
+                        build_business(target,now,bootstrap=True)
+                        # Sidecar adapters run only inside the validated staging
+                        # tree and remain disabled until explicitly enabled.
+                        refresh_national(target,now,config=national_config,collector=national_collector)
                 success=not errors
         except Exception as exc:errors.append(type(exc).__name__)
         finally:collect.SITE_API=original

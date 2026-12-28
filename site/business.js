@@ -69,6 +69,6 @@
     } catch (_) { legacy = false; $('openLegacy').textContent = '读取失败，点击重试'; }
   });
   var city = new URLSearchParams(location.search).get('city');
-  if (['西安市', '济南市', '天津市'].includes(city)) $('businessCity').value = city;
+  if (Array.from($('businessCity').options).some(function (o) { return o.value === city; })) $('businessCity').value = city;
   load();
 }());

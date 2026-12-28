@@ -1,0 +1,169 @@
+{
+  "checked_at": "2026-12-01T02:59:01.224818+00:00",
+  "expected_main": "aae407cb73712b3fdaa78e78695bd913e431eb17",
+  "production_service_run": 46509783592,
+  "production_code_sha": "6279582a19263a4713b2efb44502557ecbb7503a",
+  "production_data_sha": "aae407cb73712b3fdaa78e78695bd913e431eb17",
+  "public_checks": [
+    {
+      "url": "https://wildpig622.github.io/hotspot-pulse/api/v1/health.json",
+      "method": "GET",
+      "checked_at": "2026-12-01T02:57:22.104464+00:00",
+      "http_status": 200,
+      "sha256": "99d483be8cdd1dafb8abf772369884bdc6408a3a4b4d2bede235d464501bcfea",
+      "meta": {},
+      "health": {
+        "api_version": "v1",
+        "last_run_at": "2026-11-30T20:47:36Z",
+        "last_run_local": "2026-12-01 04:47:36 +08:00",
+        "status": "healthy",
+        "source_system": "Google News RSS",
+        "city_count": 29,
+        "topic_count": 7,
+        "topic_keys": [
+          "concert",
+          "exhibition",
+          "sports",
+          "festival",
+          "holiday",
+          "conference",
+          "exam"
+        ],
+        "query_route_count": 2,
+        "query_route_keys": [
+          "year_lookback",
+          "upcoming_months"
+        ],
+        "configured_feed_count": 203,
+        "configured_query_count": 406,
+        "feed_count": 203,
+        "successful_feeds": 203,
+        "successful_queries": 406,
+        "failed_feeds": 0,
+        "rss_items_seen": 8923,
+        "candidate_count": 23103,
+        "note": "如果 status=failed，上一份事件快照会保留，不会用空数据覆盖。",
+        "data_updated": true,
+        "last_successful_collection_at": "2026-11-30T20:47:36Z",
+        "source_warning_count": 28
+      }
+    },
+    {
+      "url": "https://wildpig622.github.io/hotspot-pulse/api/v2/events.json",
+      "method": "GET",
+      "checked_at": "2026-12-01T02:57:22.105465+00:00",
+      "http_status": 200,
+      "response_prefix_sha256": "c0a2dbcc46ff3fe56589be1bba9b5aa92ab8d149bf5d7f755ecf8c0c4d3253a5",
+      "scope": "bounded_metadata_prefix_only_not_full_api_validation",
+      "meta": {
+        "api_version": "v2",
+        "schema_version": "2.0",
+        "generated_at": "2026-11-30T20:47:35Z",
+        "last_collection_at": "2026-11-30T20:47:36Z",
+        "collection_status": "healthy",
+        "using_cached_data": false,
+        "event_count": 3541,
+        "source_record_count": 3527,
+        "linked_record_reduction": 10,
+        "cursor": 11413,
+        "coverage_status": "partial",
+        "schedule_local": [
+          "08:00",
+          "16:00"
+        ],
+        "timezone": "Asia/Shanghai",
+        "city_count": 29,
+        "topic_count": 7,
+        "topic_keys": [
+          "concert",
+          "exhibition",
+          "sports",
+          "festival",
+          "holiday",
+          "conference",
+          "exam"
+        ],
+        "topic_catalog": [
+          {
+            "key": "concert",
+            "label": "演唱会与演出"
+          },
+          {
+            "key": "exhibition",
+            "label": "会展"
+          },
+          {
+            "key": "sports",
+            "label": "体育赛事"
+          },
+          {
+            "key": "festival",
+            "label": "节庆"
+          },
+          {
+            "key": "holiday",
+            "label": "学生假期与放假调整"
+          },
+          {
+            "key": "conference",
+            "label": "学术与行业会议"
+          },
+          {
+            "key": "exam",
+            "label": "考试与招录"
+          }
+        ],
+        "query_route_count": 2,
+        "query_route_keys": [
+          "year_lookback",
+          "upcoming_months"
+        ],
+        "configured_feed_count": 203,
+        "configured_query_count": 406,
+        "last_successful_collection_at": "2026-11-30T20:47:36Z",
+        "expires_at": "2026-12-01T14:47:36Z",
+        "is_stale": false,
+        "age_hours": 0
+      }
+    },
+    {
+      "url": "https://wildpig622.github.io/hotspot-pulse/api/business/status.json",
+      "method": "GET",
+      "checked_at": "2026-12-01T02:57:22.106463+00:00",
+      "http_status": 200,
+      "sha256": "e5cd100d26fb42763d933857c6d3dda32fefb1c1310235b9a4ec7bf2a65e2d05",
+      "meta": {
+        "schema_version": "business-1",
+        "generated_at": "2026-11-30T20:47:35+00:00",
+        "default_days": 90,
+        "horizon_days": 365,
+        "last_observed_at": "2026-11-27T03:16:20.004653+00:00",
+        "collection_ok": true,
+        "search_mode": "manual_agent_import",
+        "official_rows_not_adapted": 0,
+        "bootstrap_applied_this_build": false,
+        "gaps": [
+          "搜索尚非无人值守服务；需人工触发检索并导入",
+          "三城和类别覆盖不完整；全国考试不代表当地考点",
+          "日期冲突不进入日历；候选未经人工核验"
+        ]
+      },
+      "health": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wildpig622/hotspot-pulse/c4c2c5237b9dfc94b714d13313eb28135686138e/docs/phase2-evidence-2026-11-26/raw/22e7b0e6af88cb7ba66259ddb8dc633d8d2c89d7f14ee0321ab68b2623ca972c.gz",
+      "method": "HEAD",
+      "checked_at": "2026-12-01T02:57:22.106463+00:00",
+      "http_status": 200
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wildpig622/hotspot-pulse/07d5119012cfe20cb4c03889026d0b0fce9fab67/docs/phase3-evidence-2026-11-26/responses.zip",
+      "method": "HEAD",
+      "checked_at": "2026-12-01T02:57:22.361401+00:00",
+      "http_status": 200
+    }
+  ],
+  "archive_disposition": "remaining_public_risk_previously_accepted_by_user_no_new_rewrite_or_support_send",
+  "support_receipt": "not_found_not_claimed_sent",
+  "raw_archive_bodies_downloaded": false
+}
