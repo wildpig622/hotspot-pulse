@@ -2,90 +2,10 @@
   "meta": {
     "api_version": "v2",
     "schema_version": "2.0",
-    "cursor": 17681,
-    "cursor_floor": 7681
+    "cursor": 17691,
+    "cursor_floor": 7691
   },
   "data": [
-    {
-      "cursor": 7682,
-      "event_id": "hp_02e965d6373da09b",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-21T15:53:28Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 7683,
-      "event_id": "hp_074bba7dba26513f",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-21T15:53:28Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 7684,
-      "event_id": "hp_0d800e0d3f055b39",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-21T15:53:28Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 7685,
-      "event_id": "hp_0fea86363f19c90e",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-21T15:53:28Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 7686,
-      "event_id": "hp_50c14dcb57042e1a",
-      "revision": 5,
-      "change_type": "updated",
-      "observed_at": "2026-11-21T15:53:28Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 7687,
-      "event_id": "hp_7493ddf298385cf4",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-21T15:53:28Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 7688,
-      "event_id": "hp_7591464e531ce79f",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-21T15:53:28Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 7689,
-      "event_id": "hp_7f32091fc2033491",
-      "revision": 4,
-      "change_type": "updated",
-      "observed_at": "2026-11-21T15:53:28Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 7690,
-      "event_id": "hp_9bda952e6fe295fd",
-      "revision": 2,
-      "change_type": "updated",
-      "observed_at": "2026-11-21T15:53:28Z",
-      "changed_fields": []
-    },
-    {
-      "cursor": 7691,
-      "event_id": "hp_f9051953954f9695",
-      "revision": 5,
-      "change_type": "updated",
-      "observed_at": "2026-11-21T15:53:28Z",
-      "changed_fields": []
-    },
     {
       "cursor": 7692,
       "event_id": "hp_669dc833756034d8",
@@ -100134,6 +100054,106 @@
       "revision": 5,
       "change_type": "updated",
       "observed_at": "2026-12-28T04:39:52Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 17682,
+      "event_id": "hp_901e891d8d551cb1",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-28T18:31:10Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 17683,
+      "event_id": "hp_1389293fdeabd118",
+      "revision": 5,
+      "change_type": "updated",
+      "observed_at": "2026-12-28T18:31:10Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 17684,
+      "event_id": "hp_a89bda2a167b8aa5",
+      "revision": 5,
+      "change_type": "updated",
+      "observed_at": "2026-12-28T18:31:10Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 17685,
+      "event_id": "hp_b72f519ace68b165",
+      "revision": 3,
+      "change_type": "updated",
+      "observed_at": "2026-12-28T18:31:10Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 17686,
+      "event_id": "hp_3181ad3b37977fcc",
+      "revision": 5,
+      "change_type": "updated",
+      "observed_at": "2026-12-28T18:31:10Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 17687,
+      "event_id": "hp_765835709ecf0b36",
+      "revision": 5,
+      "change_type": "updated",
+      "observed_at": "2026-12-28T18:31:10Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 17688,
+      "event_id": "hp_139483066724e024",
+      "revision": 4,
+      "change_type": "updated",
+      "observed_at": "2026-12-28T18:31:10Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 17689,
+      "event_id": "hp_c570eb154fbdd593",
+      "revision": 2,
+      "change_type": "updated",
+      "observed_at": "2026-12-28T18:31:10Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 17690,
+      "event_id": "hp_c674772e970c1f8c",
+      "revision": 2,
+      "change_type": "updated",
+      "observed_at": "2026-12-28T18:31:10Z",
+      "changed_fields": [
+        "availability"
+      ]
+    },
+    {
+      "cursor": 17691,
+      "event_id": "hp_2ea7e412262ab02b",
+      "revision": 5,
+      "change_type": "updated",
+      "observed_at": "2026-12-28T18:31:10Z",
       "changed_fields": [
         "availability"
       ]

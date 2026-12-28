@@ -2,14 +2,14 @@
   "meta": {
     "api_version": "v2",
     "schema_version": "2.0",
-    "generated_at": "2026-12-28T04:39:52Z",
+    "generated_at": "2026-12-28T18:31:10Z",
     "last_collection_at": "2026-12-22T15:32:31Z",
     "collection_status": "failed",
     "using_cached_data": true,
     "event_count": 4597,
     "source_record_count": 4536,
     "linked_record_reduction": 11,
-    "cursor": 17681,
+    "cursor": 17691,
     "coverage_status": "partial",
     "schedule_local": [
       "08:00",
@@ -67,7 +67,7 @@
     "last_successful_collection_at": "2026-12-22T15:32:31Z",
     "expires_at": "2026-12-23T09:32:31Z",
     "is_stale": true,
-    "age_hours": 133.12
+    "age_hours": 146.98
   },
   "data": [
     {
@@ -337950,8 +337950,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_1389293fdeabd118",
@@ -338058,8 +338058,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_a89bda2a167b8aa5",
@@ -338166,8 +338166,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_b72f519ace68b165",
@@ -338252,8 +338252,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 2
+      "availability": "expired",
+      "revision": 3
     },
     {
       "event_id": "hp_3181ad3b37977fcc",
@@ -338349,8 +338349,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_765835709ecf0b36",
@@ -338457,8 +338457,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_139483066724e024",
@@ -338554,8 +338554,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 3
+      "availability": "expired",
+      "revision": 4
     },
     {
       "event_id": "hp_c570eb154fbdd593",
@@ -338629,8 +338629,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_c674772e970c1f8c",
@@ -338704,8 +338704,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 1
+      "availability": "expired",
+      "revision": 2
     },
     {
       "event_id": "hp_2ea7e412262ab02b",
@@ -338812,8 +338812,8 @@
         "ticketing_listing"
       ],
       "date_review_required": false,
-      "availability": "candidate",
-      "revision": 4
+      "availability": "expired",
+      "revision": 5
     },
     {
       "event_id": "hp_efe5c4ddacfff663",
