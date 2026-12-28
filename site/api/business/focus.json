@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": "business-1",
-    "generated_at": "2026-12-26T04:30:29+00:00",
+    "generated_at": "2026-12-28T04:39:52+00:00",
     "default_days": 90,
     "horizon_days": 365,
     "last_observed_at": "2026-11-27T03:16:20.004653+00:00",
@@ -16,33 +16,6 @@
     ]
   },
   "data": [
-    {
-      "event_id": "p4_naying_xian",
-      "review_status": "pending",
-      "first_seen_at": "2026-11-27T02:04:24Z",
-      "event_name": "那英我来因为你在西安站",
-      "event_type": "concert",
-      "city_name": "西安市",
-      "scope_level": "city",
-      "venue_name": "西安奥体中心体育馆",
-      "start_at": "2026-12-26",
-      "end_at": "2026-12-26",
-      "last_observed_at": "2026-11-27T03:01:45Z",
-      "source_url": "https://sina.cn/news/detail/5367995331510509.html",
-      "short_evidence": [
-        "2026年12月26日19:00",
-        "西安奥体中心体育馆"
-      ],
-      "observation_type": "observed",
-      "date_review_required": false,
-      "operating_relevance_candidate": {
-        "review_priority": "priority_review",
-        "audience_scale": null,
-        "lodging_increment_grade": "unknown",
-        "revenue_impact": null
-      },
-      "source_presence": "retained_until_explicit_change"
-    },
     {
       "event_id": "p4_linzhixuan_tianjin",
       "review_status": "pending",
