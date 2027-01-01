@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": "business-1",
-    "generated_at": "2027-01-01T05:16:04+00:00",
+    "generated_at": "2027-01-01T16:20:38+00:00",
     "default_days": 90,
     "horizon_days": 365,
     "last_observed_at": "2026-11-27T03:16:20.004653+00:00",
@@ -16,39 +16,6 @@
     ]
   },
   "data": [
-    {
-      "event_id": "p4_linzhixuan_tianjin",
-      "review_status": "pending",
-      "first_seen_at": "2026-11-27T02:04:27Z",
-      "event_name": "林志炫天津跨年演唱会",
-      "event_type": "concert",
-      "city_name": "天津市",
-      "scope_level": "city",
-      "venue_name": "天津奥林匹克体育中心体育馆",
-      "start_at": "2026-12-31",
-      "end_at": "2027-01-01",
-      "date_review_required": false,
-      "last_observed_at": "2026-11-27T03:01:48Z",
-      "source_url": "https://news.enorth.com.cn/system/2026/09/03/059725246.shtml",
-      "short_evidence": [
-        "2026年12月31日-2027年1月1日",
-        "天津奥林匹克体育中心体育馆"
-      ],
-      "observation_type": "observed",
-      "sessions": [
-        {
-          "start_at": "2026-12-31",
-          "end_at": "2027-01-01"
-        }
-      ],
-      "operating_relevance_candidate": {
-        "review_priority": "priority_review",
-        "audience_scale": null,
-        "lodging_increment_grade": "unknown",
-        "revenue_impact": null
-      },
-      "source_presence": "retained_until_explicit_change"
-    },
     {
       "event_id": "off_95ad746a19c1",
       "review_status": "pending",
